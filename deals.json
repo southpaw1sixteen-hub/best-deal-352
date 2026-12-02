@@ -1,0 +1,50 @@
+{
+  "updatedAt": "2026-12-02T10:30:00-05:00",
+  "deals": [
+    {
+      "id": "angelos-ny-pizzeria",
+      "restaurant": "Angelo's NY Pizzeria",
+      "category": "Pizza & Italian",
+      "town": "Citrus Hills",
+      "address": "2440 N Essex Ave, Hernando, FL 34442",
+      "specialTitle": "Two Jumbo NY Cheese Slices + Garlic Knots & Fountain Drink",
+      "description": "Hand-tossed 18-inch style slices baked crisp on stone decks, paired with two warm house garlic knots brushed with herb butter and a 20 oz fountain drink.",
+      "price": 9.50,
+      "regularPrice": 14.75,
+      "validHours": "11:00 AM – 2:30 PM",
+      "featured": true,
+      "soldOut": false,
+      "badge": "Featured Lunch Pick"
+    },
+    {
+      "id": "beverly-hills-grill",
+      "restaurant": "Beverly Hills Grill",
+      "category": "American Diner",
+      "town": "Beverly Hills",
+      "address": "3562 N Lecanto Hwy, Beverly Hills, FL 34465",
+      "specialTitle": "Classic Patty Melt Basket with Hand-Cut Fries & Sweet Tea",
+      "description": "Half-pound seared beef patty layered with caramelized sweet onions and melted Swiss on griddled marble rye, served with seasoned hand-cut fries and fresh-brewed tea.",
+      "price": 10.95,
+      "regularPrice": 15.50,
+      "validHours": "11:00 AM – 3:00 PM",
+      "featured": false,
+      "soldOut": false,
+      "badge": "Local Favorite"
+    },
+    {
+      "id": "kings-bay-tacos",
+      "restaurant": "Kings Bay Tacos",
+      "category": "Tacos & Coastal",
+      "town": "Crystal River",
+      "address": "618 NW US Hwy 19, Crystal River, FL 34428",
+      "specialTitle": "Three Gulf Mahi or Carne Asada Street Tacos + Chips & Salsa",
+      "description": "Three warm tortillas filled with blackened Gulf mahi or citrus-marinated carne asada, cilantro-lime slaw, and house verde crema, plus warm chips and fire-roasted salsa.",
+      "price": 11.25,
+      "regularPrice": 16.00,
+      "validHours": "11:30 AM – 2:30 PM",
+      "featured": false,
+      "soldOut": false,
+      "badge": "Waterfront Pick"
+    }
+  ]
+}

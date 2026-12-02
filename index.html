@@ -1,0 +1,2185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Deal 352 — Daily Lunch Specials in Citrus County, FL</title>
+  <meta name="description" content="Discover today's best local lunch specials across Citrus County, FL (352). Claim instant live register passes at neighborhood restaurants in Citrus Hills, Beverly Hills, and Crystal River." />
+  <meta name="theme-color" content="#0E5A52" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-canvas: #FAF7F2;
+      --bg-surface: #FFFFFF;
+      --bg-subtle: #F3EEE5;
+      --bg-featured: linear-gradient(180deg, #FFFBF0 0%, #FFFFFF 46%);
+
+      --ink-primary: #172121;
+      --ink-secondary: #4B5756;
+      --ink-muted: #707D7B;
+
+      --brand-teal: #0E5A52;
+      --brand-teal-hover: #0A4640;
+      --brand-teal-soft: #E6F2F0;
+
+      --gold-deep: #8C5B0A;
+      --gold-accent: #C98A1A;
+      --gold-border: #DFB358;
+      --gold-soft: #FBF1D6;
+
+      --danger: #B4382A;
+      --danger-soft: #FCECE9;
+      --warning: #B5690A;
+      --warning-soft: #FEF4E2;
+      --success: #166534;
+      --success-soft: #E8F7EE;
+
+      --border-hairline: #E6DFD3;
+      --border-strong: #D5CBB9;
+
+      --shadow-xs: 0 1px 2px rgba(23, 33, 33, 0.05);
+      --shadow-card: 0 4px 16px -4px rgba(23, 33, 33, 0.07), 0 1px 3px rgba(23, 33, 33, 0.04);
+      --shadow-featured: 0 10px 28px -8px rgba(168, 114, 18, 0.18), 0 2px 6px rgba(168, 114, 18, 0.08);
+      --shadow-sheet: 0 -10px 40px rgba(15, 23, 23, 0.24);
+
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-pill: 999px;
+
+      --font-display: 'Fraunces', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+      --max-width: 720px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.5;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    a {
+      color: var(--brand-teal);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    button, input {
+      font-family: inherit;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding-inline: 16px;
+    }
+
+    /* Community Sponsor Top Banner */
+    .sponsor-bar {
+      background: #142B29;
+      color: #F3F6F5;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .sponsor-bar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 0;
+      flex-wrap: wrap;
+    }
+
+    .sponsor-bar__content {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+      flex: 1 1 240px;
+    }
+
+    .sponsor-bar__eyebrow {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: #E7C26B;
+    }
+
+    .sponsor-bar__text {
+      font-size: 13px;
+      line-height: 1.35;
+      color: #E8EFEE;
+    }
+
+    .sponsor-bar__name {
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    .sponsor-bar__cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.11);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      transition: background 0.18s ease, transform 0.18s ease;
+    }
+
+    .sponsor-bar__cta:hover {
+      background: rgba(255, 255, 255, 0.2);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    /* Header */
+    .site-header {
+      padding: 22px 0 14px;
+      background: linear-gradient(180deg, #FFFDF9 0%, var(--bg-canvas) 100%);
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 13px;
+      background: var(--brand-teal);
+      color: #FFFDF8;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(14, 90, 82, 0.24);
+    }
+
+    .brand-title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.55rem, 5vw, 2rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      color: var(--ink-primary);
+    }
+
+    .brand-subtitle {
+      margin: 3px 0 0;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      font-weight: 500;
+    }
+
+    .date-chip {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-end;
+      text-align: right;
+      font-size: 12px;
+      color: var(--ink-muted);
+      flex-shrink: 0;
+      padding-top: 2px;
+    }
+
+    .date-chip__day {
+      font-weight: 700;
+      color: var(--ink-primary);
+      font-size: 12.5px;
+    }
+
+    /* Sticky Search & Filter Controls */
+    .controls-bar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(230, 223, 211, 0.75);
+      padding: 10px 0 12px;
+    }
+
+    .search-box {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box__icon {
+      position: absolute;
+      left: 14px;
+      color: var(--ink-muted);
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+    }
+
+    .search-box__input {
+      width: 100%;
+      height: 44px;
+      padding: 0 42px 0 42px;
+      border-radius: 13px;
+      border: 1.5px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      font-size: 15px;
+      box-shadow: var(--shadow-xs);
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .search-box__input::placeholder {
+      color: var(--ink-muted);
+    }
+
+    .search-box__input:focus {
+      outline: none;
+      border-color: var(--brand-teal);
+      box-shadow: 0 0 0 3px rgba(14, 90, 82, 0.12);
+    }
+
+    .search-box__clear {
+      position: absolute;
+      right: 10px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      border: none;
+      background: var(--bg-subtle);
+      color: var(--ink-secondary);
+      display: none;
+      place-items: center;
+      cursor: pointer;
+      font-size: 16px;
+      line-height: 1;
+      transition: background 0.15s ease;
+    }
+
+    .search-box__clear.is-visible {
+      display: grid;
+    }
+
+    .search-box__clear:hover {
+      background: var(--border-hairline);
+    }
+
+    .category-pills {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 0 2px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .category-pills::-webkit-scrollbar {
+      display: none;
+    }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-secondary);
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .pill-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--ink-primary);
+    }
+
+    .pill-btn.is-active {
+      background: var(--brand-teal);
+      border-color: var(--brand-teal);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(14, 90, 82, 0.22);
+    }
+
+    .pill-btn__count {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: var(--radius-pill);
+      background: rgba(23, 33, 33, 0.07);
+      color: inherit;
+    }
+
+    .pill-btn.is-active .pill-btn__count {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    /* Feed Meta Row */
+    main {
+      flex: 1;
+      padding: 16px 0 36px;
+    }
+
+    .feed-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 13px;
+      color: var(--ink-muted);
+      flex-wrap: wrap;
+    }
+
+    .feed-meta__count {
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    .feed-meta__notice {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .feed-meta__notice.is-offline {
+      color: var(--warning);
+      background: var(--warning-soft);
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      font-weight: 600;
+    }
+
+    /* Deal Cards */
+    .deals-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .deal-card {
+      position: relative;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .deal-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px -8px rgba(23, 33, 33, 0.11);
+    }
+
+    .deal-card--featured {
+      background: var(--bg-featured);
+      border: 1.5px solid var(--gold-border);
+      box-shadow: var(--shadow-featured);
+    }
+
+    .deal-card--featured:hover {
+      box-shadow: 0 14px 32px -8px rgba(168, 114, 18, 0.24);
+    }
+
+    .deal-card--soldout {
+      opacity: 0.76;
+    }
+
+    .featured-ribbon {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 18px;
+      background: linear-gradient(90deg, #F8E6B8 0%, #FBF2DA 100%);
+      border-bottom: 1px solid rgba(201, 138, 26, 0.25);
+      color: var(--gold-deep);
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .featured-ribbon__left {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .featured-ribbon__pin {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      text-transform: none;
+      opacity: 0.9;
+    }
+
+    .deal-card__body {
+      padding: 18px;
+    }
+
+    .deal-card__top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+    }
+
+    .deal-card__tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: var(--radius-pill);
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .tag--category {
+      background: var(--bg-subtle);
+      color: var(--ink-secondary);
+    }
+
+    .tag--badge {
+      background: var(--brand-teal-soft);
+      color: var(--brand-teal);
+    }
+
+    .tag--gold {
+      background: var(--gold-soft);
+      color: var(--gold-deep);
+    }
+
+    .tag--soldout {
+      background: var(--danger-soft);
+      color: var(--danger);
+    }
+
+    .price-block {
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .price-block__current {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--brand-teal);
+      letter-spacing: -0.02em;
+    }
+
+    .deal-card--featured .price-block__current {
+      color: var(--gold-deep);
+    }
+
+    .price-block__compare {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 5px;
+      margin-top: 3px;
+      font-size: 12px;
+    }
+
+    .price-block__regular {
+      color: var(--ink-muted);
+      text-decoration: line-through;
+    }
+
+    .price-block__save {
+      font-weight: 700;
+      color: var(--success);
+      background: var(--success-soft);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 11px;
+    }
+
+    .deal-card__restaurant {
+      margin: 0;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--brand-teal);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .deal-card__town-dot {
+      color: var(--border-strong);
+    }
+
+    .deal-card__town {
+      color: var(--ink-secondary);
+      font-weight: 600;
+    }
+
+    .deal-card__title {
+      margin: 5px 0 8px;
+      font-family: var(--font-display);
+      font-size: 1.24rem;
+      font-weight: 700;
+      line-height: 1.26;
+      letter-spacing: -0.015em;
+      color: var(--ink-primary);
+    }
+
+    .deal-card__desc {
+      margin: 0 0 14px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.55;
+    }
+
+    .deal-card__details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      background: #F9F6F0;
+      border: 1px solid #EFE9DF;
+      margin-bottom: 14px;
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+    }
+
+    .detail-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .detail-item svg {
+      flex-shrink: 0;
+      color: var(--ink-muted);
+    }
+
+    .detail-item__map {
+      color: var(--brand-teal);
+      font-weight: 600;
+      margin-left: 4px;
+      white-space: nowrap;
+    }
+
+    .deal-card__actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .claim-btn {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 18px;
+      border: none;
+      border-radius: 13px;
+      background: var(--brand-teal);
+      color: #FFFFFF;
+      font-size: 14.5px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(14, 90, 82, 0.22);
+      transition: background 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
+    }
+
+    .claim-btn:hover:not(:disabled) {
+      background: var(--brand-teal-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 6px 16px rgba(14, 90, 82, 0.28);
+    }
+
+    .claim-btn:active:not(:disabled) {
+      transform: translateY(0);
+    }
+
+    .deal-card--featured .claim-btn:not(.claim-btn--locked):not(.claim-btn--active):not(:disabled) {
+      background: linear-gradient(135deg, #B57710 0%, #925C08 100%);
+      box-shadow: 0 5px 14px rgba(146, 92, 8, 0.28);
+    }
+
+    .deal-card--featured .claim-btn:not(.claim-btn--locked):not(.claim-btn--active):hover:not(:disabled) {
+      background: linear-gradient(135deg, #9E660B 0%, #7B4D06 100%);
+    }
+
+    .claim-btn--active {
+      background: #166534;
+      box-shadow: 0 4px 14px rgba(22, 101, 52, 0.26);
+    }
+
+    .claim-btn--active:hover:not(:disabled) {
+      background: #14532D;
+    }
+
+    .claim-btn--locked,
+    .claim-btn:disabled {
+      background: var(--bg-subtle);
+      color: var(--ink-muted);
+      box-shadow: none;
+      cursor: not-allowed;
+      border: 1px solid var(--border-hairline);
+    }
+
+    /* Empty State */
+    .empty-state {
+      text-align: center;
+      padding: 44px 20px;
+      background: var(--bg-surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-lg);
+    }
+
+    .empty-state__title {
+      margin: 0 0 6px;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--ink-primary);
+    }
+
+    .empty-state__text {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 18px;
+      border-radius: 11px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-subtle);
+    }
+
+    /* Modal / Drawer for 2-Step Tap-to-Claim Live Register Pass */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 25, 25, 0.62);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease;
+    }
+
+    .drawer-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .drawer-panel {
+      width: 100%;
+      max-width: 500px;
+      max-height: 92dvh;
+      overflow-y: auto;
+      background: var(--bg-surface);
+      border-radius: 24px 24px 0 0;
+      box-shadow: var(--shadow-sheet);
+      transform: translateY(28px);
+      transition: transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+    }
+
+    .drawer-backdrop.is-open .drawer-panel {
+      transform: translateY(0);
+    }
+
+    @media (min-width: 600px) {
+      .drawer-backdrop {
+        align-items: center;
+        padding: 20px;
+      }
+
+      .drawer-panel {
+        border-radius: 24px;
+        transform: translateY(16px) scale(0.98);
+      }
+
+      .drawer-backdrop.is-open .drawer-panel {
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .drawer-handle {
+      width: 40px;
+      height: 4px;
+      border-radius: 99px;
+      background: var(--border-strong);
+      margin: 10px auto 0;
+    }
+
+    @media (min-width: 600px) {
+      .drawer-handle {
+        display: none;
+      }
+    }
+
+    .drawer-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 20px 12px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .drawer-step-label {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand-teal);
+    }
+
+    .drawer-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-hairline);
+      background: var(--bg-canvas);
+      color: var(--ink-secondary);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      font-size: 18px;
+      line-height: 1;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .drawer-close:hover {
+      background: var(--bg-subtle);
+      color: var(--ink-primary);
+    }
+
+    .drawer-content {
+      padding: 20px;
+    }
+
+    /* Step 1 Confirm View */
+    .confirm-summary {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+
+    .confirm-summary__restaurant {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--brand-teal);
+      margin-bottom: 4px;
+    }
+
+    .confirm-summary__title {
+      margin: 0 0 10px;
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      line-height: 1.25;
+      color: var(--ink-primary);
+    }
+
+    .confirm-summary__row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-strong);
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
+    .confirm-summary__price {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .confirm-notice {
+      display: flex;
+      gap: 11px;
+      padding: 13px 14px;
+      border-radius: 13px;
+      background: var(--warning-soft);
+      border: 1px solid #F3D9A6;
+      color: #6B4105;
+      font-size: 13.5px;
+      line-height: 1.48;
+      margin-bottom: 18px;
+    }
+
+    .confirm-notice svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .drawer-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* Step 2 Live Register Pass */
+    .live-pass {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1.5px solid #0E5A52;
+      background: #FFFFFF;
+      box-shadow: 0 10px 26px rgba(14, 90, 82, 0.14);
+    }
+
+    .live-pass--expired {
+      border-color: var(--danger);
+      box-shadow: 0 8px 22px rgba(180, 56, 42, 0.14);
+    }
+
+    /* Animated Security Shimmer Bar */
+    .security-shimmer {
+      position: relative;
+      overflow: hidden;
+      padding: 11px 16px;
+      background: linear-gradient(
+        110deg,
+        #0A4640 0%,
+        #13756A 22%,
+        #C98A1A 45%,
+        #158477 68%,
+        #0A4640 100%
+      );
+      background-size: 260% 100%;
+      animation: securityGradient 3.6s linear infinite;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .security-shimmer::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        105deg,
+        transparent 20%,
+        rgba(255, 255, 255, 0.42) 48%,
+        rgba(255, 255, 255, 0.08) 54%,
+        transparent 75%
+      );
+      transform: translateX(-100%);
+      animation: shimmerSweep 1.9s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    .live-pass--expired .security-shimmer {
+      background: #8E2B20;
+      animation: none;
+    }
+
+    .live-pass--expired .security-shimmer::after {
+      display: none;
+    }
+
+    @keyframes securityGradient {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 260% 50%; }
+    }
+
+    @keyframes shimmerSweep {
+      0% { transform: translateX(-110%); }
+      100% { transform: translateX(120%); }
+    }
+
+    .security-shimmer__label {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+    }
+
+    .live-indicator-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #7CF5B8;
+      box-shadow: 0 0 0 3px rgba(124, 245, 184, 0.35);
+      animation: pulseTick 1s ease-in-out infinite;
+    }
+
+    .live-pass--expired .live-indicator-dot {
+      background: #FCA5A5;
+      box-shadow: none;
+      animation: none;
+    }
+
+    @keyframes pulseTick {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.84); }
+    }
+
+    .security-shimmer__brand {
+      position: relative;
+      z-index: 1;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      background: rgba(0, 0, 0, 0.25);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .live-pass__body {
+      padding: 18px;
+      text-align: center;
+    }
+
+    .live-clock-box {
+      background: #F4F8F7;
+      border: 1px solid #D9EAE7;
+      border-radius: 13px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+    }
+
+    .live-clock-box__label {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--brand-teal);
+    }
+
+    .live-clock-box__time {
+      font-family: var(--font-mono);
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--ink-primary);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.25;
+      margin-top: 2px;
+    }
+
+    .live-clock-box__date {
+      font-size: 12px;
+      color: var(--ink-secondary);
+      margin-top: 1px;
+    }
+
+    .pass-deal-info {
+      margin-bottom: 14px;
+    }
+
+    .pass-deal-info__restaurant {
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--brand-teal);
+    }
+
+    .pass-deal-info__title {
+      margin: 4px 0 6px;
+      font-family: var(--font-display);
+      font-size: 1.18rem;
+      line-height: 1.25;
+      color: var(--ink-primary);
+    }
+
+    .pass-deal-info__price {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 8px;
+      background: var(--gold-soft);
+      color: var(--gold-deep);
+      padding: 5px 14px;
+      border-radius: var(--radius-pill);
+      font-weight: 800;
+      font-size: 15px;
+    }
+
+    .pass-promo-ticket {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1.5px dashed var(--border-strong);
+      background: var(--bg-canvas);
+      margin-bottom: 14px;
+      text-align: left;
+    }
+
+    .pass-promo-ticket__label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-muted);
+    }
+
+    .pass-promo-ticket__code {
+      font-family: var(--font-mono);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--ink-primary);
+    }
+
+    .pass-promo-ticket__id {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-secondary);
+    }
+
+    .countdown-panel {
+      padding: 12px 14px;
+      border-radius: 13px;
+      background: #142B29;
+      color: #FFFFFF;
+    }
+
+    .live-pass--expired .countdown-panel {
+      background: var(--danger);
+    }
+
+    .countdown-panel__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .countdown-panel__label {
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .countdown-panel__timer {
+      font-family: var(--font-mono);
+      font-size: 1.45rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.03em;
+    }
+
+    .countdown-progress {
+      width: 100%;
+      height: 7px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.2);
+      overflow: hidden;
+    }
+
+    .countdown-progress__fill {
+      height: 100%;
+      width: 100%;
+      border-radius: 99px;
+      background: #6EE7B7;
+      transition: width 0.35s linear, background-color 0.3s ease;
+    }
+
+    .countdown-progress__fill.is-warning {
+      background: #FCD34D;
+    }
+
+    .countdown-progress__fill.is-urgent {
+      background: #FCA5A5;
+    }
+
+    .pass-footnote {
+      margin: 12px 0 0;
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    /* Footer */
+    .site-footer {
+      margin-top: auto;
+      background: #EFEAE0;
+      border-top: 1px solid var(--border-hairline);
+      padding: 26px 0 34px;
+      font-size: 13px;
+      color: var(--ink-secondary);
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    @media (min-width: 600px) {
+      .footer-grid {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .footer-brand {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--ink-primary);
+      margin-bottom: 3px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+
+    .footer-links a {
+      font-weight: 600;
+      color: var(--brand-teal);
+    }
+
+    .footer-legal {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid rgba(23, 33, 33, 0.09);
+      font-size: 12px;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Today's Community Sponsor Banner -->
+  <aside class="sponsor-bar" aria-label="Today's Community Sponsor">
+    <div class="container sponsor-bar__inner">
+      <div class="sponsor-bar__content">
+        <span class="sponsor-bar__eyebrow" id="sponsor-label">Today's Community Sponsor</span>
+        <span class="sponsor-bar__text">
+          <span class="sponsor-bar__name" id="sponsor-name">Nature Coast Coastal Realty</span>
+          — <span id="sponsor-tagline">Proudly supporting local Citrus County restaurants from Crystal River to Inverness.</span>
+        </span>
+      </div>
+      <a class="sponsor-bar__cta" id="sponsor-cta" href="mailto:hello@bestdeal352.com?subject=Community%20Sponsor%20-%20Best%20Deal%20352">
+        <span id="sponsor-cta-label">Sponsor Today</span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container">
+      <div class="brand-row">
+        <div class="brand-lockup">
+          <div class="brand-mark" aria-hidden="true">352</div>
+          <div>
+            <h1 class="brand-title" id="brand-title">Best Deal 352</h1>
+            <p class="brand-subtitle" id="brand-subtitle">Daily Lunch Specials in Citrus County, FL</p>
+          </div>
+        </div>
+        <div class="date-chip" aria-live="polite">
+          <span class="date-chip__day" id="today-date-label">Today</span>
+          <span id="updated-at-label">Loading feed…</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Search & Cuisine Filter Pills -->
+  <section class="controls-bar" aria-label="Search and filter lunch specials">
+    <div class="container">
+      <div class="search-box">
+        <span class="search-box__icon" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </span>
+        <label for="deal-search" class="sr-only">Search restaurants, dishes, or towns</label>
+        <input
+          id="deal-search"
+          class="search-box__input"
+          type="search"
+          placeholder="Search restaurant, dish, or town (e.g. Crystal River)…"
+          autocomplete="off"
+        />
+        <button
+          id="clear-search-btn"
+          class="search-box__clear"
+          type="button"
+          aria-label="Clear search"
+        >&times;</button>
+      </div>
+      <div id="category-pills" class="category-pills" role="tablist" aria-label="Cuisine categories"></div>
+    </div>
+  </section>
+
+  <!-- Deals Feed -->
+  <main>
+    <div class="container">
+      <div class="feed-meta">
+        <span class="feed-meta__count" id="results-count">Loading today's lunch specials…</span>
+        <span class="feed-meta__notice" id="feed-status"></span>
+      </div>
+
+      <div id="deals-list" class="deals-list" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand" id="footer-brand">Best Deal 352</div>
+          <div>Local daily lunch specials across Citrus County, FL (352).</div>
+        </div>
+        <nav class="footer-links" aria-label="Legal and policy links">
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms &amp; SMS Program</a>
+        </nav>
+      </div>
+      <div class="footer-legal">
+        Show your Live Register Pass at the counter before ordering. Specials are valid during listed lunch hours while supplies last; limit one claimed pass per restaurant every 12 hours. For SMS alerts, reply STOP to opt out or HELP for help. No mobile information or opt-in data is shared with third parties for marketing.
+      </div>
+    </div>
+  </footer>
+
+  <!-- 2-Step Tap-to-Claim Live Register Pass Modal / Drawer -->
+  <div
+    id="pass-drawer-backdrop"
+    class="drawer-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-heading"
+    aria-hidden="true"
+  >
+    <div class="drawer-panel" id="pass-drawer-panel">
+      <div class="drawer-handle" aria-hidden="true"></div>
+      <div class="drawer-header">
+        <span class="drawer-step-label" id="drawer-heading">Step 1 of 2 · Confirm at Register</span>
+        <button id="drawer-close-btn" class="drawer-close" type="button" aria-label="Close register pass">&times;</button>
+      </div>
+      <div class="drawer-content" id="drawer-content"></div>
+    </div>
+  </div>
+
+  <script>
+    const SITE_CONFIG = {
+      brandTitle: 'Best Deal 352',
+      townName: 'Citrus County, FL',
+      promoCode: 'DEAL352',
+      dataFeedUrl: './deals.json',
+      passDurationSeconds: 5 * 60,
+      claimLockHours: 12,
+      storageKeyPrefix: 'bestdeal352_claim_v1_',
+      sponsor: {
+        label: "Today's Community Sponsor",
+        name: 'Nature Coast Coastal Realty',
+        tagline: 'Proudly supporting local Citrus County restaurants from Crystal River to Inverness.',
+        ctaLabel: 'Sponsor Today',
+        ctaHref: 'mailto:hello@bestdeal352.com?subject=Community%20Sponsor%20-%20Best%20Deal%20352'
+      }
+    };
+
+    const FALLBACK_FEED = {
+      updatedAt: '2026-12-02T10:30:00-05:00',
+      deals: [
+        {
+          id: 'angelos-ny-pizzeria',
+          restaurant: "Angelo's NY Pizzeria",
+          category: 'Pizza & Italian',
+          town: 'Citrus Hills',
+          address: '2440 N Essex Ave, Hernando, FL 34442',
+          specialTitle: 'Two Jumbo NY Cheese Slices + Garlic Knots & Fountain Drink',
+          description: 'Hand-tossed 18-inch style slices baked crisp on stone decks, paired with two warm house garlic knots brushed with herb butter and a 20 oz fountain drink.',
+          price: 9.50,
+          regularPrice: 14.75,
+          validHours: '11:00 AM – 2:30 PM',
+          featured: true,
+          soldOut: false,
+          badge: 'Featured Lunch Pick'
+        },
+        {
+          id: 'beverly-hills-grill',
+          restaurant: 'Beverly Hills Grill',
+          category: 'American Diner',
+          town: 'Beverly Hills',
+          address: '3562 N Lecanto Hwy, Beverly Hills, FL 34465',
+          specialTitle: 'Classic Patty Melt Basket with Hand-Cut Fries & Sweet Tea',
+          description: 'Half-pound seared beef patty layered with caramelized sweet onions and melted Swiss on griddled marble rye, served with seasoned hand-cut fries and fresh-brewed tea.',
+          price: 10.95,
+          regularPrice: 15.50,
+          validHours: '11:00 AM – 3:00 PM',
+          featured: false,
+          soldOut: false,
+          badge: 'Local Favorite'
+        },
+        {
+          id: 'kings-bay-tacos',
+          restaurant: 'Kings Bay Tacos',
+          category: 'Tacos & Coastal',
+          town: 'Crystal River',
+          address: '618 NW US Hwy 19, Crystal River, FL 34428',
+          specialTitle: 'Three Gulf Mahi or Carne Asada Street Tacos + Chips & Salsa',
+          description: 'Three warm tortillas filled with blackened Gulf mahi or citrus-marinated carne asada, cilantro-lime slaw, and house verde crema, plus warm chips and fire-roasted salsa.',
+          price: 11.25,
+          regularPrice: 16.00,
+          validHours: '11:30 AM – 2:30 PM',
+          featured: false,
+          soldOut: false,
+          badge: 'Waterfront Pick'
+        }
+      ]
+    };
+
+    const state = {
+      deals: [],
+      updatedAt: null,
+      usingFallback: false,
+      searchQuery: '',
+      selectedCategory: 'All',
+      activeDrawerDealId: null,
+      drawerStep: 1, // 1 = confirm, 2 = live pass
+      passTickerId: null,
+      cardRefreshId: null
+    };
+
+    const dom = {
+      brandTitle: document.getElementById('brand-title'),
+      brandSubtitle: document.getElementById('brand-subtitle'),
+      footerBrand: document.getElementById('footer-brand'),
+      todayDateLabel: document.getElementById('today-date-label'),
+      updatedAtLabel: document.getElementById('updated-at-label'),
+      sponsorLabel: document.getElementById('sponsor-label'),
+      sponsorName: document.getElementById('sponsor-name'),
+      sponsorTagline: document.getElementById('sponsor-tagline'),
+      sponsorCta: document.getElementById('sponsor-cta'),
+      searchInput: document.getElementById('deal-search'),
+      clearSearchBtn: document.getElementById('clear-search-btn'),
+      categoryPills: document.getElementById('category-pills'),
+      resultsCount: document.getElementById('results-count'),
+      feedStatus: document.getElementById('feed-status'),
+      dealsList: document.getElementById('deals-list'),
+      drawerBackdrop: document.getElementById('pass-drawer-backdrop'),
+      drawerHeading: document.getElementById('drawer-heading'),
+      drawerContent: document.getElementById('drawer-content'),
+      drawerCloseBtn: document.getElementById('drawer-close-btn')
+    };
+
+    /* Utility Helpers */
+    function escapeHtml(value) {
+      return String(value ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function parsePrice(val) {
+      if (typeof val === 'number' && !Number.isNaN(val)) return val;
+      const cleaned = String(val ?? '').replace(/[^0-9.]/g, '');
+      const parsed = parseFloat(cleaned);
+      return Number.isNaN(parsed) ? 0 : parsed;
+    }
+
+    function formatCurrency(val) {
+      const num = parsePrice(val);
+      return '$' + num.toFixed(2);
+    }
+
+    function getSavingsInfo(price, regularPrice) {
+      const p = parsePrice(price);
+      const r = parsePrice(regularPrice);
+      if (r <= p || r <= 0) return null;
+      const diff = r - p;
+      const pct = Math.round((diff / r) * 100);
+      return {
+        amount: diff,
+        percent: pct,
+        label: `Save ${formatCurrency(diff)} (${pct}%)`
+      };
+    }
+
+    function formatCountdown(ms) {
+      const totalSeconds = Math.max(0, Math.ceil(ms / 1000));
+      const mins = Math.floor(totalSeconds / 60);
+      const secs = totalSeconds % 60;
+      return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+    }
+
+    function formatLockRemaining(ms) {
+      const totalMinutes = Math.max(1, Math.ceil(ms / 60000));
+      const hours = Math.floor(totalMinutes / 60);
+      const mins = totalMinutes % 60;
+      if (hours > 0 && mins > 0) return `${hours}h ${mins}m`;
+      if (hours > 0) return `${hours}h`;
+      return `${mins}m`;
+    }
+
+    function formatLiveClock(date) {
+      return date.toLocaleTimeString('en-US', {
+        hour: 'numeric',
+        minute: '2-digit',
+        second: '2-digit',
+        hour12: true
+      });
+    }
+
+    function formatLiveDate(date) {
+      return date.toLocaleDateString('en-US', {
+        weekday: 'short',
+        month: 'short',
+        day: 'numeric',
+        year: 'numeric'
+      });
+    }
+
+    function formatUpdatedAt(iso) {
+      if (!iso) return 'Updated today';
+      const dt = new Date(iso);
+      if (Number.isNaN(dt.getTime())) return 'Updated today';
+      return 'Updated ' + dt.toLocaleTimeString('en-US', {
+        hour: 'numeric',
+        minute: '2-digit',
+        hour12: true
+      });
+    }
+
+    /* 12-Hour LocalStorage Claim Lock per Restaurant */
+    function getClaimStorageKey(dealId) {
+      return `${SITE_CONFIG.storageKeyPrefix}${dealId}`;
+    }
+
+    function getClaimRecord(dealId) {
+      try {
+        const raw = localStorage.getItem(getClaimStorageKey(dealId));
+        if (!raw) return null;
+        const record = JSON.parse(raw);
+        if (!record || typeof record.lockUntil !== 'number') return null;
+        if (Date.now() >= record.lockUntil) {
+          localStorage.removeItem(getClaimStorageKey(dealId));
+          return null;
+        }
+        return record;
+      } catch {
+        return null;
+      }
+    }
+
+    function createClaimRecord(dealId) {
+      const now = Date.now();
+      const passDurationMs = SITE_CONFIG.passDurationSeconds * 1000;
+      const lockDurationMs = SITE_CONFIG.claimLockHours * 60 * 60 * 1000;
+      const randomToken = Math.random().toString(36).slice(2, 6).toUpperCase();
+      const record = {
+        dealId,
+        claimedAt: now,
+        expiresAt: now + passDurationMs,
+        lockUntil: now + lockDurationMs,
+        passRef: `352-${randomToken}`
+      };
+      try {
+        localStorage.setItem(getClaimStorageKey(dealId), JSON.stringify(record));
+      } catch {
+        // Private browsing or storage unavailable; pass still works in-session
+      }
+      return record;
+    }
+
+    function getClaimStatus(dealId) {
+      const record = getClaimRecord(dealId);
+      if (!record) return { status: 'available', record: null };
+      const now = Date.now();
+      if (now < record.expiresAt) {
+        return {
+          status: 'active',
+          record,
+          remainingPassMs: record.expiresAt - now,
+          remainingLockMs: record.lockUntil - now
+        };
+      }
+      if (now < record.lockUntil) {
+        return {
+          status: 'locked',
+          record,
+          remainingPassMs: 0,
+          remainingLockMs: record.lockUntil - now
+        };
+      }
+      return { status: 'available', record: null };
+    }
+
+    /* Apply SITE_CONFIG to Page Chrome */
+    function hydrateConfig() {
+      document.title = `${SITE_CONFIG.brandTitle} — Daily Lunch Specials in ${SITE_CONFIG.townName}`;
+      dom.brandTitle.textContent = SITE_CONFIG.brandTitle;
+      dom.brandSubtitle.textContent = `Daily Lunch Specials in ${SITE_CONFIG.townName}`;
+      dom.footerBrand.textContent = SITE_CONFIG.brandTitle;
+
+      const today = new Date();
+      dom.todayDateLabel.textContent = today.toLocaleDateString('en-US', {
+        weekday: 'short',
+        month: 'short',
+        day: 'numeric'
+      });
+
+      if (SITE_CONFIG.sponsor) {
+        dom.sponsorLabel.textContent = SITE_CONFIG.sponsor.label;
+        dom.sponsorName.textContent = SITE_CONFIG.sponsor.name;
+        dom.sponsorTagline.textContent = SITE_CONFIG.sponsor.tagline;
+        document.getElementById('sponsor-cta-label').textContent = SITE_CONFIG.sponsor.ctaLabel;
+        dom.sponsorCta.href = SITE_CONFIG.sponsor.ctaHref;
+      }
+    }
+
+    /* Load Deals Feed with Embedded Offline Fallback */
+    async function loadDealsFeed() {
+      let feedData = null;
+      try {
+        const response = await fetch(SITE_CONFIG.dataFeedUrl, { cache: 'no-store' });
+        if (!response.ok) {
+          throw new Error(`HTTP ${response.status}`);
+        }
+        const json = await response.json();
+        if (!json || !Array.isArray(json.deals)) {
+          throw new Error('Invalid deals feed shape');
+        }
+        feedData = json;
+        state.usingFallback = false;
+      } catch {
+        feedData = FALLBACK_FEED;
+        state.usingFallback = true;
+      }
+
+      state.updatedAt = feedData.updatedAt || null;
+      state.deals = sortDeals(feedData.deals);
+
+      dom.updatedAtLabel.textContent = formatUpdatedAt(state.updatedAt);
+      if (state.usingFallback) {
+        dom.feedStatus.textContent = 'Offline sample feed';
+        dom.feedStatus.className = 'feed-meta__notice is-offline';
+      } else {
+        dom.feedStatus.textContent = `Code: ${SITE_CONFIG.promoCode}`;
+        dom.feedStatus.className = 'feed-meta__notice';
+      }
+
+      renderCategoryPills();
+      renderDeals();
+    }
+
+    function sortDeals(deals) {
+      return [...deals].sort((a, b) => {
+        // Non-sold-out featured picks pin first
+        const aPin = Boolean(a.featured) && !a.soldOut ? 1 : 0;
+        const bPin = Boolean(b.featured) && !b.soldOut ? 1 : 0;
+        if (aPin !== bPin) return bPin - aPin;
+        // Available before sold out
+        if (Boolean(a.soldOut) !== Boolean(b.soldOut)) {
+          return a.soldOut ? 1 : -1;
+        }
+        return 0;
+      });
+    }
+
+    function getFilteredDeals() {
+      const q = state.searchQuery.trim().toLowerCase();
+      return state.deals.filter((deal) => {
+        const matchesCategory =
+          state.selectedCategory === 'All' || deal.category === state.selectedCategory;
+        if (!matchesCategory) return false;
+        if (!q) return true;
+        const haystack = [
+          deal.restaurant,
+          deal.specialTitle,
+          deal.description,
+          deal.category,
+          deal.town,
+          deal.address,
+          deal.badge
+        ]
+          .join(' ')
+          .toLowerCase();
+        return haystack.includes(q);
+      });
+    }
+
+    /* Render Category Filter Pills */
+    function renderCategoryPills() {
+      const counts = new Map();
+      state.deals.forEach((deal) => {
+        const cat = deal.category || 'Specials';
+        counts.set(cat, (counts.get(cat) || 0) + 1);
+      });
+
+      const categories = ['All', ...counts.keys()];
+      dom.categoryPills.innerHTML = categories
+        .map((cat) => {
+          const isActive = state.selectedCategory === cat;
+          const count = cat === 'All' ? state.deals.length : counts.get(cat);
+          const label = cat === 'All' ? 'All Specials' : cat;
+          return `
+            <button
+              type="button"
+              class="pill-btn ${isActive ? 'is-active' : ''}"
+              role="tab"
+              aria-selected="${isActive}"
+              data-category="${escapeHtml(cat)}"
+            >
+              <span>${escapeHtml(label)}</span>
+              <span class="pill-btn__count">${count}</span>
+            </button>
+          `;
+        })
+        .join('');
+    }
+
+    /* Render Deal Cards */
+    function renderDeals() {
+      const filtered = getFilteredDeals();
+      const total = state.deals.length;
+
+      dom.resultsCount.textContent =
+        filtered.length === total
+          ? `${total} local lunch ${total === 1 ? 'special' : 'specials'} today`
+          : `Showing ${filtered.length} of ${total} lunch specials`;
+
+      if (filtered.length === 0) {
+        dom.dealsList.innerHTML = `
+          <div class="empty-state">
+            <h2 class="empty-state__title">No lunch specials match your filter</h2>
+            <p class="empty-state__text">Try another restaurant, dish, or Citrus County town, or browse all of today's specials.</p>
+            <button type="button" class="btn-secondary" id="reset-filters-btn">Show all specials</button>
+          </div>
+        `;
+        const resetBtn = document.getElementById('reset-filters-btn');
+        if (resetBtn) {
+          resetBtn.addEventListener('click', () => {
+            state.searchQuery = '';
+            state.selectedCategory = 'All';
+            dom.searchInput.value = '';
+            dom.clearSearchBtn.classList.remove('is-visible');
+            renderCategoryPills();
+            renderDeals();
+          });
+        }
+        return;
+      }
+
+      dom.dealsList.innerHTML = filtered.map(renderDealCard).join('');
+    }
+
+    function renderDealCard(deal) {
+      const isFeatured = Boolean(deal.featured) && !deal.soldOut;
+      const isSoldOut = Boolean(deal.soldOut);
+      const savings = getSavingsInfo(deal.price, deal.regularPrice);
+      const claimInfo = getClaimStatus(deal.id);
+      const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
+        `${deal.restaurant} ${deal.address}`
+      )}`;
+
+      let buttonHtml = '';
+      if (isSoldOut) {
+        buttonHtml = `
+          <button type="button" class="claim-btn" disabled>
+            Sold Out for Today
+          </button>
+        `;
+      } else if (claimInfo.status === 'active') {
+        buttonHtml = `
+          <button type="button" class="claim-btn claim-btn--active" data-claim-id="${escapeHtml(deal.id)}">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Live Pass Active (${formatCountdown(claimInfo.remainingPassMs)}) — View Pass
+          </button>
+        `;
+      } else if (claimInfo.status === 'locked') {
+        buttonHtml = `
+          <button type="button" class="claim-btn claim-btn--locked" disabled>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Claimed · Next Pass in ${formatLockRemaining(claimInfo.remainingLockMs)}
+          </button>
+        `;
+      } else {
+        buttonHtml = `
+          <button type="button" class="claim-btn" data-claim-id="${escapeHtml(deal.id)}">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg>
+            Tap to Claim Register Pass
+          </button>
+        `;
+      }
+
+      const ribbonHtml = isFeatured
+        ? `
+          <div class="featured-ribbon">
+            <span class="featured-ribbon__left">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/></svg>
+              ${escapeHtml(deal.badge || 'Featured Lunch Pick')}
+            </span>
+            <span class="featured-ribbon__pin">Pinned Today</span>
+          </div>
+        `
+        : '';
+
+      const badgeTagHtml =
+        !isFeatured && deal.badge && !isSoldOut
+          ? `<span class="tag tag--badge">${escapeHtml(deal.badge)}</span>`
+          : '';
+
+      const soldOutTagHtml = isSoldOut
+        ? `<span class="tag tag--soldout">Sold Out</span>`
+        : '';
+
+      return `
+        <article class="deal-card ${isFeatured ? 'deal-card--featured' : ''} ${isSoldOut ? 'deal-card--soldout' : ''}" data-deal-id="${escapeHtml(deal.id)}">
+          ${ribbonHtml}
+          <div class="deal-card__body">
+            <div class="deal-card__top">
+              <div class="deal-card__tags">
+                <span class="tag tag--category">${escapeHtml(deal.category)}</span>
+                ${badgeTagHtml}
+                ${soldOutTagHtml}
+              </div>
+              <div class="price-block">
+                <div class="price-block__current">${formatCurrency(deal.price)}</div>
+                ${
+                  savings
+                    ? `
+                      <div class="price-block__compare">
+                        <span class="price-block__regular">${formatCurrency(deal.regularPrice)}</span>
+                        <span class="price-block__save">-${savings.percent}%</span>
+                      </div>
+                    `
+                    : ''
+                }
+              </div>
+            </div>
+
+            <div class="deal-card__restaurant">
+              <span>${escapeHtml(deal.restaurant)}</span>
+              <span class="deal-card__town-dot" aria-hidden="true">&bull;</span>
+              <span class="deal-card__town">${escapeHtml(deal.town)}</span>
+            </div>
+
+            <h2 class="deal-card__title">${escapeHtml(deal.specialTitle)}</h2>
+            <p class="deal-card__desc">${escapeHtml(deal.description)}</p>
+
+            <div class="deal-card__details">
+              <span class="detail-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span><strong>Lunch:</strong> ${escapeHtml(deal.validHours)}</span>
+              </span>
+              <span class="detail-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>${escapeHtml(deal.address)}</span>
+                <a class="detail-item__map" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">Map &rarr;</a>
+              </span>
+            </div>
+
+            <div class="deal-card__actions">
+              ${buttonHtml}
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    /* 2-Step Tap-to-Claim Live Register Pass Modal/Drawer */
+    function openClaimDrawer(dealId) {
+      const deal = state.deals.find((d) => d.id === dealId);
+      if (!deal || deal.soldOut) return;
+
+      const claimInfo = getClaimStatus(deal.id);
+      if (claimInfo.status === 'locked') {
+        renderDeals();
+        return;
+      }
+
+      state.activeDrawerDealId = deal.id;
+      state.drawerStep = claimInfo.status === 'active' ? 2 : 1;
+
+      dom.drawerBackdrop.classList.add('is-open');
+      dom.drawerBackdrop.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('modal-open');
+
+      renderDrawer();
+    }
+
+    function closeClaimDrawer() {
+      stopPassTicker();
+      state.activeDrawerDealId = null;
+      dom.drawerBackdrop.classList.remove('is-open');
+      dom.drawerBackdrop.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('modal-open');
+      renderDeals();
+    }
+
+    function stopPassTicker() {
+      if (state.passTickerId !== null) {
+        clearInterval(state.passTickerId);
+        state.passTickerId = null;
+      }
+    }
+
+    function renderDrawer() {
+      stopPassTicker();
+      const deal = state.deals.find((d) => d.id === state.activeDrawerDealId);
+      if (!deal) return;
+
+      if (state.drawerStep === 1) {
+        renderDrawerStepOne(deal);
+      } else {
+        renderDrawerStepTwo(deal);
+      }
+    }
+
+    function renderDrawerStepOne(deal) {
+      dom.drawerHeading.textContent = 'Step 1 of 2 · Confirm at Register';
+      const savings = getSavingsInfo(deal.price, deal.regularPrice);
+
+      dom.drawerContent.innerHTML = `
+        <div class="confirm-summary">
+          <div class="confirm-summary__restaurant">${escapeHtml(deal.restaurant)} &bull; ${escapeHtml(deal.town)}</div>
+          <h3 class="confirm-summary__title">${escapeHtml(deal.specialTitle)}</h3>
+          <div class="confirm-summary__row">
+            <span>Valid ${escapeHtml(deal.validHours)}</span>
+            <span class="confirm-summary__price">${formatCurrency(deal.price)}</span>
+          </div>
+          ${
+            savings
+              ? `<div style="margin-top:6px;font-size:12px;font-weight:700;color:#166534;">${escapeHtml(savings.label)} off regular ${formatCurrency(deal.regularPrice)}</div>`
+              : ''
+          }
+        </div>
+
+        <div class="confirm-notice">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <div>
+            <strong>Wait until you're ready to order.</strong> Tapping below starts your <strong>5-minute live register pass</strong> and locks this restaurant on your device for <strong>${SITE_CONFIG.claimLockHours} hours</strong>.
+          </div>
+        </div>
+
+        <div class="drawer-actions">
+          <button type="button" class="claim-btn" id="activate-pass-btn">
+            Activate 5-Minute Live Pass
+          </button>
+          <button type="button" class="btn-secondary" id="cancel-step1-btn">
+            Not at the register yet
+          </button>
+        </div>
+      `;
+
+      document.getElementById('activate-pass-btn').addEventListener('click', () => {
+        const existing = getClaimStatus(deal.id);
+        if (existing.status === 'available') {
+          createClaimRecord(deal.id);
+        }
+        state.drawerStep = 2;
+        renderDeals();
+        renderDrawer();
+      });
+
+      document.getElementById('cancel-step1-btn').addEventListener('click', closeClaimDrawer);
+    }
+
+    function renderDrawerStepTwo(deal) {
+      dom.drawerHeading.textContent = 'Step 2 of 2 · Live Register Pass';
+      const claimInfo = getClaimStatus(deal.id);
+      const record = claimInfo.record;
+      const now = new Date();
+      const totalDurationMs = SITE_CONFIG.passDurationSeconds * 1000;
+      const isExpired = !record || Date.now() >= record.expiresAt;
+      const remainingMs = isExpired ? 0 : Math.max(0, record.expiresAt - Date.now());
+
+      dom.drawerContent.innerHTML = `
+        <div class="live-pass ${isExpired ? 'live-pass--expired' : ''}" id="live-pass-card">
+          <div class="security-shimmer">
+            <span class="security-shimmer__label">
+              <span class="live-indicator-dot" aria-hidden="true"></span>
+              <span id="pass-security-text">${isExpired ? 'PASS EXPIRED' : 'LIVE VERIFIED PASS · SHOW CASHIER'}</span>
+            </span>
+            <span class="security-shimmer__brand">${escapeHtml(SITE_CONFIG.brandTitle)}</span>
+          </div>
+
+          <div class="live-pass__body">
+            <div class="live-clock-box">
+              <div class="live-clock-box__label">Real-Time Local Clock (Anti-Screenshot)</div>
+              <div class="live-clock-box__time" id="live-clock-time">${formatLiveClock(now)}</div>
+              <div class="live-clock-box__date" id="live-clock-date">${formatLiveDate(now)}</div>
+            </div>
+
+            <div class="pass-deal-info">
+              <div class="pass-deal-info__restaurant">${escapeHtml(deal.restaurant)}</div>
+              <h3 class="pass-deal-info__title">${escapeHtml(deal.specialTitle)}</h3>
+              <div class="pass-deal-info__price">
+                <span>Special Price: ${formatCurrency(deal.price)}</span>
+              </div>
+            </div>
+
+            <div class="pass-promo-ticket">
+              <div>
+                <div class="pass-promo-ticket__label">Register Code</div>
+                <div class="pass-promo-ticket__code">${escapeHtml(SITE_CONFIG.promoCode)}</div>
+              </div>
+              <div class="pass-promo-ticket__id">
+                <div class="pass-promo-ticket__label">Pass ID</div>
+                <div>${escapeHtml(record ? record.passRef : '352-DONE')}</div>
+              </div>
+            </div>
+
+            <div class="countdown-panel">
+              <div class="countdown-panel__top">
+                <span class="countdown-panel__label" id="countdown-label">
+                  ${isExpired ? '5-Minute Window Ended' : 'Time Remaining to Redeem'}
+                </span>
+                <span class="countdown-panel__timer" id="countdown-timer">
+                  ${isExpired ? '00:00' : formatCountdown(remainingMs)}
+                </span>
+              </div>
+              <div class="countdown-progress" aria-hidden="true">
+                <div
+                  class="countdown-progress__fill"
+                  id="countdown-progress-fill"
+                  style="width: ${isExpired ? 0 : Math.min(100, (remainingMs / totalDurationMs) * 100)}%"
+                ></div>
+              </div>
+            </div>
+
+            <p class="pass-footnote" id="pass-footnote">
+              ${
+                isExpired
+                  ? `This pass has expired. Claim lock is active for ${SITE_CONFIG.claimLockHours} hours per restaurant.`
+                  : `Show this moving screen to the cashier. Limit 1 claim per restaurant every ${SITE_CONFIG.claimLockHours} hours.`
+              }
+            </p>
+          </div>
+        </div>
+
+        <div class="drawer-actions" style="margin-top:14px;">
+          <button type="button" class="btn-secondary" id="done-pass-btn">Done</button>
+        </div>
+      `;
+
+      document.getElementById('done-pass-btn').addEventListener('click', closeClaimDrawer);
+
+      let expiredHandled = isExpired;
+
+      const updateLivePassTick = () => {
+        const currentNow = new Date();
+        const clockTimeEl = document.getElementById('live-clock-time');
+        const clockDateEl = document.getElementById('live-clock-date');
+        const timerEl = document.getElementById('countdown-timer');
+        const fillEl = document.getElementById('countdown-progress-fill');
+        const labelEl = document.getElementById('countdown-label');
+        const securityTextEl = document.getElementById('pass-security-text');
+        const footnoteEl = document.getElementById('pass-footnote');
+        const cardEl = document.getElementById('live-pass-card');
+
+        if (!clockTimeEl) return;
+
+        clockTimeEl.textContent = formatLiveClock(currentNow);
+        clockDateEl.textContent = formatLiveDate(currentNow);
+
+        const freshInfo = getClaimStatus(deal.id);
+        if (freshInfo.status !== 'active') {
+          timerEl.textContent = '00:00';
+          fillEl.style.width = '0%';
+          fillEl.className = 'countdown-progress__fill is-urgent';
+          labelEl.textContent = '5-Minute Window Ended';
+          securityTextEl.textContent = 'PASS EXPIRED';
+          footnoteEl.textContent = `This pass has expired. You can claim ${deal.restaurant} again in ${formatLockRemaining(
+            freshInfo.remainingLockMs || SITE_CONFIG.claimLockHours * 3600000
+          )}.`;
+          cardEl.classList.add('live-pass--expired');
+          if (!expiredHandled) {
+            expiredHandled = true;
+            renderDeals();
+          }
+          return;
+        }
+
+        const msLeft = freshInfo.remainingPassMs;
+        const pct = Math.max(0, Math.min(100, (msLeft / totalDurationMs) * 100));
+        timerEl.textContent = formatCountdown(msLeft);
+        fillEl.style.width = `${pct}%`;
+        fillEl.className = 'countdown-progress__fill';
+        if (msLeft <= 20000) {
+          fillEl.classList.add('is-urgent');
+        } else if (msLeft <= 60000) {
+          fillEl.classList.add('is-warning');
+        }
+      };
+
+      updateLivePassTick();
+      state.passTickerId = setInterval(updateLivePassTick, 250);
+    }
+
+    /* Event Listeners */
+    function bindEvents() {
+      dom.searchInput.addEventListener('input', (e) => {
+        state.searchQuery = e.target.value;
+        dom.clearSearchBtn.classList.toggle('is-visible', state.searchQuery.length > 0);
+        renderDeals();
+      });
+
+      dom.clearSearchBtn.addEventListener('click', () => {
+        state.searchQuery = '';
+        dom.searchInput.value = '';
+        dom.clearSearchBtn.classList.remove('is-visible');
+        dom.searchInput.focus();
+        renderDeals();
+      });
+
+      dom.categoryPills.addEventListener('click', (e) => {
+        const btn = e.target.closest('.pill-btn');
+        if (!btn) return;
+        state.selectedCategory = btn.dataset.category || 'All';
+        renderCategoryPills();
+        renderDeals();
+      });
+
+      dom.dealsList.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-claim-id]');
+        if (!btn || btn.disabled) return;
+        openClaimDrawer(btn.dataset.claimId);
+      });
+
+      dom.drawerCloseBtn.addEventListener('click', closeClaimDrawer);
+
+      dom.drawerBackdrop.addEventListener('click', (e) => {
+        if (e.target === dom.drawerBackdrop) {
+          closeClaimDrawer();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && dom.drawerBackdrop.classList.contains('is-open')) {
+          closeClaimDrawer();
+        }
+      });
+
+      // Keep active pass button countdowns & 12-hour lock labels fresh on the main feed
+      state.cardRefreshId = setInterval(() => {
+        if (!dom.drawerBackdrop.classList.contains('is-open') && state.deals.length > 0) {
+          const hasAnyClaim = state.deals.some((d) => getClaimRecord(d.id) !== null);
+          if (hasAnyClaim) {
+            renderDeals();
+          }
+        }
+      }, 1000);
+    }
+
+    /* Boot */
+    hydrateConfig();
+    bindEvents();
+    loadDealsFeed();
+  </script>
+</body>
+</html>

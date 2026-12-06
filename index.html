@@ -3,57 +3,70 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Best Deal 352 — Daily Lunch Specials in Citrus County, FL</title>
-  <meta name="description" content="Discover today's best local lunch specials across Citrus County, FL (352). Claim instant live register passes at neighborhood restaurants in Citrus Hills, Beverly Hills, and Crystal River." />
-  <meta name="theme-color" content="#0E5A52" />
+  <title>BestDeal 352 — Daily Lunch Specials in Citrus County, FL</title>
+  <meta name="description" content="Discover today's best local lunch specials across Citrus County, FL (352). Claim instant live register passes at neighborhood restaurants in Citrus Hills, Inverness, Crystal River, Homosassa, Beverly Hills, Floral City, and Lecanto." />
+  <meta name="theme-color" content="#003893" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon-192.png" />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-canvas: #FAF7F2;
+      /* Official BestDeal 352 Brand Palette */
+      --citrus-orange: #FA5A00;
+      --warm-tangerine: #FF7A29;
+      --burnt-rust: #9E3208;
+      --royal-blue: #003893;
+      --royal-blue-deep: #002563;
+      --harbor-teal: #007C77;
+      --harbor-teal-hover: #00615D;
+
+      /* Tints & Surfaces */
+      --citrus-soft: #FFF3EB;
+      --citrus-border: #FFC49E;
+      --royal-soft: #EBF1FC;
+      --royal-border: #C4D6F5;
+      --teal-soft: #E5F4F3;
+      --teal-border: #B2DDD9;
+
+      --bg-canvas: #F9F7F3;
       --bg-surface: #FFFFFF;
-      --bg-subtle: #F3EEE5;
-      --bg-featured: linear-gradient(180deg, #FFFBF0 0%, #FFFFFF 46%);
+      --bg-subtle: #F1ECE4;
+      --bg-featured: linear-gradient(180deg, #FFF7F0 0%, #FFFFFF 52%);
 
-      --ink-primary: #172121;
-      --ink-secondary: #4B5756;
-      --ink-muted: #707D7B;
+      --ink-primary: #102033;
+      --ink-secondary: #435366;
+      --ink-muted: #667588;
 
-      --brand-teal: #0E5A52;
-      --brand-teal-hover: #0A4640;
-      --brand-teal-soft: #E6F2F0;
+      --danger: #B42318;
+      --danger-soft: #FEF0EE;
+      --warning: #9E3208;
+      --warning-soft: #FFF4EC;
+      --success: #007C77;
+      --success-soft: #E5F4F3;
 
-      --gold-deep: #8C5B0A;
-      --gold-accent: #C98A1A;
-      --gold-border: #DFB358;
-      --gold-soft: #FBF1D6;
+      --border-hairline: #E5DED3;
+      --border-strong: #CFC5B6;
 
-      --danger: #B4382A;
-      --danger-soft: #FCECE9;
-      --warning: #B5690A;
-      --warning-soft: #FEF4E2;
-      --success: #166534;
-      --success-soft: #E8F7EE;
-
-      --border-hairline: #E6DFD3;
-      --border-strong: #D5CBB9;
-
-      --shadow-xs: 0 1px 2px rgba(23, 33, 33, 0.05);
-      --shadow-card: 0 4px 16px -4px rgba(23, 33, 33, 0.07), 0 1px 3px rgba(23, 33, 33, 0.04);
-      --shadow-featured: 0 10px 28px -8px rgba(168, 114, 18, 0.18), 0 2px 6px rgba(168, 114, 18, 0.08);
-      --shadow-sheet: 0 -10px 40px rgba(15, 23, 23, 0.24);
+      --shadow-xs: 0 1px 2px rgba(0, 37, 99, 0.05);
+      --shadow-card: 0 6px 20px -6px rgba(0, 37, 99, 0.08), 0 1px 3px rgba(16, 32, 51, 0.05);
+      --shadow-card-hover: 0 14px 30px -10px rgba(0, 56, 147, 0.14), 0 3px 8px rgba(16, 32, 51, 0.06);
+      --shadow-featured: 0 14px 32px -10px rgba(250, 90, 0, 0.2), 0 2px 8px rgba(158, 50, 8, 0.08);
+      --shadow-sheet: 0 -12px 44px rgba(0, 22, 58, 0.3);
 
       --radius-sm: 10px;
       --radius-md: 16px;
       --radius-lg: 22px;
       --radius-pill: 999px;
 
-      --font-display: 'Fraunces', Georgia, serif;
+      --font-display: 'Outfit', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-      --max-width: 720px;
+      --max-width: 1040px;
     }
 
     *, *::before, *::after {
@@ -83,7 +96,7 @@
     }
 
     a {
-      color: var(--brand-teal);
+      color: var(--royal-blue);
       text-decoration: none;
     }
 
@@ -91,7 +104,7 @@
       text-decoration: underline;
     }
 
-    button, input {
+    button, input, select {
       font-family: inherit;
     }
 
@@ -99,14 +112,14 @@
       width: 100%;
       max-width: var(--max-width);
       margin: 0 auto;
-      padding-inline: 16px;
+      padding-inline: 18px;
     }
 
     /* Community Sponsor Top Banner */
     .sponsor-bar {
-      background: #142B29;
-      color: #F3F6F5;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      background: linear-gradient(95deg, var(--royal-blue-deep) 0%, var(--royal-blue) 100%);
+      color: #F4F8FF;
+      border-bottom: 2px solid var(--citrus-orange);
     }
 
     .sponsor-bar__inner {
@@ -118,26 +131,45 @@
       flex-wrap: wrap;
     }
 
+    .sponsor-bar__brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      flex: 1 1 280px;
+    }
+
+    .sponsor-bar__logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      box-shadow: 0 3px 10px rgba(0, 18, 48, 0.25);
+      object-fit: contain;
+      flex-shrink: 0;
+      display: block;
+    }
+
     .sponsor-bar__content {
       display: flex;
       flex-direction: column;
       gap: 2px;
       min-width: 0;
-      flex: 1 1 240px;
     }
 
     .sponsor-bar__eyebrow {
       font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.09em;
+      font-weight: 800;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: #E7C26B;
+      color: var(--warm-tangerine);
     }
 
     .sponsor-bar__text {
       font-size: 13px;
-      line-height: 1.35;
-      color: #E8EFEE;
+      line-height: 1.38;
+      color: #DCE8FC;
     }
 
     .sponsor-bar__name {
@@ -148,74 +180,122 @@
     .sponsor-bar__cta {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
-      padding: 6px 12px;
+      gap: 6px;
+      padding: 6px 14px;
       border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.11);
+      background: rgba(255, 255, 255, 0.12);
       color: #FFFFFF;
       font-size: 12px;
-      font-weight: 600;
+      font-weight: 700;
       white-space: nowrap;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      transition: background 0.18s ease, transform 0.18s ease;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
     }
 
     .sponsor-bar__cta:hover {
-      background: rgba(255, 255, 255, 0.2);
+      background: var(--citrus-orange);
+      border-color: var(--warm-tangerine);
+      color: #FFFFFF;
       text-decoration: none;
       transform: translateY(-1px);
     }
 
-    /* Header */
+    /* Site Header */
     .site-header {
-      padding: 22px 0 14px;
-      background: linear-gradient(180deg, #FFFDF9 0%, var(--bg-canvas) 100%);
+      padding: 20px 0 18px;
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF8 72%, var(--bg-canvas) 100%);
+      border-bottom: 1px solid rgba(229, 222, 211, 0.65);
     }
 
     .brand-row {
       display: flex;
-      align-items: flex-start;
+      align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 18px;
+      flex-wrap: wrap;
     }
 
     .brand-lockup {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 18px;
+      min-width: 0;
+      flex: 1 1 320px;
     }
 
-    .brand-mark {
-      width: 44px;
-      height: 44px;
-      border-radius: 13px;
-      background: var(--brand-teal);
-      color: #FFFDF8;
-      display: grid;
-      place-items: center;
-      font-family: var(--font-display);
-      font-weight: 700;
-      font-size: 16px;
-      letter-spacing: -0.02em;
+    .brand-logo-link {
+      display: inline-flex;
+      align-items: center;
       flex-shrink: 0;
-      box-shadow: 0 4px 12px rgba(14, 90, 82, 0.24);
+      text-decoration: none;
+    }
+
+    .brand-logo-img {
+      height: 108px;
+      width: auto;
+      display: block;
+      filter: drop-shadow(0 4px 10px rgba(0, 37, 99, 0.08));
+      transition: transform 0.2s ease;
+    }
+
+    .brand-logo-link:hover .brand-logo-img {
+      transform: translateY(-1px);
+    }
+
+    .brand-divider {
+      width: 1px;
+      height: 58px;
+      background: var(--border-hairline);
+      flex-shrink: 0;
+      display: none;
+    }
+
+    @media (min-width: 600px) {
+      .brand-divider {
+        display: block;
+      }
+    }
+
+    .brand-copy {
+      min-width: 0;
+    }
+
+    .brand-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--harbor-teal);
+      margin-bottom: 3px;
     }
 
     .brand-title {
       margin: 0;
       font-family: var(--font-display);
-      font-size: clamp(1.55rem, 5vw, 2rem);
-      font-weight: 700;
-      line-height: 1.1;
-      letter-spacing: -0.025em;
-      color: var(--ink-primary);
+      font-size: clamp(1.32rem, 3.2vw, 1.78rem);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--royal-blue);
     }
 
     .brand-subtitle {
-      margin: 3px 0 0;
+      margin: 4px 0 0;
       font-size: 13.5px;
       color: var(--ink-secondary);
       font-weight: 500;
+      max-width: 440px;
+    }
+
+    .header-meta {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+      flex-shrink: 0;
     }
 
     .date-chip {
@@ -225,14 +305,62 @@
       text-align: right;
       font-size: 12px;
       color: var(--ink-muted);
-      flex-shrink: 0;
-      padding-top: 2px;
     }
 
     .date-chip__day {
-      font-weight: 700;
+      font-weight: 800;
       color: var(--ink-primary);
-      font-size: 12.5px;
+      font-size: 13px;
+    }
+
+    .owner-jump-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--citrus-soft);
+      border: 1px solid var(--citrus-border);
+      color: var(--burnt-rust);
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .owner-jump-link:hover {
+      background: var(--citrus-orange);
+      border-color: var(--citrus-orange);
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    @media (max-width: 599px) {
+      .site-header {
+        padding: 16px 0 14px;
+      }
+
+      .brand-logo-img {
+        height: 76px;
+      }
+
+      .brand-lockup {
+        gap: 14px;
+      }
+
+      .header-meta {
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 10px;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .date-chip {
+        align-items: flex-start;
+        text-align: left;
+      }
     }
 
     /* Sticky Search & Filter Controls */
@@ -240,17 +368,25 @@
       position: sticky;
       top: 0;
       z-index: 30;
-      background: rgba(250, 247, 242, 0.92);
+      background: rgba(249, 247, 243, 0.94);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(230, 223, 211, 0.75);
-      padding: 10px 0 12px;
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 12px 0 12px;
+    }
+
+    .search-row {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
     }
 
     .search-box {
       position: relative;
       display: flex;
       align-items: center;
+      flex: 1 1 260px;
     }
 
     .search-box__icon {
@@ -270,7 +406,7 @@
       border: 1.5px solid var(--border-hairline);
       background: var(--bg-surface);
       color: var(--ink-primary);
-      font-size: 15px;
+      font-size: 14.5px;
       box-shadow: var(--shadow-xs);
       transition: border-color 0.16s ease, box-shadow 0.16s ease;
     }
@@ -281,8 +417,8 @@
 
     .search-box__input:focus {
       outline: none;
-      border-color: var(--brand-teal);
-      box-shadow: 0 0 0 3px rgba(14, 90, 82, 0.12);
+      border-color: var(--royal-blue);
+      box-shadow: 0 0 0 3px rgba(0, 56, 147, 0.13);
     }
 
     .search-box__clear {
@@ -310,13 +446,69 @@
       background: var(--border-hairline);
     }
 
+    .town-select-wrap {
+      position: relative;
+      flex: 0 1 210px;
+      min-width: 168px;
+    }
+
+    .town-select-wrap__icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--citrus-orange);
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+    }
+
+    .town-select {
+      width: 100%;
+      height: 44px;
+      padding: 0 34px 0 34px;
+      border-radius: 13px;
+      border: 1.5px solid var(--border-hairline);
+      background: var(--bg-surface);
+      color: var(--ink-primary);
+      font-size: 14px;
+      font-weight: 600;
+      box-shadow: var(--shadow-xs);
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23435366' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 11px center;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .town-select:focus {
+      outline: none;
+      border-color: var(--royal-blue);
+      box-shadow: 0 0 0 3px rgba(0, 56, 147, 0.13);
+    }
+
+    @media (max-width: 560px) {
+      .town-select-wrap {
+        flex: 1 1 100%;
+      }
+    }
+
     .category-pills {
       display: flex;
-      gap: 8px;
+      gap: 7px;
       overflow-x: auto;
-      padding: 10px 0 2px;
+      padding: 11px 0 2px;
       scrollbar-width: none;
       -ms-overflow-style: none;
+    }
+
+    @media (min-width: 640px) {
+      .category-pills {
+        flex-wrap: wrap;
+        overflow-x: visible;
+      }
     }
 
     .category-pills::-webkit-scrollbar {
@@ -326,13 +518,13 @@
     .pill-btn {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 7px 14px;
+      gap: 5px;
+      padding: 6px 12px;
       border-radius: var(--radius-pill);
       border: 1px solid var(--border-hairline);
       background: var(--bg-surface);
       color: var(--ink-secondary);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 600;
       white-space: nowrap;
       cursor: pointer;
@@ -340,23 +532,24 @@
     }
 
     .pill-btn:hover {
-      border-color: var(--border-strong);
-      color: var(--ink-primary);
+      border-color: var(--royal-blue);
+      color: var(--royal-blue);
+      background: var(--royal-soft);
     }
 
     .pill-btn.is-active {
-      background: var(--brand-teal);
-      border-color: var(--brand-teal);
+      background: var(--royal-blue);
+      border-color: var(--royal-blue);
       color: #FFFFFF;
-      box-shadow: 0 2px 8px rgba(14, 90, 82, 0.22);
+      box-shadow: 0 4px 12px rgba(0, 56, 147, 0.24);
     }
 
     .pill-btn__count {
       font-size: 11px;
       font-weight: 700;
-      padding: 1px 6px;
+      padding: 1px 7px;
       border-radius: var(--radius-pill);
-      background: rgba(23, 33, 33, 0.07);
+      background: rgba(16, 32, 51, 0.07);
       color: inherit;
     }
 
@@ -364,10 +557,10 @@
       background: rgba(255, 255, 255, 0.22);
     }
 
-    /* Feed Meta Row */
+    /* Main Content & Feed Meta */
     main {
       flex: 1;
-      padding: 16px 0 36px;
+      padding: 18px 0 48px;
     }
 
     .feed-meta {
@@ -375,15 +568,38 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
       font-size: 13px;
       color: var(--ink-muted);
       flex-wrap: wrap;
     }
 
+    .feed-meta__left {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
     .feed-meta__count {
-      font-weight: 600;
-      color: var(--ink-secondary);
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .feed-meta__reset {
+      border: none;
+      background: none;
+      padding: 0;
+      color: var(--citrus-orange);
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .feed-meta__reset:hover {
+      color: var(--burnt-rust);
     }
 
     .feed-meta__notice {
@@ -391,22 +607,31 @@
       align-items: center;
       gap: 6px;
       font-size: 12px;
-      color: var(--ink-muted);
+      font-weight: 700;
+      color: var(--harbor-teal);
+      background: var(--teal-soft);
+      border: 1px solid var(--teal-border);
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
     }
 
     .feed-meta__notice.is-offline {
-      color: var(--warning);
-      background: var(--warning-soft);
-      padding: 3px 9px;
-      border-radius: var(--radius-pill);
-      font-weight: 600;
+      color: var(--burnt-rust);
+      background: var(--citrus-soft);
+      border-color: var(--citrus-border);
     }
 
-    /* Deal Cards */
+    /* Deal Cards Grid */
     .deals-list {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 740px) {
+      .deals-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
     }
 
     .deal-card {
@@ -416,22 +641,34 @@
       border-radius: var(--radius-lg);
       box-shadow: var(--shadow-card);
       overflow: hidden;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
     }
 
     .deal-card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 10px 24px -8px rgba(23, 33, 33, 0.11);
+      box-shadow: var(--shadow-card-hover);
+      border-color: var(--royal-border);
     }
 
     .deal-card--featured {
       background: var(--bg-featured);
-      border: 1.5px solid var(--gold-border);
+      border: 1.5px solid var(--citrus-border);
       box-shadow: var(--shadow-featured);
     }
 
+    @media (min-width: 740px) {
+      .deal-card:only-child {
+        grid-column: 1 / -1;
+        max-width: 580px;
+        width: 100%;
+      }
+    }
+
     .deal-card--featured:hover {
-      box-shadow: 0 14px 32px -8px rgba(168, 114, 18, 0.24);
+      border-color: var(--warm-tangerine);
+      box-shadow: 0 18px 36px -12px rgba(250, 90, 0, 0.26);
     }
 
     .deal-card--soldout {
@@ -443,32 +680,38 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      padding: 8px 18px;
-      background: linear-gradient(90deg, #F8E6B8 0%, #FBF2DA 100%);
-      border-bottom: 1px solid rgba(201, 138, 26, 0.25);
-      color: var(--gold-deep);
+      padding: 9px 20px;
+      background: linear-gradient(90deg, var(--citrus-orange) 0%, var(--warm-tangerine) 100%);
+      border-bottom: 1px solid rgba(158, 50, 8, 0.22);
+      color: #FFFFFF;
       font-size: 11.5px;
       font-weight: 800;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
     }
 
     .featured-ribbon__left {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
     }
 
     .featured-ribbon__pin {
       font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.02em;
+      font-weight: 700;
+      letter-spacing: 0.03em;
       text-transform: none;
-      opacity: 0.9;
+      background: var(--burnt-rust);
+      color: #FFF7F2;
+      padding: 2px 9px;
+      border-radius: var(--radius-pill);
     }
 
     .deal-card__body {
-      padding: 18px;
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
     }
 
     .deal-card__top {
@@ -476,7 +719,7 @@
       align-items: flex-start;
       justify-content: space-between;
       gap: 12px;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
 
     .deal-card__tags {
@@ -489,7 +732,7 @@
     .tag {
       display: inline-flex;
       align-items: center;
-      padding: 3px 9px;
+      padding: 3px 10px;
       border-radius: var(--radius-pill);
       font-size: 11.5px;
       font-weight: 700;
@@ -497,18 +740,18 @@
     }
 
     .tag--category {
-      background: var(--bg-subtle);
-      color: var(--ink-secondary);
+      background: var(--royal-soft);
+      color: var(--royal-blue);
     }
 
     .tag--badge {
-      background: var(--brand-teal-soft);
-      color: var(--brand-teal);
+      background: var(--teal-soft);
+      color: var(--harbor-teal);
     }
 
-    .tag--gold {
-      background: var(--gold-soft);
-      color: var(--gold-deep);
+    .tag--orange {
+      background: var(--citrus-soft);
+      color: var(--burnt-rust);
     }
 
     .tag--soldout {
@@ -523,15 +766,15 @@
 
     .price-block__current {
       font-family: var(--font-display);
-      font-size: 1.6rem;
-      font-weight: 700;
+      font-size: 1.7rem;
+      font-weight: 800;
       line-height: 1;
-      color: var(--brand-teal);
-      letter-spacing: -0.02em;
+      color: var(--royal-blue);
+      letter-spacing: -0.025em;
     }
 
     .deal-card--featured .price-block__current {
-      color: var(--gold-deep);
+      color: var(--citrus-orange);
     }
 
     .price-block__compare {
@@ -539,7 +782,7 @@
       align-items: center;
       justify-content: flex-end;
       gap: 5px;
-      margin-top: 3px;
+      margin-top: 4px;
       font-size: 12px;
     }
 
@@ -549,19 +792,24 @@
     }
 
     .price-block__save {
-      font-weight: 700;
-      color: var(--success);
-      background: var(--success-soft);
-      padding: 1px 6px;
+      font-weight: 800;
+      color: var(--harbor-teal);
+      background: var(--teal-soft);
+      padding: 1px 7px;
       border-radius: 6px;
       font-size: 11px;
+    }
+
+    .deal-card--featured .price-block__save {
+      color: var(--burnt-rust);
+      background: var(--citrus-soft);
     }
 
     .deal-card__restaurant {
       margin: 0;
       font-size: 13.5px;
       font-weight: 700;
-      color: var(--brand-teal);
+      color: var(--harbor-teal);
       display: flex;
       align-items: center;
       gap: 6px;
@@ -582,16 +830,59 @@
       font-family: var(--font-display);
       font-size: 1.24rem;
       font-weight: 700;
-      line-height: 1.26;
+      line-height: 1.24;
       letter-spacing: -0.015em;
       color: var(--ink-primary);
     }
 
+    .deal-card--featured .deal-card__title {
+      font-size: 1.38rem;
+    }
+
     .deal-card__desc {
-      margin: 0 0 14px;
+      margin: 0 0 13px;
       font-size: 14px;
       color: var(--ink-secondary);
-      line-height: 1.55;
+      line-height: 1.56;
+    }
+
+    .deal-card__media {
+      margin: auto 0 14px;
+    }
+
+    .deal-card__photo-frame {
+      position: relative;
+      width: 100%;
+      height: 156px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .deal-card--featured .deal-card__photo-frame {
+      border-color: var(--citrus-border);
+    }
+
+    .deal-card__photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      transition: transform 0.35s ease;
+    }
+
+    .deal-card:hover .deal-card__photo {
+      transform: scale(1.025);
+    }
+
+    .deal-card__caption {
+      margin: 5px 2px 0;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      line-height: 1.3;
     }
 
     .deal-card__details {
@@ -600,8 +891,8 @@
       gap: 8px 16px;
       padding: 11px 13px;
       border-radius: 12px;
-      background: #F9F6F0;
-      border: 1px solid #EFE9DF;
+      background: #F8F5F0;
+      border: 1px solid #ECE5DA;
       margin-bottom: 14px;
       font-size: 12.5px;
       color: var(--ink-secondary);
@@ -616,12 +907,12 @@
 
     .detail-item svg {
       flex-shrink: 0;
-      color: var(--ink-muted);
+      color: var(--citrus-orange);
     }
 
     .detail-item__map {
-      color: var(--brand-teal);
-      font-weight: 600;
+      color: var(--royal-blue);
+      font-weight: 700;
       margin-left: 4px;
       white-space: nowrap;
     }
@@ -638,7 +929,7 @@
       padding: 12px 18px;
       border: none;
       border-radius: 13px;
-      background: var(--brand-teal);
+      background: var(--harbor-teal);
       color: #FFFFFF;
       font-size: 14.5px;
       font-weight: 700;
@@ -647,36 +938,39 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      box-shadow: 0 4px 12px rgba(14, 90, 82, 0.22);
+      box-shadow: 0 4px 12px rgba(0, 124, 119, 0.24);
       transition: background 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
     }
 
     .claim-btn:hover:not(:disabled) {
-      background: var(--brand-teal-hover);
+      background: var(--harbor-teal-hover);
       transform: translateY(-1px);
-      box-shadow: 0 6px 16px rgba(14, 90, 82, 0.28);
+      box-shadow: 0 7px 18px rgba(0, 124, 119, 0.3);
     }
 
     .claim-btn:active:not(:disabled) {
       transform: translateY(0);
     }
 
-    .deal-card--featured .claim-btn:not(.claim-btn--locked):not(.claim-btn--active):not(:disabled) {
-      background: linear-gradient(135deg, #B57710 0%, #925C08 100%);
-      box-shadow: 0 5px 14px rgba(146, 92, 8, 0.28);
+    .deal-card--featured .claim-btn:not(.claim-btn--locked):not(.claim-btn--active):not(:disabled),
+    .claim-btn--citrus {
+      background: linear-gradient(135deg, var(--warm-tangerine) 0%, var(--citrus-orange) 52%, #DF4B00 100%);
+      box-shadow: 0 6px 16px rgba(250, 90, 0, 0.28);
     }
 
-    .deal-card--featured .claim-btn:not(.claim-btn--locked):not(.claim-btn--active):hover:not(:disabled) {
-      background: linear-gradient(135deg, #9E660B 0%, #7B4D06 100%);
+    .deal-card--featured .claim-btn:not(.claim-btn--locked):not(.claim-btn--active):hover:not(:disabled),
+    .claim-btn--citrus:hover:not(:disabled) {
+      background: linear-gradient(135deg, var(--citrus-orange) 0%, var(--burnt-rust) 100%);
+      box-shadow: 0 8px 20px rgba(158, 50, 8, 0.32);
     }
 
     .claim-btn--active {
-      background: #166534;
-      box-shadow: 0 4px 14px rgba(22, 101, 52, 0.26);
+      background: var(--royal-blue);
+      box-shadow: 0 5px 15px rgba(0, 56, 147, 0.28);
     }
 
     .claim-btn--active:hover:not(:disabled) {
-      background: #14532D;
+      background: var(--royal-blue-deep);
     }
 
     .claim-btn--locked,
@@ -690,8 +984,9 @@
 
     /* Empty State */
     .empty-state {
+      grid-column: 1 / -1;
       text-align: center;
-      padding: 44px 20px;
+      padding: 46px 20px;
       background: var(--bg-surface);
       border: 1px dashed var(--border-strong);
       border-radius: var(--radius-lg);
@@ -700,12 +995,12 @@
     .empty-state__title {
       margin: 0 0 6px;
       font-family: var(--font-display);
-      font-size: 1.2rem;
-      color: var(--ink-primary);
+      font-size: 1.25rem;
+      color: var(--royal-blue);
     }
 
     .empty-state__text {
-      margin: 0 0 16px;
+      margin: 0 0 18px;
       font-size: 14px;
       color: var(--ink-secondary);
     }
@@ -714,20 +1009,181 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      padding: 10px 18px;
-      border-radius: 11px;
+      gap: 7px;
+      padding: 11px 18px;
+      border-radius: 12px;
       border: 1.5px solid var(--border-strong);
       background: var(--bg-surface);
       color: var(--ink-primary);
       font-size: 14px;
-      font-weight: 600;
+      font-weight: 700;
       cursor: pointer;
-      transition: background 0.15s ease;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
 
     .btn-secondary:hover {
-      background: var(--bg-subtle);
+      background: var(--royal-soft);
+      border-color: var(--royal-blue);
+      color: var(--royal-blue);
+      text-decoration: none;
+    }
+
+    /* Restaurant Owner Partner Section */
+    .partner-section {
+      margin-top: 38px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+
+    .partner-section__header {
+      background: linear-gradient(105deg, var(--royal-blue-deep) 0%, var(--royal-blue) 62%, var(--harbor-teal) 100%);
+      color: #FFFFFF;
+      padding: 24px 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .partner-section__brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      max-width: 640px;
+    }
+
+    .partner-section__pin {
+      width: 52px;
+      height: 52px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.24));
+    }
+
+    .partner-section__eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--warm-tangerine);
+      margin-bottom: 3px;
+    }
+
+    .partner-section__title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: clamp(1.25rem, 3vw, 1.55rem);
+      font-weight: 800;
+      line-height: 1.2;
+      color: #FFFFFF;
+    }
+
+    .partner-section__body {
+      padding: 24px 26px 26px;
+    }
+
+    .partner-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    @media (min-width: 700px) {
+      .partner-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .partner-pillar {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: 16px;
+      padding: 16px 18px;
+    }
+
+    .partner-pillar__step {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--burnt-rust);
+      background: var(--citrus-soft);
+      border: 1px solid var(--citrus-border);
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .partner-pillar__heading {
+      margin: 0 0 5px;
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--royal-blue);
+    }
+
+    .partner-pillar__text {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    .partner-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .partner-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, var(--warm-tangerine) 0%, var(--citrus-orange) 60%, #DF4B00 100%);
+      color: #FFFFFF;
+      font-size: 14.5px;
+      font-weight: 700;
+      box-shadow: 0 6px 16px rgba(250, 90, 0, 0.25);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    .partner-cta:hover {
+      background: linear-gradient(135deg, var(--citrus-orange) 0%, var(--burnt-rust) 100%);
+      color: #FFFFFF;
+      text-decoration: none;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(158, 50, 8, 0.3);
+    }
+
+    .partner-sms-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 13px;
+      background: var(--harbor-teal);
+      color: #FFFFFF;
+      font-size: 14.5px;
+      font-weight: 700;
+      box-shadow: 0 5px 14px rgba(0, 124, 119, 0.24);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    .partner-sms-btn:hover {
+      background: var(--harbor-teal-hover);
+      color: #FFFFFF;
+      text-decoration: none;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 18px rgba(0, 124, 119, 0.3);
     }
 
     /* Modal / Drawer for 2-Step Tap-to-Claim Live Register Pass */
@@ -735,7 +1191,7 @@
       position: fixed;
       inset: 0;
       z-index: 100;
-      background: rgba(15, 25, 25, 0.62);
+      background: rgba(0, 22, 58, 0.64);
       backdrop-filter: blur(4px);
       -webkit-backdrop-filter: blur(4px);
       display: flex;
@@ -812,7 +1268,7 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--brand-teal);
+      color: var(--royal-blue);
     }
 
     .drawer-close {
@@ -851,7 +1307,7 @@
     .confirm-summary__restaurant {
       font-size: 13px;
       font-weight: 700;
-      color: var(--brand-teal);
+      color: var(--harbor-teal);
       margin-bottom: 4px;
     }
 
@@ -876,9 +1332,9 @@
 
     .confirm-summary__price {
       font-family: var(--font-display);
-      font-size: 1.4rem;
-      font-weight: 700;
-      color: var(--ink-primary);
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--citrus-orange);
     }
 
     .confirm-notice {
@@ -886,9 +1342,9 @@
       gap: 11px;
       padding: 13px 14px;
       border-radius: 13px;
-      background: var(--warning-soft);
-      border: 1px solid #F3D9A6;
-      color: #6B4105;
+      background: var(--citrus-soft);
+      border: 1px solid var(--citrus-border);
+      color: var(--burnt-rust);
       font-size: 13.5px;
       line-height: 1.48;
       margin-bottom: 18px;
@@ -897,6 +1353,7 @@
     .confirm-notice svg {
       flex-shrink: 0;
       margin-top: 2px;
+      color: var(--citrus-orange);
     }
 
     .drawer-actions {
@@ -909,31 +1366,32 @@
     .live-pass {
       border-radius: 18px;
       overflow: hidden;
-      border: 1.5px solid #0E5A52;
+      border: 1.5px solid var(--royal-blue);
       background: #FFFFFF;
-      box-shadow: 0 10px 26px rgba(14, 90, 82, 0.14);
+      box-shadow: 0 12px 28px rgba(0, 56, 147, 0.16);
     }
 
     .live-pass--expired {
       border-color: var(--danger);
-      box-shadow: 0 8px 22px rgba(180, 56, 42, 0.14);
+      box-shadow: 0 8px 22px rgba(180, 35, 24, 0.16);
     }
 
-    /* Animated Security Shimmer Bar */
+    /* Animated Brand Security Shimmer Bar */
     .security-shimmer {
       position: relative;
       overflow: hidden;
-      padding: 11px 16px;
+      padding: 11px 15px;
       background: linear-gradient(
         110deg,
-        #0A4640 0%,
-        #13756A 22%,
-        #C98A1A 45%,
-        #158477 68%,
-        #0A4640 100%
+        var(--royal-blue-deep) 0%,
+        var(--royal-blue) 22%,
+        var(--harbor-teal) 45%,
+        var(--citrus-orange) 68%,
+        var(--warm-tangerine) 82%,
+        var(--royal-blue-deep) 100%
       );
-      background-size: 260% 100%;
-      animation: securityGradient 3.6s linear infinite;
+      background-size: 280% 100%;
+      animation: securityGradient 3.4s linear infinite;
       color: #FFFFFF;
       display: flex;
       align-items: center;
@@ -958,7 +1416,7 @@
     }
 
     .live-pass--expired .security-shimmer {
-      background: #8E2B20;
+      background: var(--danger);
       animation: none;
     }
 
@@ -968,7 +1426,7 @@
 
     @keyframes securityGradient {
       0% { background-position: 0% 50%; }
-      100% { background-position: 260% 50%; }
+      100% { background-position: 280% 50%; }
     }
 
     @keyframes shimmerSweep {
@@ -982,11 +1440,11 @@
       display: inline-flex;
       align-items: center;
       gap: 7px;
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 800;
-      letter-spacing: 0.09em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
     }
 
     .live-indicator-dot {
@@ -1012,12 +1470,21 @@
     .security-shimmer__brand {
       position: relative;
       z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
       font-family: var(--font-mono);
-      font-size: 11.5px;
+      font-size: 11px;
       font-weight: 700;
-      background: rgba(0, 0, 0, 0.25);
-      padding: 2px 8px;
-      border-radius: 6px;
+      background: rgba(0, 22, 58, 0.35);
+      padding: 2px 8px 2px 5px;
+      border-radius: 7px;
+    }
+
+    .security-shimmer__pin {
+      width: 16px;
+      height: 16px;
+      display: block;
     }
 
     .live-pass__body {
@@ -1026,8 +1493,8 @@
     }
 
     .live-clock-box {
-      background: #F4F8F7;
-      border: 1px solid #D9EAE7;
+      background: var(--teal-soft);
+      border: 1px solid var(--teal-border);
       border-radius: 13px;
       padding: 10px 14px;
       margin-bottom: 14px;
@@ -1035,10 +1502,10 @@
 
     .live-clock-box__label {
       font-size: 10.5px;
-      font-weight: 700;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.09em;
-      color: var(--brand-teal);
+      color: var(--harbor-teal);
     }
 
     .live-clock-box__time {
@@ -1046,7 +1513,7 @@
       font-size: 1.55rem;
       font-weight: 700;
       letter-spacing: 0.02em;
-      color: var(--ink-primary);
+      color: var(--royal-blue-deep);
       font-variant-numeric: tabular-nums;
       line-height: 1.25;
       margin-top: 2px;
@@ -1067,13 +1534,13 @@
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      color: var(--brand-teal);
+      color: var(--harbor-teal);
     }
 
     .pass-deal-info__title {
-      margin: 4px 0 6px;
+      margin: 4px 0 7px;
       font-family: var(--font-display);
-      font-size: 1.18rem;
+      font-size: 1.2rem;
       line-height: 1.25;
       color: var(--ink-primary);
     }
@@ -1082,8 +1549,9 @@
       display: inline-flex;
       align-items: baseline;
       gap: 8px;
-      background: var(--gold-soft);
-      color: var(--gold-deep);
+      background: var(--citrus-soft);
+      border: 1px solid var(--citrus-border);
+      color: var(--burnt-rust);
       padding: 5px 14px;
       border-radius: var(--radius-pill);
       font-weight: 800;
@@ -1097,26 +1565,26 @@
       gap: 12px;
       padding: 11px 14px;
       border-radius: 12px;
-      border: 1.5px dashed var(--border-strong);
-      background: var(--bg-canvas);
+      border: 1.5px dashed var(--royal-border);
+      background: var(--royal-soft);
       margin-bottom: 14px;
       text-align: left;
     }
 
     .pass-promo-ticket__label {
-      font-size: 11px;
+      font-size: 10.5px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.07em;
-      color: var(--ink-muted);
+      color: var(--ink-secondary);
     }
 
     .pass-promo-ticket__code {
       font-family: var(--font-mono);
-      font-size: 1.2rem;
+      font-size: 1.22rem;
       font-weight: 700;
       letter-spacing: 0.08em;
-      color: var(--ink-primary);
+      color: var(--royal-blue);
     }
 
     .pass-promo-ticket__id {
@@ -1129,7 +1597,7 @@
     .countdown-panel {
       padding: 12px 14px;
       border-radius: 13px;
-      background: #142B29;
+      background: var(--royal-blue-deep);
       color: #FFFFFF;
     }
 
@@ -1165,7 +1633,7 @@
       width: 100%;
       height: 7px;
       border-radius: 99px;
-      background: rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.22);
       overflow: hidden;
     }
 
@@ -1173,12 +1641,12 @@
       height: 100%;
       width: 100%;
       border-radius: 99px;
-      background: #6EE7B7;
+      background: #2DD4BF;
       transition: width 0.35s linear, background-color 0.3s ease;
     }
 
     .countdown-progress__fill.is-warning {
-      background: #FCD34D;
+      background: var(--warm-tangerine);
     }
 
     .countdown-progress__fill.is-urgent {
@@ -1195,9 +1663,9 @@
     /* Footer */
     .site-footer {
       margin-top: auto;
-      background: #EFEAE0;
+      background: #FFFFFF;
       border-top: 1px solid var(--border-hairline);
-      padding: 26px 0 34px;
+      padding: 28px 0 36px;
       font-size: 13px;
       color: var(--ink-secondary);
     }
@@ -1205,10 +1673,10 @@
     .footer-grid {
       display: flex;
       flex-direction: column;
-      gap: 14px;
+      gap: 16px;
     }
 
-    @media (min-width: 600px) {
+    @media (min-width: 640px) {
       .footer-grid {
         flex-direction: row;
         align-items: center;
@@ -1216,33 +1684,62 @@
       }
     }
 
+    .footer-brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-pin {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+    }
+
     .footer-brand {
       font-family: var(--font-display);
-      font-weight: 700;
-      font-size: 1rem;
-      color: var(--ink-primary);
-      margin-bottom: 3px;
+      font-weight: 800;
+      font-size: 1.1rem;
+      line-height: 1.15;
+      color: var(--royal-blue);
+    }
+
+    .footer-brand__352 {
+      color: var(--citrus-orange);
+    }
+
+    .footer-tagline {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--harbor-teal);
+      margin-top: 1px;
     }
 
     .footer-links {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
+      gap: 18px;
       align-items: center;
     }
 
     .footer-links a {
-      font-weight: 600;
-      color: var(--brand-teal);
+      font-weight: 700;
+      color: var(--royal-blue);
+    }
+
+    .footer-links a:hover {
+      color: var(--citrus-orange);
     }
 
     .footer-legal {
-      margin-top: 14px;
-      padding-top: 14px;
-      border-top: 1px solid rgba(23, 33, 33, 0.09);
+      margin-top: 16px;
+      padding-top: 15px;
+      border-top: 1px solid var(--border-hairline);
       font-size: 12px;
       color: var(--ink-muted);
-      line-height: 1.5;
+      line-height: 1.55;
     }
 
     .sr-only {
@@ -1262,16 +1759,26 @@
   <!-- Today's Community Sponsor Banner -->
   <aside class="sponsor-bar" aria-label="Today's Community Sponsor">
     <div class="container sponsor-bar__inner">
-      <div class="sponsor-bar__content">
-        <span class="sponsor-bar__eyebrow" id="sponsor-label">Today's Community Sponsor</span>
-        <span class="sponsor-bar__text">
-          <span class="sponsor-bar__name" id="sponsor-name">Sawgrass Bend Realty</span>
-          — <span id="sponsor-tagline">Proudly supporting local Citrus County restaurants from Crystal River to Inverness.</span>
-        </span>
+      <div class="sponsor-bar__brand">
+        <img
+          class="sponsor-bar__logo"
+          id="sponsor-logo"
+          src="./assets/sponsor-sawgrass.png"
+          alt="Sawgrass Bend Realty logo"
+          width="40"
+          height="40"
+        />
+        <div class="sponsor-bar__content">
+          <span class="sponsor-bar__eyebrow" id="sponsor-label">Today's Community Sponsor</span>
+          <span class="sponsor-bar__text">
+            <span class="sponsor-bar__name" id="sponsor-name">Sawgrass Bend Realty</span>
+            — <span id="sponsor-tagline">Proudly supporting local Citrus County restaurants from Crystal River to Inverness.</span>
+          </span>
+        </div>
       </div>
-      <a class="sponsor-bar__cta" id="sponsor-cta" href="mailto:hello@bestdeal352.com?subject=Community%20Sponsor%20-%20Best%20Deal%20352">
+      <a class="sponsor-bar__cta" id="sponsor-cta" href="./sponsors.html">
         <span id="sponsor-cta-label">Sponsor Today</span>
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
       </a>
     </div>
   </aside>
@@ -1281,42 +1788,70 @@
     <div class="container">
       <div class="brand-row">
         <div class="brand-lockup">
-          <div class="brand-mark" aria-hidden="true">352</div>
-          <div>
-            <h1 class="brand-title" id="brand-title">Best Deal 352</h1>
-            <p class="brand-subtitle" id="brand-subtitle">Daily Lunch Specials in Citrus County, FL</p>
+          <a class="brand-logo-link" href="./index.html" aria-label="BestDeal 352 Home">
+            <img
+              class="brand-logo-img"
+              src="./assets/logo-full.png"
+              alt="BestDeal 352 — Local Food &amp; Savings"
+              width="65"
+              height="92"
+            />
+          </a>
+          <div class="brand-divider" aria-hidden="true"></div>
+          <div class="brand-copy">
+            <div class="brand-eyebrow" id="brand-eyebrow">Citrus County, FL &bull; Area Code 352</div>
+            <h1 class="brand-title" id="brand-title">Daily Lunch Specials</h1>
+            <p class="brand-subtitle" id="brand-subtitle">Tap any neighborhood deal at the counter to unlock your live 5-minute register pass.</p>
           </div>
         </div>
-        <div class="date-chip" aria-live="polite">
-          <span class="date-chip__day" id="today-date-label">Today</span>
-          <span id="updated-at-label">Loading feed…</span>
+        <div class="header-meta">
+          <div class="date-chip" aria-live="polite">
+            <span class="date-chip__day" id="today-date-label">Today</span>
+            <span id="updated-at-label">Loading feed…</span>
+          </div>
+          <a class="owner-jump-link" href="#partner-section">
+            For Restaurant Owners &darr;
+          </a>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- Sticky Search & Cuisine Filter Pills -->
+  <!-- Sticky Search, Town Filter & Cuisine Filter Pills -->
   <section class="controls-bar" aria-label="Search and filter lunch specials">
     <div class="container">
-      <div class="search-box">
-        <span class="search-box__icon" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-        </span>
-        <label for="deal-search" class="sr-only">Search restaurants, dishes, or towns</label>
-        <input
-          id="deal-search"
-          class="search-box__input"
-          type="search"
-          placeholder="Search restaurant, dish, or town (e.g. Crystal River)…"
-          autocomplete="off"
-        />
-        <button
-          id="clear-search-btn"
-          class="search-box__clear"
-          type="button"
-          aria-label="Clear search"
-        >&times;</button>
+      <div class="search-row">
+        <div class="search-box">
+          <span class="search-box__icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </span>
+          <label for="deal-search" class="sr-only">Search restaurants, dishes, or towns</label>
+          <input
+            id="deal-search"
+            class="search-box__input"
+            type="search"
+            placeholder="Search restaurant, dish, or town (e.g. Inverness, sushi, tacos)…"
+            autocomplete="off"
+          />
+          <button
+            id="clear-search-btn"
+            class="search-box__clear"
+            type="button"
+            aria-label="Clear search"
+          >&times;</button>
+        </div>
+
+        <div class="town-select-wrap">
+          <span class="town-select-wrap__icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <label for="town-filter" class="sr-only">Filter by Citrus County town</label>
+          <select id="town-filter" class="town-select" aria-label="Filter by town">
+            <option value="All">All 352 Towns</option>
+          </select>
+        </div>
       </div>
+
       <div id="category-pills" class="category-pills" role="tablist" aria-label="Cuisine categories"></div>
     </div>
   </section>
@@ -1325,11 +1860,71 @@
   <main>
     <div class="container">
       <div class="feed-meta">
-        <span class="feed-meta__count" id="results-count">Loading today's lunch specials…</span>
+        <div class="feed-meta__left">
+          <span class="feed-meta__count" id="results-count">Loading today's lunch specials…</span>
+          <button type="button" class="feed-meta__reset" id="inline-reset-btn" hidden>Clear filters</button>
+        </div>
         <span class="feed-meta__notice" id="feed-status"></span>
       </div>
 
       <div id="deals-list" class="deals-list" aria-live="polite"></div>
+
+      <!-- Restaurant Owner Showcase Section -->
+      <section class="partner-section" id="partner-section" aria-labelledby="partner-heading">
+        <div class="partner-section__header">
+          <div class="partner-section__brand">
+            <img
+              class="partner-section__pin"
+              src="./assets/logo-pin.png"
+              alt=""
+              width="52"
+              height="52"
+              aria-hidden="true"
+            />
+            <div>
+              <div class="partner-section__eyebrow">For Citrus County Restaurant Owners</div>
+              <h2 class="partner-section__title" id="partner-heading">Daily Specials With Just a Text</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="partner-section__body">
+          <div class="partner-grid">
+            <div class="partner-pillar">
+              <span class="partner-pillar__step">01 · INSTANT UPDATES</span>
+              <h3 class="partner-pillar__heading">Post Your Special in 30 Seconds</h3>
+              <p class="partner-pillar__text">Text us your lunch special or mark it sold out anytime—no tablets, commissions, or photography required. We generate a clean dish preview automatically, or swap in your own photo anytime.</p>
+            </div>
+            <div class="partner-pillar">
+              <span class="partner-pillar__step">02 · REGISTER SECURITY</span>
+              <h3 class="partner-pillar__heading">Anti-Screenshot Live Pass</h3>
+              <p class="partner-pillar__text">Every pass features a live moving shimmer, real-time second clock, 5-minute countdown, and 12-hour per-device claim lock.</p>
+            </div>
+            <div class="partner-pillar">
+              <span class="partner-pillar__step">03 · HYPER-LOCAL 352</span>
+              <h3 class="partner-pillar__heading">Built Strictly for Citrus County</h3>
+              <p class="partner-pillar__text">Reach local diners from Crystal River and Homosassa to Inverness, Citrus Hills, Beverly Hills, Lecanto, and Floral City.</p>
+            </div>
+          </div>
+
+          <div class="partner-actions">
+            <a class="partner-cta" href="./partners.html">
+              Feature Your Restaurant's Special
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a
+              class="partner-sms-btn"
+              href="sms:+13523224123?&amp;body=Hi%20BestDeal%20352!%20I'd%20like%20to%20sign%20up%20and%20feature%20my%20restaurant's%20daily%20lunch%20special."
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Text to Sign Up &middot; (352) 322-4123
+            </a>
+            <button type="button" class="btn-secondary" id="demo-pass-btn">
+              Preview Live Register Pass
+            </button>
+          </div>
+        </div>
+      </section>
     </div>
   </main>
 
@@ -1337,17 +1932,29 @@
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
-        <div>
-          <div class="footer-brand" id="footer-brand">Best Deal 352</div>
-          <div>Local daily lunch specials across Citrus County, FL (352).</div>
+        <div class="footer-brand-lockup">
+          <img
+            class="footer-pin"
+            src="./assets/logo-pin.png"
+            alt=""
+            width="40"
+            height="40"
+            aria-hidden="true"
+          />
+          <div>
+            <div class="footer-brand" id="footer-brand">BestDeal <span class="footer-brand__352">352</span></div>
+            <div class="footer-tagline">Local Food &amp; Savings &bull; Citrus County, FL</div>
+          </div>
         </div>
         <nav class="footer-links" aria-label="Legal and policy links">
+          <a href="./partners.html">Partner Signup</a>
+          <a href="./sponsors.html">Sponsor Today</a>
           <a href="./privacy.html">Privacy Policy</a>
           <a href="./terms.html">Terms &amp; SMS Program</a>
         </nav>
       </div>
       <div class="footer-legal">
-        Show your Live Register Pass at the counter before ordering. Specials are valid during listed lunch hours while supplies last; limit one claimed pass per restaurant every 12 hours. For SMS alerts, reply STOP to opt out or HELP for help. No mobile information or opt-in data is shared with third parties for marketing.
+        Show your Live Register Pass at the counter before ordering. Specials are valid during listed lunch hours while supplies last; limit one claimed pass per restaurant every 12 hours. For SMS alerts or partner updates at (352) 322-4123, reply STOP to opt out or HELP for help. No mobile information or opt-in data is shared with third parties for marketing.
       </div>
     </div>
   </footer>
@@ -1373,7 +1980,7 @@
 
   <script>
     const SITE_CONFIG = {
-      brandTitle: 'Best Deal 352',
+      brandTitle: 'BestDeal 352',
       townName: 'Citrus County, FL',
       promoCode: 'DEAL352',
       dataFeedUrl: './deals.json',
@@ -1385,12 +1992,21 @@
         name: 'Sawgrass Bend Realty',
         tagline: 'Proudly supporting local Citrus County restaurants from Crystal River to Inverness.',
         ctaLabel: 'Sponsor Today',
-        ctaHref: 'mailto:hello@bestdeal352.com?subject=Community%20Sponsor%20-%20Best%20Deal%20352'
+        ctaHref: './sponsors.html'
       }
     };
 
+    const CATEGORY_ORDER = [
+      'Pizza & Italian',
+      'American Diner',
+      'Tacos & Coastal',
+      'Hamburgers & Fries',
+      'Asian & Sushi',
+      'Indian Food'
+    ];
+
     const FALLBACK_FEED = {
-      updatedAt: '2026-12-02T10:30:00-05:00',
+      updatedAt: '2026-12-06T10:30:00-05:00',
       deals: [
         {
           id: 'sunbeam-brick-oven',
@@ -1400,12 +2016,33 @@
           address: '101 Sunbeam Blvd, Hernando, FL 34442',
           specialTitle: 'Two Jumbo NY Cheese Slices + Garlic Knots & Fountain Drink',
           description: 'Hand-tossed 18-inch style slices baked crisp on stone decks, paired with two warm house garlic knots brushed with herb butter and a 20 oz fountain drink.',
+          image: './assets/deals/sunbeam-brick-oven.jpg',
+          imageAlt: 'Two jumbo New York cheese pizza slices with two herb-butter garlic knots and an iced fountain drink on a tray',
+          isRealPhoto: false,
           price: 9.50,
           regularPrice: 14.75,
           validHours: '11:00 AM – 2:30 PM',
           featured: true,
           soldOut: false,
           badge: 'Featured Lunch Pick'
+        },
+        {
+          id: 'cypress-square-trattoria',
+          restaurant: 'Cypress Square Trattoria',
+          category: 'Pizza & Italian',
+          town: 'Inverness',
+          address: '412 Courthouse Sq E, Inverness, FL 34450',
+          specialTitle: 'Chicken Parmigiana Sub or Baked Ziti + House Salad & Roll',
+          description: 'Crispy breaded chicken cutlet under house-simmered marinara and melted provolone on toasted garlic bread—or classic ricotta-layered baked ziti—with crisp Italian salad.',
+          image: './assets/deals/cypress-square-trattoria.jpg',
+          imageAlt: 'Toasted chicken parmigiana sub with marinara and melted provolone alongside a crisp Italian salad and warm roll',
+          isRealPhoto: false,
+          price: 11.50,
+          regularPrice: 16.95,
+          validHours: '11:30 AM – 2:30 PM',
+          featured: false,
+          soldOut: false,
+          badge: 'Downtown Pick'
         },
         {
           id: 'pinecone-corner-diner',
@@ -1415,12 +2052,33 @@
           address: '202 Pinecone Ln, Beverly Hills, FL 34465',
           specialTitle: 'Classic Patty Melt Basket with Hand-Cut Fries & Sweet Tea',
           description: 'Half-pound seared beef patty layered with caramelized sweet onions and melted Swiss on griddled marble rye, served with seasoned hand-cut fries and fresh-brewed tea.',
+          image: './assets/deals/pinecone-corner-diner.jpg',
+          imageAlt: 'Griddled marble rye patty melt with Swiss cheese and caramelized onions in a basket with hand-cut fries and iced sweet tea',
+          isRealPhoto: false,
           price: 10.95,
           regularPrice: 15.50,
           validHours: '11:00 AM – 3:00 PM',
           featured: false,
           soldOut: false,
           badge: 'Local Favorite'
+        },
+        {
+          id: 'oak-avenue-porch-diner',
+          restaurant: 'Oak Avenue Porch Diner',
+          category: 'American Diner',
+          town: 'Floral City',
+          address: '518 Canopy Oak Rd, Floral City, FL 34436',
+          specialTitle: 'Country Fried Chicken Club + Cup of Soup or Coleslaw & Tea',
+          description: 'Buttermilk-fried chicken breast with smoky bacon, cheddar, vine-ripened tomato, and honey-mustard mayo on toasted brioche, paired with soup of the day or creamy slaw.',
+          image: './assets/deals/oak-avenue-porch-diner.jpg',
+          imageAlt: 'Crispy buttermilk-fried chicken club sandwich with bacon and cheddar on brioche with creamy coleslaw and iced tea',
+          isRealPhoto: false,
+          price: 10.50,
+          regularPrice: 14.95,
+          validHours: '11:00 AM – 2:30 PM',
+          featured: false,
+          soldOut: false,
+          badge: 'Homestyle Special'
         },
         {
           id: 'driftwood-bay-tacos',
@@ -1430,12 +2088,105 @@
           address: '303 Driftwood Ave, Crystal River, FL 34428',
           specialTitle: 'Three Gulf Mahi or Carne Asada Street Tacos + Chips & Salsa',
           description: 'Three warm tortillas filled with blackened Gulf mahi or citrus-marinated carne asada, cilantro-lime slaw, and house verde crema, plus warm chips and fire-roasted salsa.',
+          image: './assets/deals/driftwood-bay-tacos.jpg',
+          imageAlt: 'Three blackened Gulf mahi street tacos topped with slaw and verde crema alongside tortilla chips and fire-roasted salsa',
+          isRealPhoto: false,
           price: 11.25,
           regularPrice: 16.00,
           validHours: '11:30 AM – 2:30 PM',
           featured: false,
           soldOut: false,
           badge: 'Waterfront Pick'
+        },
+        {
+          id: 'mangrove-dock-tacos',
+          restaurant: 'Mangrove Dock Fish & Tacos',
+          category: 'Tacos & Coastal',
+          town: 'Homosassa',
+          address: '724 Riverbend Point, Homosassa, FL 34448',
+          specialTitle: 'Blackened Gulf Shrimp Quesadilla + Key Lime Slaw & Street Corn',
+          description: 'Griddled flour tortilla packed with spiced Gulf shrimp, pepper jack, and roasted poblano peppers, served alongside tangy Key lime slaw and charred Mexican street corn.',
+          image: './assets/deals/mangrove-dock-tacos.jpg',
+          imageAlt: 'Griddled blackened Gulf shrimp quesadilla wedges served with Key lime cabbage slaw and charred Mexican street corn',
+          isRealPhoto: false,
+          price: 11.95,
+          regularPrice: 17.25,
+          validHours: '11:00 AM – 3:00 PM',
+          featured: false,
+          soldOut: false,
+          badge: 'Fresh Catch'
+        },
+        {
+          id: 'springside-smash-burger',
+          restaurant: 'Springside Smash & Shake',
+          category: 'Hamburgers & Fries',
+          town: 'Crystal River',
+          address: '608 Kings Bay Terrace, Crystal River, FL 34429',
+          specialTitle: 'Double Citrus Smashburger + Sea-Salt Crinkle Fries & Drink',
+          description: 'Two crispy-edged seared beef patties stacked with American cheese, grilled onions, house pickles, and smoky comeback sauce on a toasted potato bun with hot crinkle fries.',
+          image: './assets/deals/springside-smash-burger.jpg',
+          imageAlt: 'Double smashburger with melted American cheese, pickles, and sauce in a basket with crinkle-cut fries and an iced drink',
+          isRealPhoto: false,
+          price: 10.25,
+          regularPrice: 15.25,
+          validHours: '11:00 AM – 3:00 PM',
+          featured: false,
+          soldOut: false,
+          badge: 'Best Value'
+        },
+        {
+          id: 'lakeview-tavern-burger',
+          restaurant: 'Lakeview Tavern & Burger Co.',
+          category: 'Hamburgers & Fries',
+          town: 'Inverness',
+          address: '215 Lakeside Trail, Inverness, FL 34452',
+          specialTitle: 'Black & Blue Bacon Burger + Seasoned Pub Fries & Iced Tea',
+          description: 'Half-pound flame-grilled Angus burger dusted with Cajun spice, topped with crumbled blue cheese and thick-cut applewood bacon, served with golden pub fries and tea.',
+          image: './assets/deals/lakeview-tavern-burger.jpg',
+          imageAlt: 'Cajun-spiced black and blue bacon burger on a toasted brioche bun with seasoned pub fries and iced tea',
+          isRealPhoto: false,
+          price: 11.75,
+          regularPrice: 16.75,
+          validHours: '11:30 AM – 2:30 PM',
+          featured: false,
+          soldOut: false,
+          badge: 'Grill Favorite'
+        },
+        {
+          id: 'koi-harbor-sushi',
+          restaurant: 'Koi Harbor Asian Bistro & Sushi',
+          category: 'Asian & Sushi',
+          town: 'Lecanto',
+          address: '840 Gulf to Lake Pkwy, Lecanto, FL 34461',
+          specialTitle: 'Two-Roll Sushi Bento Box + Miso Soup, Ginger Salad & Spring Roll',
+          description: 'Choose any two classic rolls—Spicy Tuna, Shrimp Tempura, Salmon Avocado, or California—served with steaming miso soup, crisp ginger-dressed salad, and a crispy vegetable spring roll.',
+          image: './assets/deals/koi-harbor-sushi.jpg',
+          imageAlt: 'Japanese sushi lunch bento box with two sushi rolls, steaming miso soup, ginger salad, and a crispy spring roll',
+          isRealPhoto: false,
+          price: 12.50,
+          regularPrice: 18.50,
+          validHours: '11:30 AM – 2:30 PM',
+          featured: false,
+          soldOut: false,
+          badge: 'Lunch Bento'
+        },
+        {
+          id: 'saffron-grove-indian',
+          restaurant: 'Saffron Grove Indian Kitchen',
+          category: 'Indian Food',
+          town: 'Homosassa',
+          address: '915 Suncoast Crossing, Homosassa, FL 34446',
+          specialTitle: 'Chicken Tikka Masala or Chana Masala Lunch Thali + Garlic Naan',
+          description: 'Slow-simmered tomato-fenugreek tikka masala (or spiced chickpea chana masala) served with fragrant basmati rice, tandoor-baked garlic naan, crispy veggie samosa, and mango chutney.',
+          image: './assets/deals/saffron-grove-indian.jpg',
+          imageAlt: 'Indian lunch thali platter with chicken tikka masala, basmati rice, tandoor garlic naan, crispy samosa, and mango chutney',
+          isRealPhoto: false,
+          price: 12.95,
+          regularPrice: 18.95,
+          validHours: '11:30 AM – 2:30 PM',
+          featured: false,
+          soldOut: false,
+          badge: "Chef's Special"
         }
       ]
     };
@@ -1446,6 +2197,7 @@
       usingFallback: false,
       searchQuery: '',
       selectedCategory: 'All',
+      selectedTown: 'All',
       activeDrawerDealId: null,
       drawerStep: 1, // 1 = confirm, 2 = live pass
       passTickerId: null,
@@ -1453,9 +2205,6 @@
     };
 
     const dom = {
-      brandTitle: document.getElementById('brand-title'),
-      brandSubtitle: document.getElementById('brand-subtitle'),
-      footerBrand: document.getElementById('footer-brand'),
       todayDateLabel: document.getElementById('today-date-label'),
       updatedAtLabel: document.getElementById('updated-at-label'),
       sponsorLabel: document.getElementById('sponsor-label'),
@@ -1464,10 +2213,13 @@
       sponsorCta: document.getElementById('sponsor-cta'),
       searchInput: document.getElementById('deal-search'),
       clearSearchBtn: document.getElementById('clear-search-btn'),
+      townFilter: document.getElementById('town-filter'),
       categoryPills: document.getElementById('category-pills'),
       resultsCount: document.getElementById('results-count'),
+      inlineResetBtn: document.getElementById('inline-reset-btn'),
       feedStatus: document.getElementById('feed-status'),
       dealsList: document.getElementById('deals-list'),
+      demoPassBtn: document.getElementById('demo-pass-btn'),
       drawerBackdrop: document.getElementById('pass-drawer-backdrop'),
       drawerHeading: document.getElementById('drawer-heading'),
       drawerContent: document.getElementById('drawer-content'),
@@ -1475,6 +2227,57 @@
     };
 
     /* Utility Helpers */
+    const resolvedPhotoCache = new Map();
+
+    function getAssetBaseUrl() {
+      const logoImg = document.querySelector('.brand-logo-img');
+      if (logoImg && logoImg.src) {
+        const idx = logoImg.src.indexOf('assets/logo-full.png');
+        if (idx !== -1) {
+          return logoImg.src.slice(0, idx);
+        }
+      }
+      return '';
+    }
+
+    function resolveAssetUrl(relPath) {
+      if (!relPath) return '';
+      if (resolvedPhotoCache.has(relPath)) return resolvedPhotoCache.get(relPath);
+      if (/^(https?:|data:|blob:)/i.test(relPath)) return relPath;
+      const clean = relPath.replace(/^\.\//, '');
+      const base = getAssetBaseUrl();
+      return base ? `${base}${clean}` : relPath;
+    }
+
+    async function retryImageViaFetch(img) {
+      const rawSrc = img.dataset.rawSrc;
+      if (!rawSrc || img.dataset.fetchRetried === '1') return;
+      img.dataset.fetchRetried = '1';
+
+      if (resolvedPhotoCache.has(rawSrc)) {
+        img.src = resolvedPhotoCache.get(rawSrc);
+        return;
+      }
+
+      try {
+        const res = await fetch(rawSrc, { cache: 'force-cache' });
+        if (!res.ok) return;
+        const blob = await res.blob();
+        const dataUrl = await new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(reader.result);
+          reader.onerror = reject;
+          reader.readAsDataURL(blob);
+        });
+        if (typeof dataUrl === 'string') {
+          resolvedPhotoCache.set(rawSrc, dataUrl);
+          img.src = dataUrl;
+        }
+      } catch {
+        // Leave alt text visible if offline and image unavailable
+      }
+    }
+
     function escapeHtml(value) {
       return String(value ?? '')
         .replace(/&/g, '&amp;')
@@ -1621,9 +2424,6 @@
     /* Apply SITE_CONFIG to Page Chrome */
     function hydrateConfig() {
       document.title = `${SITE_CONFIG.brandTitle} — Daily Lunch Specials in ${SITE_CONFIG.townName}`;
-      dom.brandTitle.textContent = SITE_CONFIG.brandTitle;
-      dom.brandSubtitle.textContent = `Daily Lunch Specials in ${SITE_CONFIG.townName}`;
-      dom.footerBrand.textContent = SITE_CONFIG.brandTitle;
 
       const today = new Date();
       dom.todayDateLabel.textContent = today.toLocaleDateString('en-US', {
@@ -1668,10 +2468,11 @@
         dom.feedStatus.textContent = 'Offline sample feed';
         dom.feedStatus.className = 'feed-meta__notice is-offline';
       } else {
-        dom.feedStatus.textContent = `Code: ${SITE_CONFIG.promoCode}`;
+        dom.feedStatus.textContent = `Register Code: ${SITE_CONFIG.promoCode}`;
         dom.feedStatus.className = 'feed-meta__notice';
       }
 
+      renderTownFilter();
       renderCategoryPills();
       renderDeals();
     }
@@ -1690,12 +2491,36 @@
       });
     }
 
+    function hasActiveFilters() {
+      return (
+        state.searchQuery.trim().length > 0 ||
+        state.selectedCategory !== 'All' ||
+        state.selectedTown !== 'All'
+      );
+    }
+
+    function resetAllFilters() {
+      state.searchQuery = '';
+      state.selectedCategory = 'All';
+      state.selectedTown = 'All';
+      dom.searchInput.value = '';
+      dom.clearSearchBtn.classList.remove('is-visible');
+      dom.townFilter.value = 'All';
+      renderCategoryPills();
+      renderDeals();
+    }
+
     function getFilteredDeals() {
       const q = state.searchQuery.trim().toLowerCase();
       return state.deals.filter((deal) => {
         const matchesCategory =
           state.selectedCategory === 'All' || deal.category === state.selectedCategory;
         if (!matchesCategory) return false;
+
+        const matchesTown =
+          state.selectedTown === 'All' || deal.town === state.selectedTown;
+        if (!matchesTown) return false;
+
         if (!q) return true;
         const haystack = [
           deal.restaurant,
@@ -1712,6 +2537,28 @@
       });
     }
 
+    /* Render Town Dropdown */
+    function renderTownFilter() {
+      const townCounts = new Map();
+      state.deals.forEach((deal) => {
+        if (deal.town) {
+          townCounts.set(deal.town, (townCounts.get(deal.town) || 0) + 1);
+        }
+      });
+
+      const towns = [...townCounts.keys()].sort((a, b) => a.localeCompare(b));
+      const optionsHtml = [
+        `<option value="All">All 352 Towns (${towns.length})</option>`,
+        ...towns.map(
+          (town) =>
+            `<option value="${escapeHtml(town)}">${escapeHtml(town)} (${townCounts.get(town)})</option>`
+        )
+      ].join('');
+
+      dom.townFilter.innerHTML = optionsHtml;
+      dom.townFilter.value = state.selectedTown;
+    }
+
     /* Render Category Filter Pills */
     function renderCategoryPills() {
       const counts = new Map();
@@ -1720,7 +2567,12 @@
         counts.set(cat, (counts.get(cat) || 0) + 1);
       });
 
-      const categories = ['All', ...counts.keys()];
+      const ordered = [
+        ...CATEGORY_ORDER.filter((cat) => counts.has(cat)),
+        ...[...counts.keys()].filter((cat) => !CATEGORY_ORDER.includes(cat))
+      ];
+      const categories = ['All', ...ordered];
+
       dom.categoryPills.innerHTML = categories
         .map((cat) => {
           const isActive = state.selectedCategory === cat;
@@ -1752,24 +2604,19 @@
           ? `${total} local lunch ${total === 1 ? 'special' : 'specials'} today`
           : `Showing ${filtered.length} of ${total} lunch specials`;
 
+      dom.inlineResetBtn.hidden = !hasActiveFilters();
+
       if (filtered.length === 0) {
         dom.dealsList.innerHTML = `
           <div class="empty-state">
             <h2 class="empty-state__title">No lunch specials match your filter</h2>
             <p class="empty-state__text">Try another restaurant, dish, or Citrus County town, or browse all of today's specials.</p>
-            <button type="button" class="btn-secondary" id="reset-filters-btn">Show all specials</button>
+            <button type="button" class="btn-secondary" id="reset-filters-btn">Show all ${total} specials</button>
           </div>
         `;
         const resetBtn = document.getElementById('reset-filters-btn');
         if (resetBtn) {
-          resetBtn.addEventListener('click', () => {
-            state.searchQuery = '';
-            state.selectedCategory = 'All';
-            dom.searchInput.value = '';
-            dom.clearSearchBtn.classList.remove('is-visible');
-            renderCategoryPills();
-            renderDeals();
-          });
+          resetBtn.addEventListener('click', resetAllFilters);
         }
         return;
       }
@@ -1777,7 +2624,7 @@
       dom.dealsList.innerHTML = filtered.map(renderDealCard).join('');
     }
 
-    function renderDealCard(deal) {
+    function renderDealCard(deal, index = 0) {
       const isFeatured = Boolean(deal.featured) && !deal.soldOut;
       const isSoldOut = Boolean(deal.soldOut);
       const savings = getSavingsInfo(deal.price, deal.regularPrice);
@@ -1837,6 +2684,29 @@
         ? `<span class="tag tag--soldout">Sold Out</span>`
         : '';
 
+      const mediaHtml = deal.image
+        ? `
+          <figure class="deal-card__media">
+            <div class="deal-card__photo-frame">
+              <img
+                class="deal-card__photo"
+                src="${escapeHtml(resolveAssetUrl(deal.image))}"
+                data-raw-src="${escapeHtml(deal.image)}"
+                alt="${escapeHtml(deal.imageAlt || deal.specialTitle)}"
+                width="900"
+                height="380"
+                decoding="async"
+              />
+            </div>
+            ${
+              deal.isRealPhoto
+                ? ''
+                : '<figcaption class="deal-card__caption">Image is generated for illustration only.</figcaption>'
+            }
+          </figure>
+        `
+        : '';
+
       return `
         <article class="deal-card ${isFeatured ? 'deal-card--featured' : ''} ${isSoldOut ? 'deal-card--soldout' : ''}" data-deal-id="${escapeHtml(deal.id)}">
           ${ribbonHtml}
@@ -1870,6 +2740,8 @@
 
             <h2 class="deal-card__title">${escapeHtml(deal.specialTitle)}</h2>
             <p class="deal-card__desc">${escapeHtml(deal.description)}</p>
+
+            ${mediaHtml}
 
             <div class="deal-card__details">
               <span class="detail-item">
@@ -1954,20 +2826,20 @@
           </div>
           ${
             savings
-              ? `<div style="margin-top:6px;font-size:12px;font-weight:700;color:#166534;">${escapeHtml(savings.label)} off regular ${formatCurrency(deal.regularPrice)}</div>`
+              ? `<div style="margin-top:6px;font-size:12px;font-weight:700;color:#007C77;">${escapeHtml(savings.label)} off regular ${formatCurrency(deal.regularPrice)}</div>`
               : ''
           }
         </div>
 
         <div class="confirm-notice">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
           <div>
             <strong>Wait until you're ready to order.</strong> Tapping below starts your <strong>5-minute live register pass</strong> and locks this restaurant on your device for <strong>${SITE_CONFIG.claimLockHours} hours</strong>.
           </div>
         </div>
 
         <div class="drawer-actions">
-          <button type="button" class="claim-btn" id="activate-pass-btn">
+          <button type="button" class="claim-btn claim-btn--citrus" id="activate-pass-btn">
             Activate 5-Minute Live Pass
           </button>
           <button type="button" class="btn-secondary" id="cancel-step1-btn">
@@ -2005,7 +2877,10 @@
               <span class="live-indicator-dot" aria-hidden="true"></span>
               <span id="pass-security-text">${isExpired ? 'PASS EXPIRED' : 'LIVE VERIFIED PASS · SHOW CASHIER'}</span>
             </span>
-            <span class="security-shimmer__brand">${escapeHtml(SITE_CONFIG.brandTitle)}</span>
+            <span class="security-shimmer__brand">
+              <img class="security-shimmer__pin" src="${escapeHtml(resolveAssetUrl('./assets/logo-pin.png'))}" data-raw-src="./assets/logo-pin.png" alt="" width="16" height="16" aria-hidden="true" />
+              ${escapeHtml(SITE_CONFIG.brandTitle)}
+            </span>
           </div>
 
           <div class="live-pass__body">
@@ -2137,6 +3012,13 @@
         renderDeals();
       });
 
+      dom.townFilter.addEventListener('change', (e) => {
+        state.selectedTown = e.target.value || 'All';
+        renderDeals();
+      });
+
+      dom.inlineResetBtn.addEventListener('click', resetAllFilters);
+
       dom.categoryPills.addEventListener('click', (e) => {
         const btn = e.target.closest('.pill-btn');
         if (!btn) return;
@@ -2150,6 +3032,37 @@
         if (!btn || btn.disabled) return;
         openClaimDrawer(btn.dataset.claimId);
       });
+
+      dom.dealsList.addEventListener(
+        'error',
+        (e) => {
+          if (e.target && e.target.tagName === 'IMG') {
+            retryImageViaFetch(e.target);
+          }
+        },
+        true
+      );
+
+      dom.drawerContent.addEventListener(
+        'error',
+        (e) => {
+          if (e.target && e.target.tagName === 'IMG') {
+            retryImageViaFetch(e.target);
+          }
+        },
+        true
+      );
+
+      if (dom.demoPassBtn) {
+        dom.demoPassBtn.addEventListener('click', () => {
+          const demoDeal =
+            state.deals.find((d) => !d.soldOut && getClaimStatus(d.id).status !== 'locked') ||
+            state.deals[0];
+          if (demoDeal) {
+            openClaimDrawer(demoDeal.id);
+          }
+        });
+      }
 
       dom.drawerCloseBtn.addEventListener('click', closeClaimDrawer);
 

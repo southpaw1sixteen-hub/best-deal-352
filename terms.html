@@ -3,27 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Terms of Service &amp; SMS Program Terms — Best Deal 352</title>
-  <meta name="description" content="Terms of Service, Live Register Pass redemption rules, and Twilio A2P 10DLC compliant SMS Program Terms (STOP/HELP) for Best Deal 352 in Citrus County, FL." />
-  <meta name="theme-color" content="#0E5A52" />
+  <title>Terms of Service &amp; SMS Program Terms — BestDeal 352</title>
+  <meta name="description" content="Terms of Service, Live Register Pass redemption rules, and Twilio A2P 10DLC compliant SMS Program Terms (STOP/HELP) for BestDeal 352 in Citrus County, FL." />
+  <meta name="theme-color" content="#003893" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon-192.png" />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-canvas: #FAF7F2;
+      --citrus-orange: #FA5A00;
+      --warm-tangerine: #FF7A29;
+      --burnt-rust: #9E3208;
+      --royal-blue: #003893;
+      --royal-blue-deep: #002563;
+      --harbor-teal: #007C77;
+      --citrus-soft: #FFF3EB;
+      --citrus-border: #FFC49E;
+      --bg-canvas: #F9F7F3;
       --bg-surface: #FFFFFF;
-      --bg-subtle: #F3EEE5;
-      --ink-primary: #172121;
-      --ink-secondary: #43504F;
-      --ink-muted: #6C7977;
-      --brand-teal: #0E5A52;
-      --brand-teal-soft: #E6F2F0;
-      --gold-deep: #8C5B0A;
-      --gold-border: #DFB358;
-      --gold-soft: #FFF9EB;
-      --border-hairline: #E6DFD3;
-      --font-display: 'Fraunces', Georgia, serif;
+      --bg-subtle: #F1ECE4;
+      --ink-primary: #102033;
+      --ink-secondary: #435366;
+      --ink-muted: #667588;
+      --border-hairline: #E5DED3;
+      --font-display: 'Outfit', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     }
 
@@ -45,22 +52,27 @@
     }
 
     a {
-      color: var(--brand-teal);
+      color: var(--royal-blue);
       text-decoration: underline;
       text-underline-offset: 2px;
     }
 
+    a:hover {
+      color: var(--citrus-orange);
+    }
+
     .container {
       width: 100%;
-      max-width: 740px;
+      max-width: 760px;
       margin: 0 auto;
       padding-inline: 18px;
     }
 
     .topbar {
-      background: #142B29;
+      background: linear-gradient(95deg, var(--royal-blue-deep) 0%, var(--royal-blue) 100%);
       color: #FFFFFF;
-      padding: 14px 0;
+      padding: 13px 0;
+      border-bottom: 2px solid var(--citrus-orange);
     }
 
     .topbar__inner {
@@ -77,34 +89,43 @@
       color: #FFFFFF;
       text-decoration: none;
       font-family: var(--font-display);
-      font-weight: 700;
-      font-size: 1.15rem;
+      font-weight: 800;
+      font-size: 1.2rem;
     }
 
-    .topbar__badge {
-      display: inline-grid;
-      place-items: center;
-      width: 32px;
-      height: 32px;
-      border-radius: 9px;
-      background: #0E5A52;
-      border: 1px solid rgba(255, 255, 255, 0.22);
-      font-size: 12px;
-      font-weight: 700;
+    .topbar__brand:hover {
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .topbar__pin {
+      width: 34px;
+      height: 34px;
+      display: block;
+      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.22));
+    }
+
+    .topbar__352 {
+      color: var(--warm-tangerine);
     }
 
     .topbar__back {
-      color: #E7F2F0;
+      color: #FFFFFF;
       text-decoration: none;
       font-size: 13.5px;
-      font-weight: 600;
-      padding: 6px 12px;
+      font-weight: 700;
+      padding: 6px 13px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      transition: background 0.16s ease, border-color 0.16s ease;
     }
 
     .topbar__back:hover {
-      background: rgba(255, 255, 255, 0.18);
+      background: var(--citrus-orange);
+      border-color: var(--warm-tangerine);
+      color: #FFFFFF;
+      text-decoration: none;
     }
 
     main {
@@ -115,17 +136,17 @@
     .doc-card {
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
-      border-radius: 20px;
+      border-radius: 22px;
       padding: clamp(22px, 5vw, 40px);
-      box-shadow: 0 4px 18px -4px rgba(23, 33, 33, 0.06);
+      box-shadow: 0 6px 20px -6px rgba(0, 37, 99, 0.08);
     }
 
     .doc-eyebrow {
       font-size: 12px;
-      font-weight: 700;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--brand-teal);
+      color: var(--harbor-teal);
       margin-bottom: 6px;
     }
 
@@ -133,8 +154,10 @@
       margin: 0 0 8px;
       font-family: var(--font-display);
       font-size: clamp(1.7rem, 4.5vw, 2.2rem);
+      font-weight: 800;
       line-height: 1.18;
       letter-spacing: -0.02em;
+      color: var(--royal-blue);
     }
 
     .doc-meta {
@@ -144,20 +167,20 @@
     }
 
     .sms-summary-box {
-      background: var(--gold-soft);
-      border: 1.5px solid var(--gold-border);
-      border-radius: 14px;
+      background: var(--citrus-soft);
+      border: 1.5px solid var(--citrus-border);
+      border-radius: 15px;
       padding: 18px 20px;
       margin: 0 0 28px;
     }
 
     .sms-summary-box__title {
       margin: 0 0 10px;
-      font-size: 14.5px;
+      font-size: 14px;
       font-weight: 800;
-      color: var(--gold-deep);
+      color: var(--burnt-rust);
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.05em;
     }
 
     .sms-summary-list {
@@ -179,8 +202,9 @@
       margin: 28px 0 10px;
       font-family: var(--font-display);
       font-size: 1.3rem;
+      font-weight: 700;
       line-height: 1.25;
-      color: var(--ink-primary);
+      color: var(--royal-blue);
     }
 
     p {
@@ -203,14 +227,15 @@
       font-weight: 700;
       padding: 1px 7px;
       border-radius: 6px;
-      background: var(--bg-subtle);
-      color: var(--ink-primary);
+      background: var(--citrus-soft);
+      border: 1px solid var(--citrus-border);
+      color: var(--burnt-rust);
       font-size: 13.5px;
       letter-spacing: 0.04em;
     }
 
     .site-footer {
-      background: #EFEAE0;
+      background: #FFFFFF;
       border-top: 1px solid var(--border-hairline);
       padding: 22px 0;
       font-size: 13px;
@@ -231,7 +256,7 @@
     }
 
     .footer-links a {
-      font-weight: 600;
+      font-weight: 700;
       text-decoration: none;
     }
 
@@ -244,8 +269,8 @@
   <header class="topbar">
     <div class="container topbar__inner">
       <a class="topbar__brand" href="./index.html">
-        <span class="topbar__badge" aria-hidden="true">352</span>
-        <span>Best Deal 352</span>
+        <img class="topbar__pin" src="./assets/logo-pin.png" alt="" width="34" height="34" aria-hidden="true" />
+        <span>BestDeal <span class="topbar__352">352</span></span>
       </a>
       <a class="topbar__back" href="./index.html">&larr; Today's Deals</a>
     </div>
@@ -256,33 +281,33 @@
       <article class="doc-card">
         <div class="doc-eyebrow">Legal &amp; SMS Compliance</div>
         <h1>Terms of Service &amp; SMS Program Terms</h1>
-        <p class="doc-meta">Effective Date: December 2, 2026 &bull; Best Deal 352 (Citrus County, FL)</p>
+        <p class="doc-meta">Effective Date: December 6, 2026 &bull; BestDeal 352 (Citrus County, FL)</p>
 
         <section class="sms-summary-box" aria-labelledby="sms-program-heading">
-          <h2 class="sms-summary-box__title" id="sms-program-heading">Best Deal 352 SMS Program Quick Terms (A2P 10DLC)</h2>
+          <h2 class="sms-summary-box__title" id="sms-program-heading">BestDeal 352 SMS Program Quick Terms (A2P 10DLC)</h2>
           <ul class="sms-summary-list">
-            <li><strong>Program Name:</strong> Best Deal 352 Local Lunch Alerts &amp; Restaurant Partner SMS Updates.</li>
+            <li><strong>Program Name:</strong> BestDeal 352 Local Lunch Alerts &amp; Restaurant Partner SMS Updates.</li>
             <li><strong>Message Frequency:</strong> Message frequency varies (typically up to 1 daily lunch special alert per day, or occasional partner updates).</li>
             <li><strong>Cost:</strong> Message and data rates may apply according to your mobile carrier plan.</li>
             <li><strong>Opt-Out (<span class="keyword">STOP</span>):</strong> Text <span class="keyword">STOP</span> at any time to cancel and unsubscribe immediately.</li>
-            <li><strong>Support (<span class="keyword">HELP</span>):</strong> Text <span class="keyword">HELP</span> at any time for help, or email <a href="mailto:hello@bestdeal352.com">hello@bestdeal352.com</a>.</li>
+            <li><strong>Support (<span class="keyword">HELP</span>):</strong> Text <span class="keyword">HELP</span> at any time to <a href="sms:+13523224123">(352) 322-4123</a> for help, or email <a href="mailto:southpaw1sixteen@gmail.com">southpaw1sixteen@gmail.com</a>.</li>
             <li><strong>Carrier Disclaimer:</strong> Wireless carriers are not liable for delayed or undelivered messages.</li>
           </ul>
         </section>
 
         <h2>1. Acceptance of Terms</h2>
         <p>
-          By accessing the Best Deal 352 web application, claiming a Live Register Pass, or opting into Best Deal 352 SMS text messages, you agree to these Terms of Service and our <a href="./privacy.html">Privacy Policy</a>.
+          By accessing the BestDeal 352 web application, claiming a Live Register Pass, or opting into BestDeal 352 SMS text messages, you agree to these Terms of Service and our <a href="./privacy.html">Privacy Policy</a>.
         </p>
 
         <h2>2. Restaurant &amp; Diner SMS Program Terms</h2>
         <p>
-          When you opt in to receive SMS messages from Best Deal 352—either as a local diner receiving daily Citrus County lunch special alerts or as a participating restaurant updating daily specials via text—you agree to the following SMS terms:
+          When you opt in to receive SMS messages from BestDeal 352—either as a local diner receiving daily Citrus County lunch special alerts or as a participating restaurant updating daily specials via text—you agree to the following SMS terms:
         </p>
         <ul>
-          <li><strong>Consent:</strong> By providing your mobile number and confirming opt-in, you consent to receive automated or informational SMS messages from Best Deal 352. Consent to receive SMS messages is never a condition of purchasing any meal or service.</li>
-          <li><strong>Opt-Out Keyword (<span class="keyword">STOP</span>):</strong> You can cancel the SMS service at any time. Just text <span class="keyword">STOP</span> to our number. After you send the SMS message <span class="keyword">STOP</span> to us, we will send you one final SMS message to confirm that you have been unsubscribed. After this, you will no longer receive SMS messages from us unless you opt back in.</li>
-          <li><strong>Help Keyword (<span class="keyword">HELP</span>):</strong> If you are experiencing issues with the messaging program, reply with the keyword <span class="keyword">HELP</span> for immediate assistance, or contact us directly at <a href="mailto:hello@bestdeal352.com">hello@bestdeal352.com</a>.</li>
+          <li><strong>Consent:</strong> By providing your mobile number and confirming opt-in (online at <a href="./partners.html">Partner Signup</a> or by texting <a href="sms:+13523224123">(352) 322-4123</a>), you consent to receive automated or informational SMS messages from BestDeal 352. Consent to receive SMS messages is never a condition of purchasing any meal or service.</li>
+          <li><strong>Opt-Out Keyword (<span class="keyword">STOP</span>):</strong> You can cancel the SMS service at any time. Just text <span class="keyword">STOP</span> to our number <a href="sms:+13523224123">(352) 322-4123</a>. After you send the SMS message <span class="keyword">STOP</span> to us, we will send you one final SMS message to confirm that you have been unsubscribed. After this, you will no longer receive SMS messages from us unless you opt back in.</li>
+          <li><strong>Help Keyword (<span class="keyword">HELP</span>):</strong> If you are experiencing issues with the messaging program, reply with the keyword <span class="keyword">HELP</span> for immediate assistance, or contact us directly at <a href="mailto:southpaw1sixteen@gmail.com">southpaw1sixteen@gmail.com</a>.</li>
           <li><strong>Message Frequency &amp; Rates:</strong> Message frequency varies based on daily featured lunch specials and restaurant submissions. Message and data rates may apply for any messages sent to you from us and to us from you. Contact your wireless provider for questions about your text or data plan.</li>
           <li><strong>Carrier Liability:</strong> Participating wireless carriers are not liable for delayed or undelivered messages.</li>
           <li><strong>Privacy Guarantee:</strong> Review our <a href="./privacy.html">Privacy Policy</a> for full details. No mobile information or SMS opt-in data is shared with third parties or affiliates for marketing purposes.</li>
@@ -297,18 +322,19 @@
 
         <h2>4. Participating Restaurant Responsibility</h2>
         <p>
-          Best Deal 352 acts as a local discovery platform highlighting specials submitted by independent restaurants in Citrus County, FL. Each participating restaurant is solely responsible for food preparation, allergen disclosures, pricing accuracy, and honoring its advertised special during valid hours.
+          BestDeal 352 acts as a local discovery platform highlighting specials submitted by independent restaurants in Citrus County, FL. Each participating restaurant is solely responsible for food preparation, allergen disclosures, pricing accuracy, and honoring its advertised special during valid hours.
         </p>
 
         <h2>5. Limitation of Liability &amp; Governing Law</h2>
         <p>
-          The Best Deal 352 service is provided on an "as-is" and "as-available" basis without warranties of any kind. To the fullest extent permitted by law, Best Deal 352 shall not be liable for indirect or incidental damages arising from restaurant availability, pricing changes, or service interruptions. These terms are governed by the laws of the State of Florida.
+          The BestDeal 352 service is provided on an "as-is" and "as-available" basis without warranties of any kind. To the fullest extent permitted by law, BestDeal 352 shall not be liable for indirect or incidental damages arising from restaurant availability, pricing changes, or service interruptions. These terms are governed by the laws of the State of Florida.
         </p>
 
         <h2>6. Contact Information</h2>
         <p>
-          For questions about these Terms or the Best Deal 352 SMS program:<br />
-          Email: <a href="mailto:hello@bestdeal352.com">hello@bestdeal352.com</a><br />
+          For questions about these Terms or the BestDeal 352 SMS program:<br />
+          SMS Line: <a href="sms:+13523224123">(352) 322-4123</a><br />
+          Email: <a href="mailto:southpaw1sixteen@gmail.com">southpaw1sixteen@gmail.com</a><br />
           Location: Citrus County, FL (352)
         </p>
       </article>
@@ -317,9 +343,11 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>&copy; 2026 Best Deal 352 &bull; Citrus County, FL</span>
+      <span>&copy; 2026 BestDeal 352 &bull; Citrus County, FL</span>
       <nav class="footer-links" aria-label="Footer navigation">
         <a href="./index.html">Today's Specials</a>
+        <a href="./partners.html">Partner Signup</a>
+        <a href="./sponsors.html">Sponsor Today</a>
         <a href="./privacy.html">Privacy Policy</a>
       </nav>
     </div>

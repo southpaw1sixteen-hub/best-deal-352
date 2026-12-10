@@ -1186,6 +1186,455 @@
       box-shadow: 0 8px 18px rgba(0, 124, 119, 0.3);
     }
 
+    /* Embedded Partner Signup Form & Mobile Text-to-Join Card */
+    .partner-signup-layout {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: start;
+      margin-top: 22px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    @media (min-width: 820px) {
+      .partner-signup-layout {
+        grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+        gap: 22px;
+      }
+    }
+
+    .partner-form-card {
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: 18px;
+      padding: clamp(18px, 3vw, 26px);
+    }
+
+    .partner-form-card__eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--harbor-teal);
+      margin-bottom: 4px;
+    }
+
+    .partner-form-card__title {
+      margin: 0 0 6px;
+      font-family: var(--font-display);
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: var(--royal-blue);
+      line-height: 1.2;
+    }
+
+    .partner-form-card__subtitle {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      color: var(--ink-secondary);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 560px) {
+      .form-grid--two {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .field__label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink-primary);
+    }
+
+    .field__req {
+      color: var(--citrus-orange);
+    }
+
+    .field__opt {
+      font-weight: 500;
+      color: var(--ink-muted);
+      font-size: 12px;
+    }
+
+    .field__input,
+    .field__select,
+    .field__textarea {
+      width: 100%;
+      padding: 10px 13px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border-hairline);
+      background: #FFFFFF;
+      color: var(--ink-primary);
+      font-family: inherit;
+      font-size: 14px;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .field__input,
+    .field__select {
+      height: 43px;
+    }
+
+    .field__select {
+      cursor: pointer;
+      appearance: none;
+      -webkit-appearance: none;
+      padding-right: 34px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23435366' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 11px center;
+    }
+
+    .field__textarea {
+      min-height: 78px;
+      resize: vertical;
+      line-height: 1.48;
+    }
+
+    .field__input::placeholder,
+    .field__textarea::placeholder {
+      color: var(--ink-muted);
+    }
+
+    .field__input:focus,
+    .field__select:focus,
+    .field__textarea:focus {
+      outline: none;
+      border-color: var(--royal-blue);
+      box-shadow: 0 0 0 3px rgba(0, 56, 147, 0.13);
+    }
+
+    .field__hint {
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .consent-box {
+      margin-top: 14px;
+      padding: 14px 15px;
+      border-radius: 14px;
+      background: var(--teal-soft);
+      border: 1.5px solid var(--teal-border);
+    }
+
+    .consent-box__row {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      cursor: pointer;
+    }
+
+    .consent-box__checkbox {
+      width: 19px;
+      height: 19px;
+      margin-top: 2px;
+      flex-shrink: 0;
+      accent-color: var(--harbor-teal);
+      cursor: pointer;
+    }
+
+    .consent-box__text {
+      font-size: 12.8px;
+      line-height: 1.52;
+      color: var(--ink-primary);
+    }
+
+    .consent-box__text a {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      font-weight: 600;
+    }
+
+    .consent-box__privacy {
+      margin: 9px 0 0 30px;
+      font-size: 11.8px;
+      color: var(--harbor-teal);
+      font-weight: 700;
+    }
+
+    .submit-row {
+      margin-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 13px;
+      background: var(--harbor-teal);
+      color: #FFFFFF;
+      font-size: 14.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 5px 14px rgba(0, 124, 119, 0.25);
+      transition: background 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
+    }
+
+    .submit-btn:hover:not(:disabled) {
+      background: var(--harbor-teal-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 8px 18px rgba(0, 124, 119, 0.3);
+    }
+
+    .submit-btn:disabled {
+      opacity: 0.7;
+      cursor: wait;
+    }
+
+    .direct-contact-note {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--ink-muted);
+    }
+
+    .direct-contact-note a {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .result-panel {
+      margin-top: 16px;
+      padding: 18px;
+      border-radius: 15px;
+      background: var(--teal-soft);
+      border: 1.5px solid var(--teal-border);
+      display: none;
+    }
+
+    .result-panel.is-visible {
+      display: block;
+    }
+
+    .result-panel--fallback {
+      background: var(--citrus-soft);
+      border-color: var(--citrus-border);
+    }
+
+    .result-panel__title {
+      margin: 0 0 6px;
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--harbor-teal);
+    }
+
+    .result-panel--fallback .result-panel__title {
+      color: var(--burnt-rust);
+    }
+
+    .result-panel__text {
+      margin: 0 0 12px;
+      font-size: 13.5px;
+      color: var(--ink-primary);
+      line-height: 1.5;
+    }
+
+    .result-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: 11px;
+      border: 1.5px solid var(--royal-blue);
+      background: #FFFFFF;
+      color: var(--royal-blue);
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .btn-outline:hover {
+      background: var(--royal-blue);
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .partner-sms-column {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .sms-card {
+      background: linear-gradient(155deg, var(--royal-blue-deep) 0%, var(--royal-blue) 58%, var(--harbor-teal) 100%);
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 22px;
+      box-shadow: 0 12px 28px -10px rgba(0, 37, 99, 0.28);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .sms-card__eyebrow {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--warm-tangerine);
+      margin-bottom: 6px;
+    }
+
+    .sms-card__title {
+      margin: 0 0 8px;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 800;
+      line-height: 1.18;
+      color: #FFFFFF;
+    }
+
+    .sms-card__desc {
+      margin: 0 0 15px;
+      font-size: 13.5px;
+      color: #DCE8FC;
+      line-height: 1.5;
+    }
+
+    .sms-btn {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 16px;
+      border: none;
+      border-radius: 13px;
+      background: linear-gradient(135deg, var(--warm-tangerine) 0%, var(--citrus-orange) 58%, #DF4B00 100%);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 14.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      box-shadow: 0 8px 20px rgba(250, 90, 0, 0.34);
+      transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .sms-btn:hover {
+      background: linear-gradient(135deg, var(--citrus-orange) 0%, var(--burnt-rust) 100%);
+      color: #FFFFFF;
+      text-decoration: none;
+      transform: translateY(-1px);
+      box-shadow: 0 10px 24px rgba(158, 50, 8, 0.38);
+    }
+
+    .sms-number-box {
+      margin-top: 12px;
+      padding: 10px 13px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .sms-number-box__label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #CFE0FA;
+    }
+
+    .sms-number-box__value {
+      font-family: var(--font-mono);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: 0.02em;
+    }
+
+    .copy-btn {
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease;
+    }
+
+    .copy-btn:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .sms-card__disclosure {
+      margin: 12px 0 0;
+      font-size: 11.5px;
+      line-height: 1.48;
+      color: rgba(235, 243, 255, 0.88);
+    }
+
+    .sms-card__disclosure a {
+      color: #FFD0B0;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .sms-card__disclosure--inperson {
+      margin-top: 11px;
+      padding-top: 11px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .partner-quick-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: var(--bg-canvas);
+      border: 1px solid var(--border-hairline);
+      border-radius: 16px;
+      padding: 16px 18px;
+    }
+
+    .partner-quick-links__title {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--royal-blue);
+    }
+
+    .partner-quick-links__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
     /* Modal / Drawer for 2-Step Tap-to-Claim Live Register Pass */
     .drawer-backdrop {
       position: fixed;
@@ -1907,21 +2356,207 @@
             </div>
           </div>
 
-          <div class="partner-actions">
-            <a class="partner-cta" href="./partners.html">
-              Feature Your Restaurant's Special
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-            </a>
-            <a
-              class="partner-sms-btn"
-              href="sms:+13523224123?&amp;body=Hi%20BestDeal%20352!%20I'd%20like%20to%20sign%20up%20and%20feature%20my%20restaurant's%20daily%20lunch%20special."
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-              Text to Sign Up &middot; (352) 322-4123
-            </a>
-            <button type="button" class="btn-secondary" id="demo-pass-btn">
-              Preview Live Register Pass
-            </button>
+          <!-- Embedded Partner Signup Form & Mobile Text-to-Join Card -->
+          <div class="partner-signup-layout">
+            <div class="partner-form-card" aria-labelledby="partner-form-heading">
+              <div class="partner-form-card__eyebrow">Partner Signup &amp; Onboarding</div>
+              <h3 class="partner-form-card__title" id="partner-form-heading">Feature Your Restaurant's Special</h3>
+              <p class="partner-form-card__subtitle">Takes 30 seconds. We'll confirm your listing and activate operational text-to-post updates for your kitchen.</p>
+
+              <form id="partner-signup-form" novalidate>
+                <div class="form-grid">
+                  <div class="form-grid form-grid--two">
+                    <div class="field">
+                      <label class="field__label" for="restaurant-name">
+                        Restaurant Name <span class="field__req">*</span>
+                      </label>
+                      <input
+                        id="restaurant-name"
+                        name="restaurantName"
+                        class="field__input"
+                        type="text"
+                        required
+                        placeholder="e.g. Sunbeam Brick Oven"
+                        autocomplete="organization"
+                      />
+                    </div>
+
+                    <div class="field">
+                      <label class="field__label" for="restaurant-town">
+                        Citrus County Town <span class="field__req">*</span>
+                      </label>
+                      <select id="restaurant-town" name="town" class="field__select" required>
+                        <option value="">Select your town…</option>
+                        <option value="Beverly Hills">Beverly Hills</option>
+                        <option value="Citrus Hills">Citrus Hills</option>
+                        <option value="Citrus Springs">Citrus Springs</option>
+                        <option value="Crystal River">Crystal River</option>
+                        <option value="Dunnellon">Dunnellon</option>
+                        <option value="Floral City">Floral City</option>
+                        <option value="Hernando">Hernando</option>
+                        <option value="Homosassa">Homosassa</option>
+                        <option value="Inverness">Inverness</option>
+                        <option value="Lecanto">Lecanto</option>
+                        <option value="Ozello">Ozello</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-grid form-grid--two">
+                    <div class="field">
+                      <label class="field__label" for="contact-name">
+                        Owner or Manager Name <span class="field__req">*</span>
+                      </label>
+                      <input
+                        id="contact-name"
+                        name="contactName"
+                        class="field__input"
+                        type="text"
+                        required
+                        placeholder="Your full name"
+                        autocomplete="name"
+                      />
+                    </div>
+
+                    <div class="field">
+                      <label class="field__label" for="contact-email">
+                        Email Address <span class="field__opt">(optional)</span>
+                      </label>
+                      <input
+                        id="contact-email"
+                        name="email"
+                        class="field__input"
+                        type="email"
+                        placeholder="owner@yourrestaurant.com"
+                        autocomplete="email"
+                      />
+                    </div>
+                  </div>
+
+                  <div class="field">
+                    <label class="field__label" for="cuisine-category">
+                      Cuisine Category
+                    </label>
+                    <select id="cuisine-category" name="category" class="field__select">
+                      <option value="Pizza &amp; Italian">Pizza &amp; Italian</option>
+                      <option value="American Diner">American Diner</option>
+                      <option value="Tacos &amp; Coastal">Tacos &amp; Coastal</option>
+                      <option value="Hamburgers &amp; Fries">Hamburgers &amp; Fries</option>
+                      <option value="Asian &amp; Sushi">Asian &amp; Sushi</option>
+                      <option value="Indian Food">Indian Food</option>
+                      <option value="Seafood &amp; Waterfront">Seafood &amp; Waterfront</option>
+                      <option value="BBQ &amp; Smokehouse">BBQ &amp; Smokehouse</option>
+                      <option value="Cafe, Deli &amp; Bakery">Cafe, Deli &amp; Bakery</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+
+                  <div class="field">
+                    <label class="field__label" for="sample-special">
+                      First Lunch Special to Feature <span class="field__opt">(optional)</span>
+                    </label>
+                    <textarea
+                      id="sample-special"
+                      name="sampleSpecial"
+                      class="field__textarea"
+                      placeholder="Example: Two jumbo NY cheese slices + 2 garlic knots &amp; drink — $9.50 (reg. $14.75), 11:00 AM – 2:30 PM"
+                    ></textarea>
+                    <span class="field__hint">No photo needed—we generate a clean dish preview from your description, or swap in your own photo anytime.</span>
+                  </div>
+
+                  <div class="field">
+                    <label class="field__label" for="mobile-phone">
+                      Mobile Phone (for Text Updates) <span class="field__req">*</span>
+                    </label>
+                    <input
+                      id="mobile-phone"
+                      name="mobilePhone"
+                      class="field__input"
+                      type="tel"
+                      required
+                      placeholder="(352) 555-0199"
+                      autocomplete="tel"
+                    />
+                  </div>
+                </div>
+
+                <!-- Twilio A2P 10DLC Compliant SMS Opt-In Checkbox (Unchecked by Default) -->
+                <div class="consent-box">
+                  <label class="consent-box__row" for="sms-consent">
+                    <input
+                      id="sms-consent"
+                      name="smsConsent"
+                      class="consent-box__checkbox"
+                      type="checkbox"
+                      value="Yes - Opted in to BestDeal 352 Restaurant Partner Operational SMS"
+                    />
+                    <span class="consent-box__text">
+                      <strong>Operational Partner SMS Opt-In (Optional):</strong> By providing my phone number, I agree to receive recurring automated non-marketing operational SMS notifications from <strong>Karsten Sween (Sole Proprietor, DBA BestDeal 352)</strong> regarding restaurant onboarding, daily listing submission prompts, and listing status confirmations. Consent is not a condition of purchase or service. Expect 1&ndash;2 operational messages per weekday. Message &amp; data rates may apply. Reply <strong>STOP</strong> to cancel or <strong>HELP</strong> for help. View our <a href="./privacy.html">Privacy Policy</a> and <a href="./terms.html">Terms &amp; SMS Program</a>.
+                    </span>
+                  </label>
+                  <p class="consent-box__privacy">
+                    No mobile information or SMS opt-in data will ever be shared with third parties or affiliates for marketing.
+                  </p>
+                </div>
+
+                <div class="submit-row">
+                  <button type="submit" class="submit-btn" id="submit-partner-btn">
+                    Submit Restaurant Application &rarr;
+                  </button>
+                  <div class="direct-contact-note">
+                    Questions? Email <a href="mailto:southpaw1sixteen@gmail.com">southpaw1sixteen@gmail.com</a> or text <a href="sms:+13523224123">(352) 322-4123</a>.
+                  </div>
+                </div>
+              </form>
+
+              <div class="result-panel" id="form-result" role="status" aria-live="polite"></div>
+            </div>
+
+            <!-- Right-Side Mobile Text-to-Join Disclosure Card -->
+            <div class="partner-sms-column">
+              <div class="sms-card">
+                <div class="sms-card__eyebrow">Fastest on Mobile</div>
+                <h3 class="sms-card__title">Sign Up With One Text</h3>
+                <p class="sms-card__desc">
+                  On your phone? Tap below to open a pre-filled text message directly to BestDeal 352 and get your lunch special live today.
+                </p>
+                <a
+                  class="sms-btn"
+                  id="sms-signup-btn"
+                  href="sms:+13523224123?&amp;body=Hi%20BestDeal%20352!%20I'd%20like%20to%20sign%20up%20and%20feature%20my%20restaurant's%20daily%20lunch%20special."
+                >
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                  Text to Sign Up Now
+                </a>
+
+                <div class="sms-number-box">
+                  <div>
+                    <div class="sms-number-box__label">BestDeal 352 Text Line</div>
+                    <div class="sms-number-box__value">(352) 322-4123</div>
+                  </div>
+                  <button type="button" class="copy-btn" id="copy-phone-btn">Copy Number</button>
+                </div>
+
+                <p class="sms-card__disclosure">
+                  By texting <strong>(352) 322-4123</strong>, you consent to receive operational restaurant partner SMS updates and listing confirmations (daily listing submission prompts and status confirmations) from <strong>Karsten Sween (DBA BestDeal 352)</strong>. Expect 1&ndash;2 operational messages per weekday. Msg &amp; data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for help. See <a href="./privacy.html">Privacy Policy</a> &amp; <a href="./terms.html">Terms</a>.
+                </p>
+                <p class="sms-card__disclosure sms-card__disclosure--inperson">
+                  <strong>In-Person Verbal/Printed Onboarding Consent:</strong> By providing your mobile phone number to Karsten Sween (DBA BestDeal 352), you agree to receive automated weekday operational SMS listing prompts and status confirmations (1&ndash;2 msgs/weekday). Msg &amp; data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for help.
+                </p>
+              </div>
+
+              <div class="partner-quick-links">
+                <h4 class="partner-quick-links__title">See How Diners Redeem &amp; Dedicated Partner Page</h4>
+                <div class="partner-quick-links__actions">
+                  <button type="button" class="btn-secondary" id="demo-pass-btn">
+                    Preview Live Register Pass
+                  </button>
+                  <a class="btn-outline" href="./partners.html">
+                    Open Full Partner Page &rarr;
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -1954,7 +2589,7 @@
         </nav>
       </div>
       <div class="footer-legal">
-        Show your Live Register Pass at the counter before ordering. Specials are valid during listed lunch hours while supplies last; limit one claimed pass per restaurant every 12 hours. For operational restaurant partner SMS updates and listing confirmations at (352) 322-4123, reply STOP to opt out or HELP for help. No mobile information or opt-in data is shared with third parties for marketing.
+        Show your Live Register Pass at the counter before ordering. Specials are valid during listed lunch hours while supplies last; limit one claimed pass per restaurant every 12 hours. For operational restaurant partner SMS updates and listing confirmations from Karsten Sween (DBA BestDeal 352) at (352) 322-4123, reply STOP to opt out or HELP for help. No mobile information or opt-in data is shared with third parties for marketing.
       </div>
     </div>
   </footer>
@@ -3089,9 +3724,130 @@
       }, 1000);
     }
 
+    function bindPartnerSignup() {
+      const PARTNER_CONFIG = {
+        emailTo: 'southpaw1sixteen@gmail.com',
+        twilioDisplay: '(352) 322-4123',
+        twilioE164: '+13523224123',
+        formEndpoint: 'https://formsubmit.co/ajax/southpaw1sixteen@gmail.com'
+      };
+
+      const form = document.getElementById('partner-signup-form');
+      const submitBtn = document.getElementById('submit-partner-btn');
+      const resultPanel = document.getElementById('form-result');
+      const copyPhoneBtn = document.getElementById('copy-phone-btn');
+
+      if (copyPhoneBtn) {
+        copyPhoneBtn.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(PARTNER_CONFIG.twilioDisplay);
+            copyPhoneBtn.textContent = 'Copied!';
+          } catch {
+            copyPhoneBtn.textContent = PARTNER_CONFIG.twilioDisplay;
+          }
+          setTimeout(() => {
+            copyPhoneBtn.textContent = 'Copy Number';
+          }, 2000);
+        });
+      }
+
+      if (!form) return;
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        if (!form.reportValidity()) {
+          return;
+        }
+
+        const data = {
+          restaurantName: document.getElementById('restaurant-name').value.trim(),
+          town: document.getElementById('restaurant-town').value.trim(),
+          contactName: document.getElementById('contact-name').value.trim(),
+          mobilePhone: document.getElementById('mobile-phone').value.trim(),
+          email: document.getElementById('contact-email').value.trim() || 'Not provided',
+          category: document.getElementById('cuisine-category').value,
+          sampleSpecial: document.getElementById('sample-special').value.trim() || 'Will send via text',
+          smsConsent: document.getElementById('sms-consent').checked
+            ? 'YES — Opted in to BestDeal 352 Restaurant Partner Operational SMS'
+            : 'NO — Email/manual follow-up only',
+          submittedAt: new Date().toLocaleString('en-US', { timeZone: 'America/New_York' })
+        };
+
+        const smsBody = `Hi BestDeal 352! Restaurant: ${data.restaurantName} (${data.town}). Contact: ${data.contactName} (${data.mobilePhone}). Special: ${data.sampleSpecial}`;
+        const smsHref = `sms:${PARTNER_CONFIG.twilioE164}?&body=${encodeURIComponent(smsBody)}`;
+        const mailSubject = `New Partner Signup: ${data.restaurantName} (${data.town}) — BestDeal 352`;
+        const mailBody = [
+          `Restaurant: ${data.restaurantName}`,
+          `Town: ${data.town}`,
+          `Contact: ${data.contactName}`,
+          `Mobile Phone: ${data.mobilePhone}`,
+          `Email: ${data.email}`,
+          `Category: ${data.category}`,
+          `Sample Special: ${data.sampleSpecial}`,
+          `SMS Partner Opt-In: ${data.smsConsent}`,
+          `Submitted: ${data.submittedAt} ET`
+        ].join('\n');
+        const mailHref = `mailto:${PARTNER_CONFIG.emailTo}?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending Application…';
+        resultPanel.className = 'result-panel';
+        resultPanel.innerHTML = '';
+
+        try {
+          const res = await fetch(PARTNER_CONFIG.formEndpoint, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              Accept: 'application/json'
+            },
+            body: JSON.stringify({
+              _subject: mailSubject,
+              _template: 'table',
+              _captcha: 'false',
+              ...data
+            })
+          });
+
+          if (!res.ok) {
+            throw new Error(`HTTP ${res.status}`);
+          }
+
+          resultPanel.className = 'result-panel is-visible';
+          resultPanel.innerHTML = `
+            <h4 class="result-panel__title">Application Received — Welcome to BestDeal 352!</h4>
+            <p class="result-panel__text">
+              Thanks, <strong>${escapeHtml(data.contactName)}</strong>! We've received the partner info for <strong>${escapeHtml(data.restaurantName)}</strong> (${escapeHtml(data.town)}). Want to get your first lunch special posted even faster? Text it straight to <strong>${PARTNER_CONFIG.twilioDisplay}</strong>.
+            </p>
+            <div class="result-actions">
+              <a class="btn-outline" href="${smsHref}">Text Your First Special</a>
+            </div>
+          `;
+          form.reset();
+        } catch {
+          resultPanel.className = 'result-panel result-panel--fallback is-visible';
+          resultPanel.innerHTML = `
+            <h4 class="result-panel__title">Almost Done — Send Your Signup Directly</h4>
+            <p class="result-panel__text">
+              We couldn't reach our form relay from this connection, so we pre-filled your details for <strong>${escapeHtml(data.restaurantName)}</strong> below. Tap either button to send it right to BestDeal 352:
+            </p>
+            <div class="result-actions">
+              <a class="btn-outline" href="${smsHref}">Text to ${PARTNER_CONFIG.twilioDisplay}</a>
+              <a class="btn-outline" href="${mailHref}">Email ${PARTNER_CONFIG.emailTo}</a>
+            </div>
+          `;
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = 'Submit Restaurant Application &rarr;';
+        }
+      });
+    }
+
     /* Boot */
     hydrateConfig();
     bindEvents();
+    bindPartnerSignup();
     loadDealsFeed();
   </script>
 </body>

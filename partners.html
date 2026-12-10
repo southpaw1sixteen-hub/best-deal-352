@@ -339,6 +339,12 @@
       font-weight: 600;
     }
 
+    .sms-card__disclosure--inperson {
+      margin-top: 11px;
+      padding-top: 11px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
     /* How It Works Card */
     .steps-card {
       background: var(--bg-surface);
@@ -784,23 +790,6 @@
                 </div>
 
                 <div class="field">
-                  <label class="field__label" for="mobile-phone">
-                    Mobile Phone (for Text Updates) <span class="field__req">*</span>
-                  </label>
-                  <input
-                    id="mobile-phone"
-                    name="mobilePhone"
-                    class="field__input"
-                    type="tel"
-                    required
-                    placeholder="(352) 555-0199"
-                    autocomplete="tel"
-                  />
-                </div>
-              </div>
-
-              <div class="form-grid form-grid--two">
-                <div class="field">
                   <label class="field__label" for="contact-email">
                     Email Address <span class="field__opt">(optional)</span>
                   </label>
@@ -813,24 +802,24 @@
                     autocomplete="email"
                   />
                 </div>
+              </div>
 
-                <div class="field">
-                  <label class="field__label" for="cuisine-category">
-                    Cuisine Category
-                  </label>
-                  <select id="cuisine-category" name="category" class="field__select">
-                    <option value="Pizza &amp; Italian">Pizza &amp; Italian</option>
-                    <option value="American Diner">American Diner</option>
-                    <option value="Tacos &amp; Coastal">Tacos &amp; Coastal</option>
-                    <option value="Hamburgers &amp; Fries">Hamburgers &amp; Fries</option>
-                    <option value="Asian &amp; Sushi">Asian &amp; Sushi</option>
-                    <option value="Indian Food">Indian Food</option>
-                    <option value="Seafood &amp; Waterfront">Seafood &amp; Waterfront</option>
-                    <option value="BBQ &amp; Smokehouse">BBQ &amp; Smokehouse</option>
-                    <option value="Cafe, Deli &amp; Bakery">Cafe, Deli &amp; Bakery</option>
-                    <option value="Other">Other</option>
-                  </select>
-                </div>
+              <div class="field">
+                <label class="field__label" for="cuisine-category">
+                  Cuisine Category
+                </label>
+                <select id="cuisine-category" name="category" class="field__select">
+                  <option value="Pizza &amp; Italian">Pizza &amp; Italian</option>
+                  <option value="American Diner">American Diner</option>
+                  <option value="Tacos &amp; Coastal">Tacos &amp; Coastal</option>
+                  <option value="Hamburgers &amp; Fries">Hamburgers &amp; Fries</option>
+                  <option value="Asian &amp; Sushi">Asian &amp; Sushi</option>
+                  <option value="Indian Food">Indian Food</option>
+                  <option value="Seafood &amp; Waterfront">Seafood &amp; Waterfront</option>
+                  <option value="BBQ &amp; Smokehouse">BBQ &amp; Smokehouse</option>
+                  <option value="Cafe, Deli &amp; Bakery">Cafe, Deli &amp; Bakery</option>
+                  <option value="Other">Other</option>
+                </select>
               </div>
 
               <div class="field">
@@ -845,6 +834,21 @@
                 ></textarea>
                 <span class="field__hint">No photo needed—we generate a clean dish preview from your description, or swap in your own photo anytime.</span>
               </div>
+
+              <div class="field">
+                <label class="field__label" for="mobile-phone">
+                  Mobile Phone (for Text Updates) <span class="field__req">*</span>
+                </label>
+                <input
+                  id="mobile-phone"
+                  name="mobilePhone"
+                  class="field__input"
+                  type="tel"
+                  required
+                  placeholder="(352) 555-0199"
+                  autocomplete="tel"
+                />
+              </div>
             </div>
 
             <!-- Twilio A2P 10DLC Compliant SMS Opt-In Checkbox (Unchecked by Default) -->
@@ -858,7 +862,7 @@
                   value="Yes - Opted in to BestDeal 352 Restaurant Partner Operational SMS"
                 />
                 <span class="consent-box__text">
-                  <strong>Operational Partner SMS Opt-In (Optional):</strong> I agree to receive non-marketing operational SMS notifications from <strong>BestDeal 352</strong> at the mobile number provided regarding restaurant onboarding, daily listing submission prompts, and listing status confirmations. Consent is not a condition of purchase or service. Expect 1&ndash;2 operational messages per weekday. Message &amp; data rates may apply. Reply <strong>STOP</strong> to cancel or <strong>HELP</strong> for help. View our <a href="./privacy.html">Privacy Policy</a> and <a href="./terms.html">Terms &amp; SMS Program</a>.
+                  <strong>Operational Partner SMS Opt-In (Optional):</strong> By providing my phone number, I agree to receive recurring automated non-marketing operational SMS notifications from <strong>Karsten Sween (Sole Proprietor, DBA BestDeal 352)</strong> regarding restaurant onboarding, daily listing submission prompts, and listing status confirmations. Consent is not a condition of purchase or service. Expect 1&ndash;2 operational messages per weekday. Message &amp; data rates may apply. Reply <strong>STOP</strong> to cancel or <strong>HELP</strong> for help. View our <a href="./privacy.html">Privacy Policy</a> and <a href="./terms.html">Terms &amp; SMS Program</a>.
                 </span>
               </label>
               <p class="consent-box__privacy">
@@ -905,7 +909,10 @@
             </div>
 
             <p class="sms-card__disclosure">
-              By texting <strong>(352) 322-4123</strong>, you consent to receive operational restaurant partner SMS updates and listing confirmations (daily listing submission prompts and status confirmations) from <strong>BestDeal 352</strong>. Expect 1&ndash;2 operational messages per weekday. Msg &amp; data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for help. See <a href="./privacy.html">Privacy Policy</a> &amp; <a href="./terms.html">Terms</a>.
+              By texting <strong>(352) 322-4123</strong>, you consent to receive operational restaurant partner SMS updates and listing confirmations (daily listing submission prompts and status confirmations) from <strong>Karsten Sween (DBA BestDeal 352)</strong>. Expect 1&ndash;2 operational messages per weekday. Msg &amp; data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for help. See <a href="./privacy.html">Privacy Policy</a> &amp; <a href="./terms.html">Terms</a>.
+            </p>
+            <p class="sms-card__disclosure sms-card__disclosure--inperson">
+              <strong>In-Person Verbal/Printed Onboarding Consent:</strong> By providing your mobile phone number to Karsten Sween (DBA BestDeal 352), you agree to receive automated weekday operational SMS listing prompts and status confirmations (1&ndash;2 msgs/weekday). Msg &amp; data rates may apply. Reply <strong>STOP</strong> to opt out or <strong>HELP</strong> for help.
             </p>
           </div>
 
@@ -995,7 +1002,7 @@
         category: document.getElementById('cuisine-category').value,
         sampleSpecial: document.getElementById('sample-special').value.trim() || 'Will send via text',
         smsConsent: document.getElementById('sms-consent').checked
-          ? 'YES — Opted in to BestDeal 352 Partner SMS'
+          ? 'YES — Opted in to BestDeal 352 Restaurant Partner Operational SMS'
           : 'NO — Email/manual follow-up only',
         submittedAt: new Date().toLocaleString('en-US', { timeZone: 'America/New_York' })
       };

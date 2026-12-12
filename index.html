@@ -313,6 +313,48 @@
       font-size: 13px;
     }
 
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .header-nav__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      color: var(--ink-secondary);
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .header-nav__link:hover {
+      background: var(--royal-soft);
+      border-color: var(--royal-blue);
+      color: var(--royal-blue);
+      text-decoration: none;
+    }
+
+    .header-nav__link.is-active {
+      background: var(--royal-blue);
+      border-color: var(--royal-blue);
+      color: #FFFFFF;
+    }
+
+    .header-nav__link.is-active:hover {
+      background: var(--royal-blue-deep);
+      border-color: var(--royal-blue-deep);
+      color: #FFFFFF;
+    }
+
     .owner-jump-link {
       display: inline-flex;
       align-items: center;
@@ -350,11 +392,15 @@
 
       .header-meta {
         width: 100%;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
         padding-top: 10px;
         border-top: 1px solid var(--border-hairline);
+      }
+
+      .header-nav {
+        justify-content: flex-start;
       }
 
       .date-chip {
@@ -986,23 +1032,71 @@
     .empty-state {
       grid-column: 1 / -1;
       text-align: center;
-      padding: 46px 20px;
+      padding: 46px 24px;
       background: var(--bg-surface);
       border: 1px dashed var(--border-strong);
       border-radius: var(--radius-lg);
     }
 
+    .empty-state__eyebrow {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 4px 11px;
+      border-radius: var(--radius-pill);
+      background: var(--teal-soft);
+      border: 1px solid var(--teal-border);
+      color: var(--harbor-teal);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
     .empty-state__title {
-      margin: 0 0 6px;
+      margin: 0 0 8px;
       font-family: var(--font-display);
-      font-size: 1.25rem;
+      font-size: 1.32rem;
       color: var(--royal-blue);
     }
 
     .empty-state__text {
-      margin: 0 0 18px;
+      margin: 0 auto 20px;
+      max-width: 540px;
       font-size: 14px;
       color: var(--ink-secondary);
+      line-height: 1.58;
+    }
+
+    .empty-state__actions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      border: 1.5px solid var(--royal-blue);
+      background: var(--royal-blue);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: var(--royal-blue-deep);
+      border-color: var(--royal-blue-deep);
+      color: #FFFFFF;
+      text-decoration: none;
+      transform: translateY(-1px);
     }
 
     .btn-secondary {
@@ -2258,9 +2352,11 @@
             <span class="date-chip__day" id="today-date-label">Today</span>
             <span id="updated-at-label">Loading feed…</span>
           </div>
-          <a class="owner-jump-link" href="#partner-section">
-            For Local Partners &darr;
-          </a>
+          <nav class="header-nav" aria-label="Primary navigation">
+            <a class="header-nav__link is-active" href="./index.html" aria-current="page">Today's Deals</a>
+            <a class="header-nav__link" href="./examples.html">Examples</a>
+            <a class="owner-jump-link" href="#partner-section">For Local Partners &darr;</a>
+          </nav>
         </div>
       </div>
     </div>
@@ -2593,6 +2689,7 @@
           </div>
         </div>
         <nav class="footer-links" aria-label="Legal and policy links">
+          <a href="./examples.html">Examples</a>
           <a href="./partners.html">Partner Signup</a>
           <a href="./sponsors.html">Sponsor Today</a>
           <a href="./privacy.html">Privacy Policy</a>
@@ -2629,6 +2726,7 @@
       brandTitle: 'BestDeal 352',
       townName: 'Citrus County, FL',
       promoCode: 'DEAL352',
+      // Live Cloudflare Worker / Google Sheets JSON feed URL (defaults to ./deals.json)
       dataFeedUrl: './deals.json',
       passDurationSeconds: 5 * 60,
       claimLockHours: 12,
@@ -2673,424 +2771,10 @@
       'BBQ'
     ]);
 
-    const FALLBACK_FEED = {
-      updatedAt: '2026-12-12T10:30:00-05:00',
-      deals: [
-        {
-          id: 'sunbeam-brick-oven',
-          restaurant: 'Sunbeam Brick Oven',
-          category: 'Pizza & Italian',
-          town: 'Citrus Hills',
-          address: '101 Sunbeam Blvd, Hernando, FL 34442',
-          specialTitle: 'Two Jumbo NY Cheese Slices + Garlic Knots & Fountain Drink',
-          description: 'Hand-tossed 18-inch style slices baked crisp on stone decks, paired with two warm house garlic knots brushed with herb butter and a 20 oz fountain drink.',
-          image: './assets/deals/sunbeam-brick-oven.jpg',
-          imageAlt: 'Two jumbo New York cheese pizza slices with two herb-butter garlic knots and an iced fountain drink on a tray',
-          isRealPhoto: false,
-          price: 9.50,
-          regularPrice: 14.75,
-          validHours: '11:00 AM – 2:30 PM',
-          featured: true,
-          soldOut: false,
-          badge: 'Featured Lunch Pick'
-        },
-        {
-          id: 'cypress-square-trattoria',
-          restaurant: 'Cypress Square Trattoria',
-          category: 'Pizza & Italian',
-          town: 'Inverness',
-          address: '412 Courthouse Sq E, Inverness, FL 34450',
-          specialTitle: 'Chicken Parmigiana Sub or Baked Ziti + House Salad & Roll',
-          description: 'Crispy breaded chicken cutlet under house-simmered marinara and melted provolone on toasted garlic bread—or classic ricotta-layered baked ziti—with crisp Italian salad.',
-          image: './assets/deals/cypress-square-trattoria.jpg',
-          imageAlt: 'Toasted chicken parmigiana sub with marinara and melted provolone alongside a crisp Italian salad and warm roll',
-          isRealPhoto: false,
-          price: 11.50,
-          regularPrice: 16.95,
-          validHours: '11:30 AM – 2:30 PM',
-          featured: false,
-          soldOut: false,
-          badge: 'Downtown Pick'
-        },
-        {
-          id: 'pinecone-corner-diner',
-          restaurant: 'Pinecone Corner Diner',
-          category: 'American Diner',
-          town: 'Beverly Hills',
-          address: '202 Pinecone Ln, Beverly Hills, FL 34465',
-          specialTitle: 'Classic Patty Melt Basket with Hand-Cut Fries & Sweet Tea',
-          description: 'Half-pound seared beef patty layered with caramelized sweet onions and melted Swiss on griddled marble rye, served with seasoned hand-cut fries and fresh-brewed tea.',
-          image: './assets/deals/pinecone-corner-diner.jpg',
-          imageAlt: 'Griddled marble rye patty melt with Swiss cheese and caramelized onions in a basket with hand-cut fries and iced sweet tea',
-          isRealPhoto: false,
-          price: 10.95,
-          regularPrice: 15.50,
-          validHours: '11:00 AM – 3:00 PM',
-          featured: false,
-          soldOut: false,
-          badge: 'Local Favorite'
-        },
-        {
-          id: 'oak-avenue-porch-diner',
-          restaurant: 'Oak Avenue Porch Diner',
-          category: 'American Diner',
-          town: 'Floral City',
-          address: '518 Canopy Oak Rd, Floral City, FL 34436',
-          specialTitle: 'Country Fried Chicken Club + Cup of Soup or Coleslaw & Tea',
-          description: 'Buttermilk-fried chicken breast with smoky bacon, cheddar, vine-ripened tomato, and honey-mustard mayo on toasted brioche, paired with soup of the day or creamy slaw.',
-          image: './assets/deals/oak-avenue-porch-diner.jpg',
-          imageAlt: 'Crispy buttermilk-fried chicken club sandwich with bacon and cheddar on brioche with creamy coleslaw and iced tea',
-          isRealPhoto: false,
-          price: 10.50,
-          regularPrice: 14.95,
-          validHours: '11:00 AM – 2:30 PM',
-          featured: false,
-          soldOut: false,
-          badge: 'Homestyle Special'
-        },
-        {
-          id: 'driftwood-bay-tacos',
-          restaurant: 'Driftwood Bay Tacos',
-          category: 'Tacos & Coastal',
-          town: 'Crystal River',
-          address: '303 Driftwood Ave, Crystal River, FL 34428',
-          specialTitle: 'Three Gulf Mahi or Carne Asada Street Tacos + Chips & Salsa',
-          description: 'Three warm tortillas filled with blackened Gulf mahi or citrus-marinated carne asada, cilantro-lime slaw, and house verde crema, plus warm chips and fire-roasted salsa.',
-          image: './assets/deals/driftwood-bay-tacos.jpg',
-          imageAlt: 'Three blackened Gulf mahi street tacos topped with slaw and verde crema alongside tortilla chips and fire-roasted salsa',
-          isRealPhoto: false,
-          price: 11.25,
-          regularPrice: 16.00,
-          validHours: '11:30 AM – 2:30 PM',
-          featured: false,
-          soldOut: false,
-          badge: 'Waterfront Pick'
-        },
-        {
-          id: 'mangrove-dock-tacos',
-          restaurant: 'Mangrove Dock Fish & Tacos',
-          category: 'Tacos & Coastal',
-          town: 'Homosassa',
-          address: '724 Riverbend Point, Homosassa, FL 34448',
-          specialTitle: 'Blackened Gulf Shrimp Quesadilla + Key Lime Slaw & Street Corn',
-          description: 'Griddled flour tortilla packed with spiced Gulf shrimp, pepper jack, and roasted poblano peppers, served alongside tangy Key lime slaw and charred Mexican street corn.',
-          image: './assets/deals/mangrove-dock-tacos.jpg',
-          imageAlt: 'Griddled blackened Gulf shrimp quesadilla wedges served with Key lime cabbage slaw and charred Mexican street corn',
-          isRealPhoto: false,
-          price: 11.95,
-          regularPrice: 17.25,
-          validHours: '11:00 AM – 3:00 PM',
-          featured: false,
-          soldOut: false,
-          badge: 'Fresh Catch'
-        },
-        {
-          id: 'springside-smash-burger',
-          restaurant: 'Springside Smash & Shake',
-          category: 'Hamburgers & Fries',
-          town: 'Crystal River',
-          address: '608 Kings Bay Terrace, Crystal River, FL 34429',
-          specialTitle: 'Double Citrus Smashburger + Sea-Salt Crinkle Fries & Drink',
-          description: 'Two crispy-edged seared beef patties stacked with American cheese, grilled onions, house pickles, and smoky comeback sauce on a toasted potato bun with hot crinkle fries.',
-          image: './assets/deals/springside-smash-burger.jpg',
-          imageAlt: 'Double smashburger with melted American cheese, pickles, and sauce in a basket with crinkle-cut fries and an iced drink',
-          isRealPhoto: false,
-          price: 10.25,
-          regularPrice: 15.25,
-          validHours: '11:00 AM – 3:00 PM',
-          featured: false,
-          soldOut: false,
-          badge: 'Best Value'
-        },
-        {
-          id: 'lakeview-tavern-burger',
-          restaurant: 'Lakeview Tavern & Burger Co.',
-          category: 'Hamburgers & Fries',
-          town: 'Inverness',
-          address: '215 Lakeside Trail, Inverness, FL 34452',
-          specialTitle: 'Black & Blue Bacon Burger + Seasoned Pub Fries & Iced Tea',
-          description: 'Half-pound flame-grilled Angus burger dusted with Cajun spice, topped with crumbled blue cheese and thick-cut applewood bacon, served with golden pub fries and tea.',
-          image: './assets/deals/lakeview-tavern-burger.jpg',
-          imageAlt: 'Cajun-spiced black and blue bacon burger on a toasted brioche bun with seasoned pub fries and iced tea',
-          isRealPhoto: false,
-          price: 11.75,
-          regularPrice: 16.75,
-          validHours: '11:30 AM – 2:30 PM',
-          featured: false,
-          soldOut: false,
-          badge: 'Grill Favorite'
-        },
-        {
-          id: 'koi-harbor-sushi',
-          restaurant: 'Koi Harbor Asian Bistro & Sushi',
-          category: 'Asian & Sushi',
-          town: 'Lecanto',
-          address: '840 Gulf to Lake Pkwy, Lecanto, FL 34461',
-          specialTitle: 'Two-Roll Sushi Bento Box + Miso Soup, Ginger Salad & Spring Roll',
-          description: 'Choose any two classic rolls—Spicy Tuna, Shrimp Tempura, Salmon Avocado, or California—served with steaming miso soup, crisp ginger-dressed salad, and a crispy vegetable spring roll.',
-          image: './assets/deals/koi-harbor-sushi.jpg',
-          imageAlt: 'Japanese sushi lunch bento box with two sushi rolls, steaming miso soup, ginger salad, and a crispy spring roll',
-          isRealPhoto: false,
-          price: 12.50,
-          regularPrice: 18.50,
-          validHours: '11:30 AM – 2:30 PM',
-          featured: false,
-          soldOut: false,
-          badge: 'Lunch Bento'
-        },
-        {
-          id: 'saffron-grove-indian',
-          restaurant: 'Saffron Grove Indian Kitchen',
-          category: 'Indian Food',
-          town: 'Homosassa',
-          address: '915 Suncoast Crossing, Homosassa, FL 34446',
-          specialTitle: 'Chicken Tikka Masala or Chana Masala Lunch Thali + Garlic Naan',
-          description: 'Slow-simmered tomato-fenugreek tikka masala (or spiced chickpea chana masala) served with fragrant basmati rice, tandoor-baked garlic naan, crispy veggie samosa, and mango chutney.',
-          image: './assets/deals/saffron-grove-indian.jpg',
-          imageAlt: 'Indian lunch thali platter with chicken tikka masala, basmati rice, tandoor garlic naan, crispy samosa, and mango chutney',
-          isRealPhoto: false,
-          price: 12.95,
-          regularPrice: 18.95,
-          validHours: '11:30 AM – 2:30 PM',
-          featured: false,
-          soldOut: false,
-          badge: "Chef's Special"
-        },
-        {
-          id: 'hickory-ridge-bbq',
-          restaurant: 'Hickory Ridge Smokehouse',
-          category: 'BBQ',
-          town: 'Inverness',
-          address: '314 Smokehouse Ln, Inverness, FL 34450',
-          specialTitle: 'Half-Pound Smoked Brisket & Pulled Pork Combo + Two Sides & Cornbread',
-          description: '14-hour oak-smoked prime brisket and hand-pulled pork glazed with house citrus-bourbon BBQ sauce, served with baked beans, tangy coleslaw, pickles, and warm honey cornbread.',
-          image: './assets/deals/hickory-ridge-bbq.jpg',
-          imageAlt: 'Smoked beef brisket slices and pulled pork on butcher paper with baked beans, coleslaw, pickles, and golden cornbread',
-          isRealPhoto: false,
-          price: 13.50,
-          regularPrice: 19.50,
-          validHours: '11:00 AM – 3:00 PM',
-          hoursLabel: 'Lunch',
-          featured: false,
-          soldOut: false,
-          badge: 'Pitmaster Pick'
-        },
-        {
-          id: 'fairway-pines-golf',
-          restaurant: 'Fairway Pines Golf Club',
-          category: 'Golf',
-          town: 'Citrus Hills',
-          address: '1420 Sandhill Fairway Dr, Hernando, FL 34442',
-          specialTitle: '18 Holes with Cart + Warm-Up Range Bucket & Cold Draft or Tea',
-          description: 'Enjoy 18 holes across rolling tree-lined Citrus Hills fairways with GPS-equipped golf cart, a small bucket of practice range balls, and a post-round cold drink at the clubhouse grille.',
-          image: './assets/deals/fairway-pines-golf.jpg',
-          imageAlt: 'Sunlit Florida golf course fairway lined with pine trees, a golf cart and clubs parked near the green in morning light',
-          isRealPhoto: false,
-          price: 34.00,
-          regularPrice: 54.00,
-          validHours: '7:30 AM – 3:00 PM',
-          hoursLabel: 'Tee Times',
-          featured: false,
-          soldOut: false,
-          badge: 'Weekday Tee Deal'
-        },
-        {
-          id: 'palmetto-coast-apparel',
-          restaurant: 'Palmetto Coast Clothiers',
-          category: 'Clothes',
-          town: 'Crystal River',
-          address: '510 Citrus Ave, Crystal River, FL 34428',
-          specialTitle: 'Coastal Linen Shirt + UPF-50 Sun Performance Tee Bundle',
-          description: "Mix and match any men's or women's breathable coastal linen button-down with a lightweight UPF-50 Citrus Coast performance tee—ideal for Florida springs, boating, and breezy evenings.",
-          image: './assets/deals/palmetto-coast-apparel.jpg',
-          imageAlt: 'Bright coastal boutique display with folded linen button-down shirts, lightweight summer tees, and woven straw hats on wooden tables',
-          isRealPhoto: false,
-          price: 48.00,
-          regularPrice: 78.00,
-          validHours: '10:00 AM – 6:00 PM',
-          hoursLabel: 'Store Hours',
-          featured: false,
-          soldOut: false,
-          badge: 'Boutique Bundle'
-        },
-        {
-          id: 'suncoast-home-inspection',
-          restaurant: 'Suncoast Home Advisors & Staging',
-          category: 'Real Estate',
-          town: 'Lecanto',
-          address: '2280 Westover Commerce Way, Lecanto, FL 34461',
-          specialTitle: 'Pre-Listing Home Staging Consult + Drone Aerial & 25 HDR Listing Photos',
-          description: 'Prepare your Citrus County home for market with a 60-minute in-home staging walkthrough, FAA-certified aerial drone shots, and 25 edited HDR interior and exterior listing photographs.',
-          image: './assets/deals/suncoast-home-inspection.jpg',
-          imageAlt: 'Modern sunlit Florida coastal home exterior with manicured palms, wide paver driveway, and bright welcoming porch',
-          isRealPhoto: false,
-          price: 199.00,
-          regularPrice: 325.00,
-          validHours: '9:00 AM – 5:00 PM',
-          hoursLabel: 'Booking Hours',
-          featured: false,
-          soldOut: false,
-          badge: 'Seller Package'
-        },
-        {
-          id: 'nature-coast-tech-hub',
-          restaurant: 'Nature Coast Tech & Repair',
-          category: 'Electronics',
-          town: 'Beverly Hills',
-          address: '3640 N Forest Ridge Blvd, Beverly Hills, FL 34465',
-          specialTitle: 'Same-Day Phone Screen Repair + Tempered Glass & 20W Fast Charger',
-          description: 'Certified same-day OLED or LCD smartphone screen replacement backed by a 90-day local warranty, bundled with a precision-fitted tempered glass shield and a 20W USB-C fast wall charger.',
-          image: './assets/deals/nature-coast-tech-hub.jpg',
-          imageAlt: 'Clean modern electronics shop counter displaying a smartphone, fast USB-C charger, wireless earbuds, and precision toolkit',
-          isRealPhoto: false,
-          price: 69.00,
-          regularPrice: 109.00,
-          validHours: '9:30 AM – 6:00 PM',
-          hoursLabel: 'Shop Hours',
-          featured: false,
-          soldOut: false,
-          badge: 'Same-Day Service'
-        },
-        {
-          id: 'canopy-creek-airboat',
-          restaurant: 'Canopy Creek Adventures',
-          category: 'Experiences',
-          town: 'Floral City',
-          address: '790 Cypress Landing Rd, Floral City, FL 34436',
-          specialTitle: '60-Minute Twilight Cypress Marsh Airboat Ride for Two',
-          description: 'Glide across serene Withlacoochee backwaters with a Coast Guard-licensed captain, hearing headset communication, wildlife spotting for ospreys and gators, and golden-hour marsh views.',
-          image: './assets/deals/canopy-creek-airboat.jpg',
-          imageAlt: 'Airboat gliding across glassy Florida cypress marsh waters at golden hour surrounded by moss-draped trees',
-          isRealPhoto: false,
-          price: 59.00,
-          regularPrice: 92.00,
-          validHours: '10:00 AM – 6:30 PM',
-          hoursLabel: 'Departures',
-          featured: false,
-          soldOut: false,
-          badge: 'For Two'
-        },
-        {
-          id: 'springs-heritage-tours',
-          restaurant: 'Three Sisters Heritage Tours',
-          category: 'Tours',
-          town: 'Crystal River',
-          address: '118 Bayfront Walk, Crystal River, FL 34429',
-          specialTitle: 'Guided Crystal River Springs & Historic Downtown Eco-Tour',
-          description: '2.5-hour small-group narrated eco-tour exploring Kings Bay springs, coastal hammock trails, and Old Florida landmarks with chilled bottled water and souvenir wildlife spotting guide included.',
-          image: './assets/deals/springs-heritage-tours.jpg',
-          imageAlt: 'Small guided eco-tour group on a wooden boardwalk overlooking crystal-clear turquoise Florida spring water framed by lush palms',
-          isRealPhoto: false,
-          price: 29.00,
-          regularPrice: 45.00,
-          validHours: '9:00 AM – 4:00 PM',
-          hoursLabel: 'Daily Tours',
-          featured: false,
-          soldOut: false,
-          badge: 'Guided Tour'
-        },
-        {
-          id: 'ozello-sunset-pontoon',
-          restaurant: 'Ozello Tide Boat Rentals',
-          category: 'Boat Experiences',
-          town: 'Ozello',
-          address: '4820 W Ozello Trail, Crystal River, FL 34429',
-          specialTitle: 'Half-Day 22ft Bimini Pontoon Boat Rental (Up to 8 Guests)',
-          description: 'Cruise the winding mangrove islands and sandy spoil keys aboard a shaded 22-foot pontoon with Bluetooth stereo, cooler with ice, safety gear, and local channel map—fuel billed at dock rate.',
-          image: './assets/deals/ozello-sunset-pontoon.jpg',
-          imageAlt: 'Shaded pontoon boat cruising along calm turquoise Florida mangrove channels under a sunny blue sky',
-          isRealPhoto: false,
-          price: 165.00,
-          regularPrice: 245.00,
-          validHours: '8:30 AM – 4:30 PM',
-          hoursLabel: 'Launch Hours',
-          featured: false,
-          soldOut: false,
-          badge: 'Up to 8 Guests'
-        },
-        {
-          id: 'homosassa-scallop-charters',
-          restaurant: 'Salt Grass Scallop Charters',
-          category: 'Scalloping',
-          town: 'Homosassa',
-          address: '1055 Marina Way, Homosassa, FL 34448',
-          specialTitle: '4-Hour Guided Gulf Scalloping Trip (Mask, Fins, Mesh Bag & License)',
-          description: 'Head out to shallow Homosassa seagrass flats with a local captain for a family-friendly bay scalloping trip—includes masks, snorkels, fins, mesh catch bags, ice cooler, and saltwater licenses.',
-          image: './assets/deals/homosassa-scallop-charters.jpg',
-          imageAlt: 'Freshly harvested Florida bay scallops in an orange mesh dive bag on a white boat deck beside snorkel gear overlooking clear shallow water',
-          isRealPhoto: false,
-          price: 68.00,
-          regularPrice: 98.00,
-          validHours: '8:00 AM – 2:00 PM',
-          hoursLabel: 'Trips',
-          featured: false,
-          soldOut: false,
-          badge: 'All Gear Included'
-        },
-        {
-          id: 'kings-bay-snorkel-co',
-          restaurant: 'Blue Spring Snorkel Co.',
-          category: 'Snorkelling',
-          town: 'Crystal River',
-          address: '245 Springside Dock Rd, Crystal River, FL 34429',
-          specialTitle: 'Crystal-Clear Spring Snorkelling Excursion + Wetsuit & Underwater Photos',
-          description: 'Drift in 72-degree spring waters teeming with freshwater fish and gentle coastal wildlife—includes sanitized mask, snorkel, shorty wetsuit, guided safety briefing, and digital underwater photos.',
-          image: './assets/deals/kings-bay-snorkel-co.jpg',
-          imageAlt: 'Two snorkellers floating in crystal-clear turquoise Florida natural spring water with sunbeams illuminating the sandy spring floor',
-          isRealPhoto: false,
-          price: 42.00,
-          regularPrice: 65.00,
-          validHours: '8:00 AM – 3:30 PM',
-          hoursLabel: 'Sessions',
-          featured: false,
-          soldOut: false,
-          badge: '72°F Spring Water'
-        },
-        {
-          id: 'rainbow-paddle-outpost',
-          restaurant: 'Clearwater Creek Paddle Outpost',
-          category: 'Paddleboarding',
-          town: 'Dunnellon',
-          address: '1940 River Launch Ln, Dunnellon, FL 34433',
-          specialTitle: '3-Hour Stand-Up Paddleboard Rental for Two + Dry Bag & Launch Map',
-          description: 'Two ultra-stable touring paddleboards with carbon paddles, life vests, waterproof phone dry bags, and a quick shoreline balance tip before gliding down crystal-clear spring-fed runs.',
-          image: './assets/deals/rainbow-paddle-outpost.jpg',
-          imageAlt: 'Two stand-up paddleboarders gliding peacefully down a crystal-clear turquoise Florida spring river lined with cypress trees',
-          isRealPhoto: false,
-          price: 39.00,
-          regularPrice: 64.00,
-          validHours: '8:30 AM – 4:30 PM',
-          hoursLabel: 'Rentals',
-          featured: false,
-          soldOut: false,
-          badge: '2-Board Special'
-        },
-        {
-          id: 'mangrove-flats-fishing',
-          restaurant: 'Redfish Run Inshore Charters',
-          category: 'Fishing',
-          town: 'Homosassa',
-          address: '890 Oyster Creek Dock, Homosassa, FL 34448',
-          specialTitle: 'Half-Day Inshore Flats Fishing Charter (Redfish, Snook & Speckled Trout)',
-          description: '4-hour guided backcountry fishing trip for up to 3 anglers aboard a shallow-draft flats skiff—all Penn rods, live bait, tackle, Florida fishing licenses, and fish filleting at the dock included.',
-          image: './assets/deals/mangrove-flats-fishing.jpg',
-          imageAlt: 'Two anglers casting spinning rods from a shallow-draft flats skiff along calm Florida mangrove islands in warm morning light',
-          isRealPhoto: false,
-          price: 249.00,
-          regularPrice: 360.00,
-          validHours: '7:00 AM – 3:00 PM',
-          hoursLabel: 'Charters',
-          featured: false,
-          soldOut: false,
-          badge: 'Up to 3 Anglers'
-        }
-      ]
-    };
-
     const state = {
       deals: [],
       updatedAt: null,
-      usingFallback: false,
+      feedError: false,
       searchQuery: '',
       selectedCategory: 'All',
       selectedTown: 'All',
@@ -3340,33 +3024,40 @@
       }
     }
 
-    /* Load Deals Feed with Embedded Offline Fallback */
+    /* Load Live Deals Feed (strictly from SITE_CONFIG.dataFeedUrl; no mock fallback) */
     async function loadDealsFeed() {
-      let feedData = null;
+      state.feedError = false;
       try {
         const response = await fetch(SITE_CONFIG.dataFeedUrl, { cache: 'no-store' });
         if (!response.ok) {
           throw new Error(`HTTP ${response.status}`);
         }
         const json = await response.json();
-        if (!json || !Array.isArray(json.deals)) {
+        const rawDeals = Array.isArray(json)
+          ? json
+          : json && Array.isArray(json.deals)
+            ? json.deals
+            : null;
+        if (!rawDeals) {
           throw new Error('Invalid deals feed shape');
         }
-        feedData = json;
-        state.usingFallback = false;
+        const activeDeals = rawDeals.filter((deal) => deal && deal.active !== false);
+        state.updatedAt = !Array.isArray(json) && json.updatedAt ? json.updatedAt : null;
+        state.deals = sortDeals(activeDeals);
       } catch {
-        feedData = FALLBACK_FEED;
-        state.usingFallback = true;
+        state.feedError = true;
+        state.updatedAt = null;
+        state.deals = [];
       }
 
-      state.updatedAt = feedData.updatedAt || null;
-      state.deals = sortDeals(feedData.deals);
-
-      dom.updatedAtLabel.textContent = formatUpdatedAt(state.updatedAt);
-      if (state.usingFallback) {
-        dom.feedStatus.textContent = 'Offline sample feed';
+      if (state.feedError) {
+        dom.updatedAtLabel.textContent = 'Feed unavailable';
+        dom.feedStatus.textContent = 'Live feed unavailable';
         dom.feedStatus.className = 'feed-meta__notice is-offline';
       } else {
+        dom.updatedAtLabel.textContent = state.deals.length > 0
+          ? formatUpdatedAt(state.updatedAt)
+          : 'Live feed synced';
         dom.feedStatus.textContent = `Register Code: ${SITE_CONFIG.promoCode}`;
         dom.feedStatus.className = 'feed-meta__notice';
       }
@@ -3436,7 +3127,7 @@
       });
     }
 
-    /* Render Town Dropdown */
+    /* Render Town Dropdown (only active live towns) */
     function renderTownFilter() {
       const townCounts = new Map();
       state.deals.forEach((deal) => {
@@ -3446,8 +3137,13 @@
       });
 
       const towns = [...townCounts.keys()].sort((a, b) => a.localeCompare(b));
+      if (state.selectedTown !== 'All' && !townCounts.has(state.selectedTown)) {
+        state.selectedTown = 'All';
+      }
+
+      const allLabel = towns.length > 0 ? `All 352 Towns (${towns.length})` : 'All 352 Towns';
       const optionsHtml = [
-        `<option value="All">All 352 Towns (${towns.length})</option>`,
+        `<option value="All">${allLabel}</option>`,
         ...towns.map(
           (town) =>
             `<option value="${escapeHtml(town)}">${escapeHtml(town)} (${townCounts.get(town)})</option>`
@@ -3456,9 +3152,10 @@
 
       dom.townFilter.innerHTML = optionsHtml;
       dom.townFilter.value = state.selectedTown;
+      dom.townFilter.disabled = towns.length === 0;
     }
 
-    /* Render Category Filter Pills */
+    /* Render Category Filter Pills (only active live categories) */
     function renderCategoryPills() {
       const counts = new Map();
       state.deals.forEach((deal) => {
@@ -3466,12 +3163,24 @@
         counts.set(cat, (counts.get(cat) || 0) + 1);
       });
 
+      if (counts.size === 0) {
+        state.selectedCategory = 'All';
+        dom.categoryPills.innerHTML = '';
+        dom.categoryPills.hidden = true;
+        return;
+      }
+
+      if (state.selectedCategory !== 'All' && !counts.has(state.selectedCategory)) {
+        state.selectedCategory = 'All';
+      }
+
       const ordered = [
         ...CATEGORY_ORDER.filter((cat) => counts.has(cat)),
         ...[...counts.keys()].filter((cat) => !CATEGORY_ORDER.includes(cat))
       ];
       const categories = ['All', ...ordered];
 
+      dom.categoryPills.hidden = false;
       dom.categoryPills.innerHTML = categories
         .map((cat) => {
           const isActive = state.selectedCategory === cat;
@@ -3495,8 +3204,47 @@
 
     /* Render Deal Cards */
     function renderDeals() {
-      const filtered = getFilteredDeals();
       const total = state.deals.length;
+
+      if (state.feedError) {
+        dom.resultsCount.textContent = 'Unable to load live deals right now';
+        dom.inlineResetBtn.hidden = true;
+        dom.dealsList.innerHTML = `
+          <div class="empty-state">
+            <span class="empty-state__eyebrow">Live Feed Connection</span>
+            <h2 class="empty-state__title">We couldn't reach today's live deals feed</h2>
+            <p class="empty-state__text">Please check your connection and try again, or browse our interactive 22-deal Examples showcase in the meantime.</p>
+            <div class="empty-state__actions">
+              <button type="button" class="btn-primary" id="retry-feed-btn">Retry Live Feed</button>
+              <a class="btn-secondary" href="./examples.html">View Examples Showcase &rarr;</a>
+            </div>
+          </div>
+        `;
+        const retryBtn = document.getElementById('retry-feed-btn');
+        if (retryBtn) {
+          retryBtn.addEventListener('click', loadDealsFeed);
+        }
+        return;
+      }
+
+      if (total === 0) {
+        dom.resultsCount.textContent = '0 live deals active today';
+        dom.inlineResetBtn.hidden = true;
+        dom.dealsList.innerHTML = `
+          <div class="empty-state">
+            <span class="empty-state__eyebrow">Live Citrus County Feed</span>
+            <h2 class="empty-state__title">No live local deals posted yet today</h2>
+            <p class="empty-state__text">Citrus County partner businesses text in fresh daily specials directly to this live feed. Check back soon—or explore our interactive 22-deal Examples showcase to see how daily specials and the 5-minute live register pass work.</p>
+            <div class="empty-state__actions">
+              <a class="btn-primary" href="./examples.html">Browse 22 Sample Deals (Examples) &rarr;</a>
+              <a class="btn-secondary" href="#partner-section">Post Your Business's Deal</a>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const filtered = getFilteredDeals();
 
       dom.resultsCount.textContent =
         filtered.length === total
@@ -3510,7 +3258,7 @@
           <div class="empty-state">
             <h2 class="empty-state__title">No local deals match your filter</h2>
             <p class="empty-state__text">Try another business, category, or Citrus County town, or browse all of today's deals.</p>
-            <button type="button" class="btn-secondary" id="reset-filters-btn">Show all ${total} deals</button>
+            <button type="button" class="btn-secondary" id="reset-filters-btn">Show all ${total} ${total === 1 ? 'deal' : 'deals'}</button>
           </div>
         `;
         const resetBtn = document.getElementById('reset-filters-btn');
@@ -3967,6 +3715,8 @@
             state.deals[0];
           if (demoDeal) {
             openClaimDrawer(demoDeal.id);
+          } else {
+            window.location.href = './examples.html';
           }
         });
       }

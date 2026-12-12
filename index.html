@@ -2726,8 +2726,8 @@
       brandTitle: 'BestDeal 352',
       townName: 'Citrus County, FL',
       promoCode: 'DEAL352',
-      // Live Cloudflare Worker / Google Sheets JSON feed URL (defaults to ./deals.json)
-      dataFeedUrl: './deals.json',
+      // Live Cloudflare Worker / Google Sheets JSON feed URL
+      dataFeedUrl: 'https://best-deal-352-worker.southpaw1sixteen.workers.dev/deals.json',
       passDurationSeconds: 5 * 60,
       claimLockHours: 12,
       storageKeyPrefix: 'bestdeal352_claim_v1_',
@@ -3331,18 +3331,20 @@
         ? `<span class="tag tag--soldout">Sold Out</span>`
         : '';
 
-      const mediaHtml = deal.image
+      const photoSrc = (deal.imageUrl || deal.image || '').trim();
+      const mediaHtml = photoSrc
         ? `
           <figure class="deal-card__media">
             <div class="deal-card__photo-frame">
               <img
                 class="deal-card__photo"
-                src="${escapeHtml(resolveAssetUrl(deal.image))}"
-                data-raw-src="${escapeHtml(deal.image)}"
+                src="${escapeHtml(resolveAssetUrl(photoSrc))}"
+                data-raw-src="${escapeHtml(photoSrc)}"
                 alt="${escapeHtml(deal.imageAlt || deal.specialTitle)}"
                 width="900"
                 height="380"
                 decoding="async"
+                loading="lazy"
               />
             </div>
             ${

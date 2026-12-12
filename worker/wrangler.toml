@@ -1,0 +1,16 @@
+name = "best-deal-352-worker"
+main = "src/index.js"
+compatibility_date = "2026-03-01"
+
+[triggers]
+# 9:00 AM EST weekdays (14:00 UTC Mon-Fri)
+crons = ["0 14 * * 1-5"]
+
+[[r2_buckets]]
+binding = "DEAL_IMAGES"
+bucket_name = "best-deal-352-images"
+
+[vars]
+R2_PUBLIC_URL = "https://pub-8cdf2327a3c54583b9e0724acf91ad06.r2.dev"
+GOOGLE_SHEET_ID = "1DeFB2rkVt8Mvy4uMhuLXFIqVXHrKZeknWeTTzulkV-A"
+TWILIO_PHONE_NUMBER = "+13523224123"

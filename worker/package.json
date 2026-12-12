@@ -1,0 +1,16 @@
+{
+  "name": "best-deal-352-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone Cloudflare Worker for BestDeal 352 live deals feed, Twilio SMS/MMS ingestion, Gemini parsing/photo generation, R2 storage, and weekday cron outreach.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail",
+    "whoami": "wrangler whoami"
+  },
+  "devDependencies": {
+    "wrangler": "^4.14.0"
+  }
+}
